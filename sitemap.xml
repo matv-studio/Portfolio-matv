@@ -1,7 +1,11 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url><loc>https://matv.app/</loc></url>
+  <url><loc>https://matv.app/cleis/</loc></url>
+  <url><loc>https://matv.app/cleis/privacy/</loc></url>
   <url><loc>https://matv.app/fr/</loc></url>
+  <url><loc>https://matv.app/fr/cleis/</loc></url>
+  <url><loc>https://matv.app/fr/cleis/privacy/</loc></url>
   <url><loc>https://matv.app/fr/projects/blazed/</loc></url>
   <url><loc>https://matv.app/fr/projects/captv/</loc></url>
   <url><loc>https://matv.app/fr/projects/cartier-az/</loc></url>

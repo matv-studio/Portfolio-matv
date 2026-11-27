@@ -151,6 +151,9 @@ img { display: block; max-width: 100%; }
 [open] .toolset-chevron { transform: rotate(180deg); }
 [open] .toolset-details { display: block; }
 [open] .toolset-summary { display: none; }
+.policy { display: flex; flex-direction: column; gap: 60px; max-width: 720px; padding: 24px 20px 20px 0; }
+.section.section--flush { border-top-width: 0; padding-top: 0; }
+.rich-text ul { display: flex; flex-direction: column; gap: 10px; margin: 0; padding-left: 18px; }
 @media (max-width: 1199px) {
   .sidebar { overflow: visible auto; }
   .work { overflow: visible auto; }
@@ -158,4 +161,5 @@ img { display: block; max-width: 100%; }
 @media (max-width: 809px) {
   .sidebar { overflow: visible; }
   .work { overflow: visible; }
+  .policy { padding: 0 20px 20px; }
 }
