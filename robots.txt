@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://matv.app/sitemap.xml
