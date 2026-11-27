@@ -8,67 +8,146 @@
       "code": "fr",
       "name": "Français",
       "texts": {
+        "(personal accounts) or": "(comptes personnels) ou",
+        "(work or school accounts).": "(comptes professionnels ou scolaires).",
+        "). To delete the copy kept in your Drive: Google Drive › Settings › Manage apps › Cleis › Delete hidden app data.": "). Pour supprimer la copie gardée dans votre Drive : Google Drive › Paramètres › Gérer les applications › Cleis › Supprimer les données d'application masquées.",
+        ", including the Limited Use requirements.": ", y compris les exigences d'utilisation limitée (Limited Use).",
         "2024 - Present": "2024 - Présent",
         "20K+": "20 k+",
+        "27 November 2026": "27 novembre 2026",
         "2D/3D Animation & Video Game": "Animation 2D/3D & Jeux vidéo",
         "3D & 2D Animation": "Animation 3D et 2D",
         "3D Animator — Motion Designer": "Animateur 3D — Motion Designer",
         "3D Modeling — Animation — FX & Integration": "Modélisation 3D — Animation — FX & Intégration",
         "3D tools": "Outils 3D",
         "3D tools used on a day to day basis.": "Outils 3D utilisés au quotidien.",
+        "A password manager and contact book for Windows and macOS. Your vault stays encrypted on your own computer.": "Un gestionnaire de mots de passe et un carnet de contacts pour Windows et macOS. Votre coffre reste chiffré sur votre propre ordinateur.",
         "AI Tools": "Outils d'IA",
         "AI assets & prototyping": "Ressources IA et prototypage",
         "About": "À propos",
         "About me.": "À propos.",
         "Agency": "Agence",
+        "An encrypted copy of the vault can be kept where you choose: a private GitHub repository, an SFTP server, a synced folder, or the app folder of OneDrive or Google Drive. The provider stores the file but cannot read it. With Google Drive, Cleis only reaches its own hidden app data folder.": "Une copie chiffrée du coffre peut être gardée où vous voulez : un dépôt GitHub privé, un serveur SFTP, un dossier synchronisé, ou le dossier d'application de OneDrive ou de Google Drive. Le fournisseur garde le fichier mais ne peut pas le lire. Avec Google Drive, Cleis n'atteint que son propre dossier caché de données d'application.",
+        "An organization shares chosen folders between its members, with rights per folder, from a server it installs itself (a NAS, a Linux server, a computer of the office) or from a shared folder.": "Une organisation partage des dossiers choisis entre ses membres, avec des droits par dossier, depuis un serveur qu'elle installe elle-même (un NAS, un serveur Linux, un ordinateur du bureau) ou depuis un dossier partagé.",
         "Animation & Motion Design": "Animation et Motion Design",
+        "App": "Application",
         "Assets and concepts explorations.": "Assets et exploration de concepts.",
         "Available for work.": "Disponible pour de nouveaux projets.",
         "Back": "Retour",
         "Back to top": "Retour en haut",
         "Branding & Graphic design": "Branding & Design graphique",
+        "Changes and contact.": "Modifications et contact.",
+        "Changes to this policy are published on this page with a new date. Questions about this policy:": "Les modifications de cette politique sont publiées sur cette page avec une nouvelle date. Questions sur cette politique :",
+        "Children.": "Enfants.",
+        "Cleis asks Google only for these permissions, and only when you choose Google Drive as the place for your vault or sign in with Google to an organization that offers it.": "Cleis ne demande à Google que ces autorisations, et seulement quand vous choisissez Google Drive pour votre coffre ou que vous vous connectez avec Google à une organisation qui le propose.",
+        "Cleis contacts: a contact book next to the passwords": "Contacts Cleis : un carnet de contacts à côté des mots de passe",
+        "Cleis for Windows and macOS": "Cleis pour Windows et macOS",
+        "Cleis has no advertising, no analytics and no tracking.": "Cleis n'a ni publicité, ni mesure d'audience, ni pistage.",
+        "Cleis health report: weak, reused and old passwords, changed in place": "Santé des mots de passe dans Cleis : mots de passe faibles, réutilisés et anciens, changés sur place",
+        "Cleis is not directed to children under 13.": "Cleis ne s'adresse pas aux enfants de moins de 13 ans.",
+        "Cleis keeps passwords, two-factor codes, recovery keys and contacts in a vault sealed on your computer, with AES-256-GCM and a key derived from your password by Argon2id. A keyboard shortcut types them into the app or web page in front of you.": "Cleis garde mots de passe, codes de double authentification, clés de récupération et contacts dans un coffre scellé sur votre ordinateur, avec AES-256-GCM et une clé tirée de votre mot de passe par Argon2id. Un raccourci clavier les tape dans l'application ou la page web devant vous.",
+        "Cleis keeps your passwords and contacts in a vault encrypted on your own computer, fills them in for you, and shares chosen folders with your team.": "Cleis garde vos mots de passe et vos contacts dans un coffre chiffré sur votre propre ordinateur, les remplit pour vous et partage les dossiers choisis avec votre équipe.",
+        "Cleis organization: shared folders with access, edit and show-password rights per member": "Organisation dans Cleis : dossiers partagés avec droits d'accès, de modification et d'affichage des mots de passe par membre",
+        "Cleis shortcuts: fill and copy from the keyboard": "Raccourcis de Cleis : remplir et copier au clavier",
+        "Cleis unlock screen with a PIN": "Écran d'ouverture de Cleis avec un code PIN",
+        "Cleis vault: passwords with their two-factor codes, subscriptions and recovery keys": "Coffre Cleis : mots de passe avec leurs codes de double authentification, abonnements et clés de récupération",
+        "Cleis — Password manager for Windows and macOS": "Cleis — Gestionnaire de mots de passe pour Windows et macOS",
+        "Cleis's use and transfer to any other app of information received from Google APIs will adhere to the": "L'utilisation par Cleis des informations reçues des API Google, et leur transfert à toute autre application, respecteront la",
         "Common tools": "Outils courants",
+        "Connections Cleis makes.": "Connexions établies par Cleis.",
+        "Copies you choose to keep elsewhere.": "Les copies que vous choisissez de garder ailleurs.",
+        "Create, read, update and delete the Cleis vault file in the hidden app data folder of your Google Drive. Cleis cannot see, open or change any other file of your Drive, and the folder is not shown in your Drive.": "Créer, lire, modifier et supprimer le fichier coffre de Cleis dans le dossier caché de données d'application de votre Google Drive. Cleis ne peut voir, ouvrir ni modifier aucun autre fichier de votre Drive, et ce dossier n'apparaît pas dans votre Drive.",
         "Creation and Digital innovation": "Création et innovation digitale",
+        "Data from Google.": "Données de Google.",
+        "Data from Microsoft.": "Données de Microsoft.",
+        "Data received from Google and Microsoft is used only to keep your vault in step between your computers and to sign you in to your organization. It is never sold, never used for advertising and never used to train AI models.": "Les données reçues de Google et de Microsoft servent uniquement à tenir votre coffre à jour entre vos ordinateurs et à vous connecter à votre organisation. Elles ne sont jamais vendues, jamais utilisées pour la publicité et jamais utilisées pour entraîner des modèles d'IA.",
+        "Data received from Google is not sold, not shared with or transferred to anyone, not used for advertising, not used to train artificial intelligence or machine learning models, and not read by anyone at MATV.": "Les données reçues de Google ne sont ni vendues, ni partagées ou transférées à quiconque, ni utilisées pour la publicité, ni utilisées pour entraîner des modèles d'intelligence artificielle ou d'apprentissage automatique, ni lues par qui que ce soit chez MATV.",
+        "Data sent to MATV": "Données envoyées à MATV",
         "Designed and animated beautiful visuals brining clients vision to life": "Conception et animation de superbes visuels, donnant vie à la vision des clients",
         "Details": "Détails",
         "Digital Artist": "Artiste digital",
         "Digital assets": "Assets digital",
         "Duration": "Durée",
+        "Encryption": "Chiffrement",
+        "Everything you put in Cleis (passwords, usernames, web addresses, two-factor secrets, recovery keys, notes, contacts, settings) is kept in a vault file on your computer. The vault is sealed with AES-256-GCM, with a key derived from your password by Argon2id. Your password is never written to disk and never sent anywhere.": "Tout ce que vous mettez dans Cleis (mots de passe, identifiants, adresses web, secrets de double authentification, clés de récupération, notes, contacts, réglages) est gardé dans un fichier coffre sur votre ordinateur. Le coffre est scellé avec AES-256-GCM, par une clé tirée de votre mot de passe par Argon2id. Votre mot de passe n'est jamais écrit sur le disque ni envoyé nulle part.",
         "Experience.": "Expérience.",
+        "For teams": "Pour les équipes",
         "Fully utilisizing my skill set in various project ranging from 3D animation, motion deisgn to webdesign and print": "Mettre pleinement à profit mes compétences dans divers projets allant de l'animation 3D et du motion design à la conception web et au print",
         "Fx & Integration": "Fx & Intégration",
         "Gallery": "Galerie",
         "Get in touch": "Contactez-moi",
+        "GitHub, to look for a new version of Cleis. As with any web request, GitHub sees your computer's IP address.": "GitHub, pour chercher une nouvelle version de Cleis. Comme pour toute requête web, GitHub voit l'adresse IP de votre ordinateur.",
+        "Google API Services User Data Policy": "Règle sur les données utilisateur des services d'API Google",
         "Grapic Designer": "Graphiste",
+        "How Cleis handles your data, including data received from Google and Microsoft.": "Comment Cleis traite vos données, y compris celles reçues de Google et de Microsoft.",
+        "How it is used": "Utilisation",
         "I find solutions to your creative and technical problems —": "Je trouve des solutions à vos problèmes créatifs et techniques —",
+        "If you also chose to open Cleis without a password, the key of the vault is kept next to it in the same place, so that a new computer signed in to the same account opens your vault without typing anything. Anyone who gets into that account can then open your vault.": "Si vous avez aussi choisi d'ouvrir Cleis sans mot de passe, la clé du coffre est gardée à côté de lui au même endroit, pour qu'un nouvel ordinateur connecté au même compte ouvre votre coffre sans rien saisir. Toute personne qui accède à ce compte peut alors ouvrir votre coffre.",
+        "If you choose to open Cleis with a PIN, Windows Hello, Touch ID or without typing anything, the key that opens the vault is protected by your operating system (Windows data protection, macOS Keychain) on that computer only.": "Si vous choisissez d'ouvrir Cleis avec un code PIN, Windows Hello, Touch ID ou sans rien saisir, la clé qui ouvre le coffre est protégée par votre système (protection des données de Windows, trousseau de macOS), sur cet ordinateur seulement.",
         "Immortal 2": "Immortel 2",
+        "In short.": "En bref.",
         "Info": "Infos",
         "I’m Matthis Verniory, a digital artist based in France with over 4 years of experience crafting thoughtful, visually driven creative solutions.": "Matthis Verniory, artiste digital basé en France avec plus de 4 ans d'expérience, je trouve des solutions créatives, réfléchies et visuelles à vos problèmes techniques.",
+        "Keeping and deleting your data.": "Conservation et suppression de vos données.",
+        "Know which Google account is connected: its email address and account identifier. Google may include your name and picture in the sign-in token; Cleis does not use or keep them.": "Savoir quel compte Google est connecté : son adresse e-mail et son identifiant de compte. Google peut joindre votre nom et votre photo au jeton de connexion ; Cleis ne les utilise ni ne les garde.",
         "Let’s work together to bring your ideas to life.": "Travaillons ensemble et donnons vie à vos idées.",
         "Logo design": "Création de logo",
         "Modeling - Texturing - Rigging": "Modélisation - Texturation - Rigging",
         "Motion design": "Design d'animation",
+        "No account with us": "Aucun compte chez nous",
+        "No advertising, no analytics, and no Cleis server collecting your data. How Cleis handles your data, including data from Google and Microsoft, is set out in the": "Ni publicité, ni mesure d'audience, ni serveur Cleis qui collecte vos données. La façon dont Cleis traite vos données, y compris celles de Google et de Microsoft, est décrite dans la",
         "No-code web design.": "Conception web sans code.",
+        "None": "Aucune",
+        "On your other computers": "Sur vos autres ordinateurs",
+        "Organizations.": "Organisations.",
+        "Passwords — Contacts — Teams": "Mots de passe — Contacts — Équipes",
+        "Platforms": "Plateformes",
+        "Policy": "Politique",
         "Portrait of Matthis Verniory": "Portrait de Matthis Verniory",
         "Print design": "Design print & Web",
+        "Privacy policy": "Politique de confidentialité",
+        "Privacy policy — Cleis": "Politique de confidentialité — Cleis",
         "Projects delivered": "Projets réalisés",
         "Ranks.": "Rangs.",
         "Reach out.": "Contactez-moi.",
+        "Remove the place in Cleis (Settings › Account), then revoke Cleis in your Google Account (": "Retirez l'endroit dans Cleis (Réglages › Compte), puis révoquez Cleis dans votre compte Google (",
+        "Removing access": "Retirer l'accès",
         "Scope": "Portée",
+        "Sections": "Sections",
         "Seminar 3D mapping": "Séminaire mapping 3D",
+        "Sharing": "Partage",
         "Social media graphics": "Visuels pour réseaux sociaux",
         "Social networks": "Réseaux sociaux",
         "Start a Project": "Démarrer un projet",
         "Story": "Le projet",
+        "The places you chose for your vault, and the server of your organization.": "Les endroits choisis pour votre coffre, et le serveur de votre organisation.",
+        "The same rules apply: not sold, not shared, not used for advertising or to train AI models.": "Les mêmes règles s'appliquent : ni vendues, ni partagées, ni utilisées pour la publicité ou pour entraîner des modèles d'IA.",
+        "The sign-in pages of GitHub, Google or Microsoft, opened in your browser when you connect an account.": "Les pages de connexion de GitHub, Google ou Microsoft, ouvertes dans votre navigateur quand vous reliez un compte.",
+        "The sign-in tokens Cleis needs to reach the places where you keep a copy of your vault (GitHub, Microsoft, Google, an SFTP server) are kept inside the encrypted vault. Dated backups are encrypted copies of the vault kept on your computer.": "Les jetons de connexion dont Cleis a besoin pour atteindre les endroits où vous gardez une copie de votre coffre (GitHub, Microsoft, Google, un serveur SFTP) sont gardés dans le coffre chiffré. Les sauvegardes datées sont des copies chiffrées du coffre gardées sur votre ordinateur.",
+        "The tokens that let Cleis reach your Drive are kept in your encrypted vault on your computer. They are not sent to MATV or to anyone else.": "Les jetons qui permettent à Cleis d'atteindre votre Drive sont gardés dans votre coffre chiffré, sur votre ordinateur. Ils ne sont envoyés ni à MATV ni à personne d'autre.",
+        "There is no Cleis account and no Cleis server run by us. MATV never receives your passwords, your contacts, or any data from your Google or Microsoft account.": "Il n'y a ni compte Cleis ni serveur Cleis géré par nous. MATV ne reçoit jamais vos mots de passe, vos contacts, ni aucune donnée de votre compte Google ou Microsoft.",
+        "Third-party apps and services": "Applications et services tiers",
+        "To find your vault on another computer, you can choose a place where Cleis keeps an encrypted copy of it: a private GitHub repository, an SFTP server, a folder kept by a sync app, the app folder of your OneDrive, or the hidden app data folder of your Google Drive. Cleis sends that place only the encrypted vault file. The provider stores it under its own terms but cannot read it.": "Pour retrouver votre coffre sur un autre ordinateur, vous pouvez choisir un endroit où Cleis en garde une copie chiffrée : un dépôt GitHub privé, un serveur SFTP, un dossier tenu par une application de synchronisation, le dossier d'application de votre OneDrive, ou le dossier caché de données d'application de votre Google Drive. Cleis n'envoie à cet endroit que le fichier coffre chiffré. Le fournisseur le garde selon ses propres conditions, sans pouvoir le lire.",
         "Tools commonly used across every type of projects.": "Outils couramment utilisés dans tous les types de projets.",
         "Tools.": "Outils.",
         "Typography & color palettes": "Typographie et palettes de couleurs",
+        "Updated": "Mise à jour",
         "Web Design": "Design Web",
         "Web design": "Design web",
+        "What Cleis keeps on your computer.": "Ce que Cleis garde sur votre ordinateur.",
+        "When you join an organization, its server receives the profile you set in Cleis (name, email address, photo), the encrypted items of the folders it shares with you, and the activity its policy asks for. That server is installed and run by the organization (on its NAS, its own server, a computer of the office, or a shared folder), which is responsible for that data.": "Quand vous rejoignez une organisation, son serveur reçoit le profil que vous avez réglé dans Cleis (nom, adresse e-mail, photo), les éléments chiffrés des dossiers qu'elle partage avec vous et l'activité que sa règle demande. Ce serveur est installé et géré par l'organisation (sur son NAS, son propre serveur, un ordinateur du bureau ou un dossier partagé), qui est responsable de ces données.",
+        "When you sign in with Google to an organization, the sign-in token goes once to that organization's own server, which checks it and records the account identifier to recognise you next time. That server is run by your organization, not by MATV.": "Quand vous vous connectez avec Google à une organisation, le jeton de connexion part une fois vers le serveur de cette organisation, qui le vérifie et enregistre l'identifiant du compte pour vous reconnaître la fois suivante. Ce serveur est géré par votre organisation, pas par MATV.",
+        "Windows — macOS": "Windows — macOS",
+        "With OneDrive as the place for your vault, Cleis asks Microsoft for access to its own app folder in your OneDrive (Files.ReadWrite.AppFolder), to stay connected without asking you again (offline_access) and to know which account is connected (User.Read). It reads and writes only the encrypted vault file in that folder. Signing in with Microsoft to an organization works as described for Google above.": "Avec OneDrive pour votre coffre, Cleis demande à Microsoft l'accès à son propre dossier d'application dans votre OneDrive (Files.ReadWrite.AppFolder), de rester connecté sans vous redemander (offline_access) et de savoir quel compte est connecté (User.Read). Il ne lit et n'écrit que le fichier coffre chiffré dans ce dossier. La connexion avec Microsoft à une organisation fonctionne comme décrit pour Google ci-dessus.",
         "Work": "Travail",
         "Year": "Année",
         "Years of experience": "Années d'expérience",
+        "You can revoke Cleis at": "Vous pouvez révoquer Cleis sur",
+        "Your data stays on your computer, and in the places you chose, until you delete it. Settings › Account › Delete account removes the vault and its backups from your computer and, if you tick it, the copy in your sync place. Uninstalling Cleis leaves the vault file in place, so that you can open it again later.": "Vos données restent sur votre ordinateur, et aux endroits que vous avez choisis, jusqu'à ce que vous les supprimiez. Réglages › Compte › Supprimer le compte retire le coffre et ses sauvegardes de votre ordinateur et, si vous cochez la case, la copie à votre endroit de synchronisation. Désinstaller Cleis laisse le fichier coffre en place, pour pouvoir le rouvrir plus tard.",
+        "Your vault file in the app data folder is read and written only to keep your vault in step between your computers. Its content is encrypted before it leaves your computer.": "Votre fichier coffre dans le dossier de données d'application n'est lu et écrit que pour tenir votre coffre à jour entre vos ordinateurs. Son contenu est chiffré avant de quitter votre ordinateur.",
+        "Your vault is encrypted on your computer. When you choose to keep a copy elsewhere, that copy is the same encrypted file.": "Votre coffre est chiffré sur votre ordinateur. Quand vous choisissez d'en garder une copie ailleurs, cette copie est le même fichier chiffré.",
         "from 3D modeling, storyboards to animation, motion design and webdesign": "de la modélisation 3D, storyboards à l'animation, motion design et webdesign",
+        "privacy policy": "politique de confidentialité",
         "top — 0.19%": "top — 0,19 %",
         "top — 0.21%": "top — 0,21 %",
         "top — 0.94%": "top — 0,94 %",
@@ -2126,6 +2205,2384 @@
         }
       ],
       "name": "Home"
+    },
+    {
+      "id": "cleis",
+      "path": "/cleis/",
+      "layout": "base",
+      "props": {
+        "seo": {
+          "description": "Cleis keeps your passwords and contacts in a vault encrypted on your own computer, fills them in for you, and shares chosen folders with your team.",
+          "title": "Cleis — Password manager for Windows and macOS"
+        }
+      },
+      "body": [
+        {
+          "node": "element",
+          "id": "csceld9o",
+          "tag": "nav",
+          "attrs": [
+            {
+              "name": "class",
+              "value": "phone-nav"
+            },
+            {
+              "name": "data-revel-spy",
+              "value": "section"
+            },
+            {
+              "name": "aria-label",
+              "value": "Sections"
+            }
+          ],
+          "children": [
+            {
+              "node": "element",
+              "id": "afuh5864",
+              "tag": "a",
+              "attrs": [
+                {
+                  "name": "class",
+                  "value": "phone-nav-link"
+                },
+                {
+                  "name": "href",
+                  "value": "#info"
+                }
+              ],
+              "children": [
+                {
+                  "node": "text",
+                  "text": "Info"
+                }
+              ]
+            },
+            {
+              "node": "element",
+              "id": "sl1oqggu",
+              "tag": "a",
+              "attrs": [
+                {
+                  "name": "class",
+                  "value": "phone-nav-link"
+                },
+                {
+                  "name": "href",
+                  "value": "#gallery"
+                }
+              ],
+              "children": [
+                {
+                  "node": "text",
+                  "text": "Gallery"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "node": "element",
+          "id": "i5r3x4pm",
+          "tag": "div",
+          "attrs": [
+            {
+              "name": "class",
+              "value": "layout layout--project"
+            }
+          ],
+          "children": [
+            {
+              "node": "element",
+              "id": "py6m4gpz",
+              "tag": "aside",
+              "attrs": [
+                {
+                  "name": "class",
+                  "value": "sidebar"
+                },
+                {
+                  "name": "id",
+                  "value": "info"
+                }
+              ],
+              "children": [
+                {
+                  "node": "element",
+                  "id": "rjyzte8t",
+                  "tag": "div",
+                  "attrs": [
+                    {
+                      "name": "class",
+                      "value": "scroll-progress"
+                    },
+                    {
+                      "name": "data-revel-progress",
+                      "value": "parent"
+                    },
+                    {
+                      "name": "aria-hidden",
+                      "value": "true"
+                    }
+                  ],
+                  "children": [
+                    {
+                      "node": "element",
+                      "id": "erzsd4dr",
+                      "tag": "div",
+                      "attrs": [
+                        {
+                          "name": "class",
+                          "value": "scroll-progress-fill"
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "node": "element",
+                  "id": "9qelmclr",
+                  "tag": "div",
+                  "attrs": [
+                    {
+                      "name": "class",
+                      "value": "sidebar-content"
+                    }
+                  ],
+                  "children": [
+                    {
+                      "node": "element",
+                      "id": "bl67gnoi",
+                      "tag": "header",
+                      "attrs": [
+                        {
+                          "name": "class",
+                          "value": "project-intro"
+                        },
+                        {
+                          "name": "id",
+                          "value": "top"
+                        },
+                        {
+                          "name": "data-revel-appear",
+                          "value": "fade dur=1.2 delay=0"
+                        }
+                      ],
+                      "children": [
+                        {
+                          "node": "element",
+                          "id": "tyib5l7s",
+                          "tag": "a",
+                          "attrs": [
+                            {
+                              "name": "class",
+                              "value": "back-link"
+                            },
+                            {
+                              "name": "href",
+                              "value": "/"
+                            }
+                          ],
+                          "children": [
+                            {
+                              "node": "element",
+                              "id": "3c0gkukx",
+                              "tag": "svg",
+                              "attrs": [
+                                {
+                                  "name": "class",
+                                  "value": "icone back-link-icon"
+                                },
+                                {
+                                  "name": "data-icon",
+                                  "value": "fleche-gauche"
+                                },
+                                {
+                                  "name": "viewBox",
+                                  "value": "0 0 24 24"
+                                },
+                                {
+                                  "name": "width",
+                                  "value": "24"
+                                },
+                                {
+                                  "name": "height",
+                                  "value": "24"
+                                },
+                                {
+                                  "name": "fill",
+                                  "value": "none"
+                                },
+                                {
+                                  "name": "stroke",
+                                  "value": "currentColor"
+                                },
+                                {
+                                  "name": "stroke-width",
+                                  "value": "2"
+                                },
+                                {
+                                  "name": "stroke-linecap",
+                                  "value": "round"
+                                },
+                                {
+                                  "name": "stroke-linejoin",
+                                  "value": "round"
+                                },
+                                {
+                                  "name": "aria-hidden",
+                                  "value": "true"
+                                }
+                              ],
+                              "children": [
+                                {
+                                  "node": "html",
+                                  "html": "<path d=\"M19 12H5M11 6l-6 6 6 6\"/>"
+                                }
+                              ]
+                            },
+                            {
+                              "node": "element",
+                              "id": "j3242982",
+                              "tag": "span",
+                              "children": [
+                                {
+                                  "node": "text",
+                                  "text": "Back"
+                                }
+                              ]
+                            }
+                          ]
+                        },
+                        {
+                          "node": "element",
+                          "id": "po63ffj7",
+                          "tag": "h1",
+                          "attrs": [
+                            {
+                              "name": "class",
+                              "value": "project-title"
+                            }
+                          ],
+                          "children": [
+                            {
+                              "node": "text",
+                              "text": "Cleis"
+                            }
+                          ]
+                        },
+                        {
+                          "node": "element",
+                          "id": "e4jrrgox",
+                          "tag": "p",
+                          "attrs": [
+                            {
+                              "name": "class",
+                              "value": "project-overview text-lead text-muted text-balance"
+                            }
+                          ],
+                          "children": [
+                            {
+                              "node": "text",
+                              "text": "A password manager and contact book for Windows and macOS. Your vault stays encrypted on your own computer."
+                            }
+                          ]
+                        },
+                        {
+                          "node": "use",
+                          "id": "289tu971",
+                          "component": "button",
+                          "args": {
+                            "label": "\"Privacy policy\"",
+                            "link": "\"/cleis/privacy/\""
+                          },
+                          "attrs": [
+                            {
+                              "name": "class",
+                              "value": "button--project-intro"
+                            }
+                          ]
+                        }
+                      ]
+                    },
+                    {
+                      "node": "element",
+                      "id": "b6hdf42y",
+                      "tag": "section",
+                      "attrs": [
+                        {
+                          "name": "class",
+                          "value": "section project-facts"
+                        },
+                        {
+                          "name": "aria-label",
+                          "value": "Details"
+                        },
+                        {
+                          "name": "data-revel-appear",
+                          "value": "fade dur=1.5 delay=0.1"
+                        }
+                      ],
+                      "children": [
+                        {
+                          "node": "element",
+                          "id": "3anpzx8t",
+                          "tag": "div",
+                          "attrs": [
+                            {
+                              "name": "class",
+                              "value": "facts"
+                            }
+                          ],
+                          "children": [
+                            {
+                              "node": "use",
+                              "id": "cjijf9e3",
+                              "component": "fact",
+                              "args": {
+                                "label": "\"Year\"",
+                                "value": "\"2026\""
+                              }
+                            },
+                            {
+                              "node": "use",
+                              "id": "3kvswkaj",
+                              "component": "fact",
+                              "args": {
+                                "label": "\"Platforms\"",
+                                "value": "\"Windows — macOS\""
+                              }
+                            },
+                            {
+                              "node": "use",
+                              "id": "dc2b1r11",
+                              "component": "fact",
+                              "args": {
+                                "label": "\"Scope\"",
+                                "value": "\"Passwords — Contacts — Teams\""
+                              }
+                            },
+                            {
+                              "node": "use",
+                              "id": "4o8rez4c",
+                              "component": "fact",
+                              "args": {
+                                "label": "\"Encryption\"",
+                                "value": "\"AES-256-GCM — Argon2id\""
+                              }
+                            }
+                          ]
+                        }
+                      ]
+                    },
+                    {
+                      "node": "element",
+                      "id": "ky8d514i",
+                      "tag": "section",
+                      "attrs": [
+                        {
+                          "name": "class",
+                          "value": "section project-story"
+                        },
+                        {
+                          "name": "aria-label",
+                          "value": "Story"
+                        },
+                        {
+                          "name": "data-revel-appear",
+                          "value": "fade dur=1.5 delay=0.1"
+                        }
+                      ],
+                      "children": [
+                        {
+                          "node": "element",
+                          "id": "9mjfhhag",
+                          "tag": "div",
+                          "attrs": [
+                            {
+                              "name": "class",
+                              "value": "rich-text text-body"
+                            }
+                          ],
+                          "children": [
+                            {
+                              "node": "element",
+                              "id": "cqt8jksz",
+                              "tag": "p",
+                              "children": [
+                                {
+                                  "node": "text",
+                                  "text": "Cleis keeps passwords, two-factor codes, recovery keys and contacts in a vault sealed on your computer, with AES-256-GCM and a key derived from your password by Argon2id. A keyboard shortcut types them into the app or web page in front of you."
+                                }
+                              ]
+                            },
+                            {
+                              "node": "element",
+                              "id": "prfk3ckn",
+                              "tag": "h3",
+                              "children": [
+                                {
+                                  "node": "text",
+                                  "text": "On your other computers"
+                                }
+                              ]
+                            },
+                            {
+                              "node": "element",
+                              "id": "c5jbd278",
+                              "tag": "p",
+                              "children": [
+                                {
+                                  "node": "text",
+                                  "text": "An encrypted copy of the vault can be kept where you choose: a private GitHub repository, an SFTP server, a synced folder, or the app folder of OneDrive or Google Drive. The provider stores the file but cannot read it. With Google Drive, Cleis only reaches its own hidden app data folder."
+                                }
+                              ]
+                            },
+                            {
+                              "node": "element",
+                              "id": "r4c7c4p6",
+                              "tag": "h3",
+                              "children": [
+                                {
+                                  "node": "text",
+                                  "text": "For teams"
+                                }
+                              ]
+                            },
+                            {
+                              "node": "element",
+                              "id": "kyqjr06i",
+                              "tag": "p",
+                              "children": [
+                                {
+                                  "node": "text",
+                                  "text": "An organization shares chosen folders between its members, with rights per folder, from a server it installs itself (a NAS, a Linux server, a computer of the office) or from a shared folder."
+                                }
+                              ]
+                            },
+                            {
+                              "node": "element",
+                              "id": "3ps67grg",
+                              "tag": "h3",
+                              "children": [
+                                {
+                                  "node": "text",
+                                  "text": "No account with us"
+                                }
+                              ]
+                            },
+                            {
+                              "node": "element",
+                              "id": "csorv2qp",
+                              "tag": "p",
+                              "children": [
+                                {
+                                  "node": "text",
+                                  "text": "No advertising, no analytics, and no Cleis server collecting your data. How Cleis handles your data, including data from Google and Microsoft, is set out in the "
+                                },
+                                {
+                                  "node": "element",
+                                  "id": "iuf5kfeb",
+                                  "tag": "a",
+                                  "attrs": [
+                                    {
+                                      "name": "class",
+                                      "value": "text-link"
+                                    },
+                                    {
+                                      "name": "href",
+                                      "value": "/cleis/privacy/"
+                                    }
+                                  ],
+                                  "children": [
+                                    {
+                                      "node": "text",
+                                      "text": "privacy policy"
+                                    }
+                                  ]
+                                },
+                                {
+                                  "node": "text",
+                                  "text": "."
+                                }
+                              ]
+                            }
+                          ]
+                        }
+                      ]
+                    },
+                    {
+                      "node": "use",
+                      "id": "ozq5afmp",
+                      "component": "contact"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "node": "element",
+              "id": "6gcjkd5g",
+              "tag": "main",
+              "attrs": [
+                {
+                  "name": "class",
+                  "value": "work"
+                },
+                {
+                  "name": "id",
+                  "value": "gallery"
+                }
+              ],
+              "children": [
+                {
+                  "node": "element",
+                  "id": "49p1354l",
+                  "tag": "div",
+                  "attrs": [
+                    {
+                      "name": "class",
+                      "value": "scroll-progress"
+                    },
+                    {
+                      "name": "data-revel-progress",
+                      "value": "parent"
+                    },
+                    {
+                      "name": "aria-hidden",
+                      "value": "true"
+                    }
+                  ],
+                  "children": [
+                    {
+                      "node": "element",
+                      "id": "mzzjwrhe",
+                      "tag": "div",
+                      "attrs": [
+                        {
+                          "name": "class",
+                          "value": "scroll-progress-fill"
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "node": "element",
+                  "id": "2135shaz",
+                  "tag": "div",
+                  "attrs": [
+                    {
+                      "name": "class",
+                      "value": "project-media"
+                    }
+                  ],
+                  "children": [
+                    {
+                      "node": "element",
+                      "id": "gylno7a7",
+                      "tag": "div",
+                      "attrs": [
+                        {
+                          "name": "class",
+                          "value": "gallery-grid"
+                        },
+                        {
+                          "name": "data-revel-masonry",
+                          "value": "order"
+                        }
+                      ],
+                      "children": [
+                        {
+                          "node": "element",
+                          "id": "7ff2c1ds",
+                          "tag": "div",
+                          "attrs": [
+                            {
+                              "name": "class",
+                              "value": "gallery-item"
+                            },
+                            {
+                              "name": "data-revel-appear",
+                              "value": "fade dur=1.5 delay=0"
+                            }
+                          ],
+                          "children": [
+                            {
+                              "node": "image",
+                              "id": "bqgzbepy",
+                              "src": "\"/media/cleis/cleis-vault.png\"",
+                              "alt": "\"Cleis vault: passwords with their two-factor codes, subscriptions and recovery keys\"",
+                              "sizes": "\"(max-width: 809px) 100vw, 33vw\"",
+                              "class": "\"gallery-image\""
+                            }
+                          ]
+                        },
+                        {
+                          "node": "element",
+                          "id": "i1khu9ov",
+                          "tag": "div",
+                          "attrs": [
+                            {
+                              "name": "class",
+                              "value": "gallery-item"
+                            },
+                            {
+                              "name": "data-revel-appear",
+                              "value": "fade dur=1.5 delay=0"
+                            }
+                          ],
+                          "children": [
+                            {
+                              "node": "image",
+                              "id": "mvcgr20p",
+                              "src": "\"/media/cleis/cleis-contacts.png\"",
+                              "alt": "\"Cleis contacts: a contact book next to the passwords\"",
+                              "sizes": "\"(max-width: 809px) 100vw, 33vw\"",
+                              "class": "\"gallery-image\""
+                            }
+                          ]
+                        },
+                        {
+                          "node": "element",
+                          "id": "ksguhmte",
+                          "tag": "div",
+                          "attrs": [
+                            {
+                              "name": "class",
+                              "value": "gallery-item"
+                            },
+                            {
+                              "name": "data-revel-appear",
+                              "value": "fade dur=1.5 delay=0"
+                            }
+                          ],
+                          "children": [
+                            {
+                              "node": "image",
+                              "id": "sklc50to",
+                              "src": "\"/media/cleis/cleis-health-change.png\"",
+                              "alt": "\"Cleis health report: weak, reused and old passwords, changed in place\"",
+                              "sizes": "\"(max-width: 809px) 100vw, 33vw\"",
+                              "class": "\"gallery-image\""
+                            }
+                          ]
+                        },
+                        {
+                          "node": "element",
+                          "id": "sue2ighe",
+                          "tag": "div",
+                          "attrs": [
+                            {
+                              "name": "class",
+                              "value": "gallery-item"
+                            },
+                            {
+                              "name": "data-revel-appear",
+                              "value": "fade dur=1.5 delay=0"
+                            }
+                          ],
+                          "children": [
+                            {
+                              "node": "image",
+                              "id": "wdlji6lh",
+                              "src": "\"/media/cleis/cleis-space-members.png\"",
+                              "alt": "\"Cleis organization: shared folders with access, edit and show-password rights per member\"",
+                              "sizes": "\"(max-width: 809px) 100vw, 33vw\"",
+                              "class": "\"gallery-image\""
+                            }
+                          ]
+                        },
+                        {
+                          "node": "element",
+                          "id": "r0488osa",
+                          "tag": "div",
+                          "attrs": [
+                            {
+                              "name": "class",
+                              "value": "gallery-item"
+                            },
+                            {
+                              "name": "data-revel-appear",
+                              "value": "fade dur=1.5 delay=0"
+                            }
+                          ],
+                          "children": [
+                            {
+                              "node": "image",
+                              "id": "mvsm4v1i",
+                              "src": "\"/media/cleis/cleis-shortcuts.png\"",
+                              "alt": "\"Cleis shortcuts: fill and copy from the keyboard\"",
+                              "sizes": "\"(max-width: 809px) 100vw, 33vw\"",
+                              "class": "\"gallery-image\""
+                            }
+                          ]
+                        },
+                        {
+                          "node": "element",
+                          "id": "9rw1bx4u",
+                          "tag": "div",
+                          "attrs": [
+                            {
+                              "name": "class",
+                              "value": "gallery-item"
+                            },
+                            {
+                              "name": "data-revel-appear",
+                              "value": "fade dur=1.5 delay=0"
+                            }
+                          ],
+                          "children": [
+                            {
+                              "node": "image",
+                              "id": "6vknepep",
+                              "src": "\"/media/cleis/cleis-unlock-pin.png\"",
+                              "alt": "\"Cleis unlock screen with a PIN\"",
+                              "sizes": "\"(max-width: 809px) 100vw, 33vw\"",
+                              "class": "\"gallery-image\""
+                            }
+                          ]
+                        }
+                      ]
+                    },
+                    {
+                      "node": "element",
+                      "id": "ycyxpiyl",
+                      "tag": "div",
+                      "attrs": [
+                        {
+                          "name": "class",
+                          "value": "project-end"
+                        }
+                      ],
+                      "children": [
+                        {
+                          "node": "use",
+                          "id": "je8j7v7e",
+                          "component": "button",
+                          "args": {
+                            "label": "\"Privacy policy\"",
+                            "link": "\"/cleis/privacy/\""
+                          }
+                        },
+                        {
+                          "node": "element",
+                          "id": "oqljghx6",
+                          "tag": "a",
+                          "attrs": [
+                            {
+                              "name": "class",
+                              "value": "back-to-top back-to-top--project-end"
+                            },
+                            {
+                              "name": "href",
+                              "value": "#top"
+                            },
+                            {
+                              "name": "aria-label",
+                              "value": "Back to top"
+                            }
+                          ],
+                          "children": [
+                            {
+                              "node": "element",
+                              "id": "fe63j1ia",
+                              "tag": "svg",
+                              "attrs": [
+                                {
+                                  "name": "class",
+                                  "value": "icone back-to-top-icon"
+                                },
+                                {
+                                  "name": "data-icon",
+                                  "value": "fleche-droite"
+                                },
+                                {
+                                  "name": "viewBox",
+                                  "value": "0 0 24 24"
+                                },
+                                {
+                                  "name": "width",
+                                  "value": "24"
+                                },
+                                {
+                                  "name": "height",
+                                  "value": "24"
+                                },
+                                {
+                                  "name": "fill",
+                                  "value": "none"
+                                },
+                                {
+                                  "name": "stroke",
+                                  "value": "currentColor"
+                                },
+                                {
+                                  "name": "stroke-width",
+                                  "value": "2"
+                                },
+                                {
+                                  "name": "stroke-linecap",
+                                  "value": "round"
+                                },
+                                {
+                                  "name": "stroke-linejoin",
+                                  "value": "round"
+                                },
+                                {
+                                  "name": "aria-hidden",
+                                  "value": "true"
+                                }
+                              ],
+                              "children": [
+                                {
+                                  "node": "html",
+                                  "html": "<path d=\"M5 12h14M13 6l6 6-6 6\"/>"
+                                }
+                              ]
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "name": "Cleis"
+    },
+    {
+      "id": "cleis-privacy",
+      "path": "/cleis/privacy/",
+      "layout": "base",
+      "props": {
+        "seo": {
+          "description": "How Cleis handles your data, including data received from Google and Microsoft.",
+          "title": "Privacy policy — Cleis"
+        }
+      },
+      "body": [
+        {
+          "node": "element",
+          "id": "381d99gy",
+          "tag": "nav",
+          "attrs": [
+            {
+              "name": "class",
+              "value": "phone-nav"
+            },
+            {
+              "name": "data-revel-spy",
+              "value": "section"
+            },
+            {
+              "name": "aria-label",
+              "value": "Sections"
+            }
+          ],
+          "children": [
+            {
+              "node": "element",
+              "id": "es0dslmz",
+              "tag": "a",
+              "attrs": [
+                {
+                  "name": "class",
+                  "value": "phone-nav-link"
+                },
+                {
+                  "name": "href",
+                  "value": "#info"
+                }
+              ],
+              "children": [
+                {
+                  "node": "text",
+                  "text": "Info"
+                }
+              ]
+            },
+            {
+              "node": "element",
+              "id": "hr96g67q",
+              "tag": "a",
+              "attrs": [
+                {
+                  "name": "class",
+                  "value": "phone-nav-link"
+                },
+                {
+                  "name": "href",
+                  "value": "#policy"
+                }
+              ],
+              "children": [
+                {
+                  "node": "text",
+                  "text": "Policy"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "node": "element",
+          "id": "d6c3anre",
+          "tag": "div",
+          "attrs": [
+            {
+              "name": "class",
+              "value": "layout layout--project"
+            }
+          ],
+          "children": [
+            {
+              "node": "element",
+              "id": "scu81r80",
+              "tag": "aside",
+              "attrs": [
+                {
+                  "name": "class",
+                  "value": "sidebar"
+                },
+                {
+                  "name": "id",
+                  "value": "info"
+                }
+              ],
+              "children": [
+                {
+                  "node": "element",
+                  "id": "hglq45b2",
+                  "tag": "div",
+                  "attrs": [
+                    {
+                      "name": "class",
+                      "value": "scroll-progress"
+                    },
+                    {
+                      "name": "data-revel-progress",
+                      "value": "parent"
+                    },
+                    {
+                      "name": "aria-hidden",
+                      "value": "true"
+                    }
+                  ],
+                  "children": [
+                    {
+                      "node": "element",
+                      "id": "k53ntmoe",
+                      "tag": "div",
+                      "attrs": [
+                        {
+                          "name": "class",
+                          "value": "scroll-progress-fill"
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "node": "element",
+                  "id": "jzdpnluv",
+                  "tag": "div",
+                  "attrs": [
+                    {
+                      "name": "class",
+                      "value": "sidebar-content"
+                    }
+                  ],
+                  "children": [
+                    {
+                      "node": "element",
+                      "id": "plwgu91o",
+                      "tag": "header",
+                      "attrs": [
+                        {
+                          "name": "class",
+                          "value": "project-intro"
+                        },
+                        {
+                          "name": "id",
+                          "value": "top"
+                        },
+                        {
+                          "name": "data-revel-appear",
+                          "value": "fade dur=1.2 delay=0"
+                        }
+                      ],
+                      "children": [
+                        {
+                          "node": "element",
+                          "id": "ot5kx71h",
+                          "tag": "a",
+                          "attrs": [
+                            {
+                              "name": "class",
+                              "value": "back-link"
+                            },
+                            {
+                              "name": "href",
+                              "value": "/cleis/"
+                            }
+                          ],
+                          "children": [
+                            {
+                              "node": "element",
+                              "id": "t6up3tyz",
+                              "tag": "svg",
+                              "attrs": [
+                                {
+                                  "name": "class",
+                                  "value": "icone back-link-icon"
+                                },
+                                {
+                                  "name": "data-icon",
+                                  "value": "fleche-gauche"
+                                },
+                                {
+                                  "name": "viewBox",
+                                  "value": "0 0 24 24"
+                                },
+                                {
+                                  "name": "width",
+                                  "value": "24"
+                                },
+                                {
+                                  "name": "height",
+                                  "value": "24"
+                                },
+                                {
+                                  "name": "fill",
+                                  "value": "none"
+                                },
+                                {
+                                  "name": "stroke",
+                                  "value": "currentColor"
+                                },
+                                {
+                                  "name": "stroke-width",
+                                  "value": "2"
+                                },
+                                {
+                                  "name": "stroke-linecap",
+                                  "value": "round"
+                                },
+                                {
+                                  "name": "stroke-linejoin",
+                                  "value": "round"
+                                },
+                                {
+                                  "name": "aria-hidden",
+                                  "value": "true"
+                                }
+                              ],
+                              "children": [
+                                {
+                                  "node": "html",
+                                  "html": "<path d=\"M19 12H5M11 6l-6 6 6 6\"/>"
+                                }
+                              ]
+                            },
+                            {
+                              "node": "element",
+                              "id": "t7ga5mzu",
+                              "tag": "span",
+                              "children": [
+                                {
+                                  "node": "text",
+                                  "text": "Cleis"
+                                }
+                              ]
+                            }
+                          ]
+                        },
+                        {
+                          "node": "element",
+                          "id": "57867bc0",
+                          "tag": "h1",
+                          "attrs": [
+                            {
+                              "name": "class",
+                              "value": "project-title"
+                            }
+                          ],
+                          "children": [
+                            {
+                              "node": "text",
+                              "text": "Privacy policy"
+                            }
+                          ]
+                        },
+                        {
+                          "node": "element",
+                          "id": "kw0bswh6",
+                          "tag": "p",
+                          "attrs": [
+                            {
+                              "name": "class",
+                              "value": "project-overview text-lead text-muted text-balance"
+                            }
+                          ],
+                          "children": [
+                            {
+                              "node": "text",
+                              "text": "How Cleis handles your data, including data received from Google and Microsoft."
+                            }
+                          ]
+                        }
+                      ]
+                    },
+                    {
+                      "node": "element",
+                      "id": "nphd1tce",
+                      "tag": "section",
+                      "attrs": [
+                        {
+                          "name": "class",
+                          "value": "section project-facts"
+                        },
+                        {
+                          "name": "aria-label",
+                          "value": "Details"
+                        },
+                        {
+                          "name": "data-revel-appear",
+                          "value": "fade dur=1.5 delay=0.1"
+                        }
+                      ],
+                      "children": [
+                        {
+                          "node": "element",
+                          "id": "vwnmgzcu",
+                          "tag": "div",
+                          "attrs": [
+                            {
+                              "name": "class",
+                              "value": "facts"
+                            }
+                          ],
+                          "children": [
+                            {
+                              "node": "use",
+                              "id": "ritwilo8",
+                              "component": "fact",
+                              "args": {
+                                "label": "\"Updated\"",
+                                "value": "\"27 November 2026\""
+                              }
+                            },
+                            {
+                              "node": "use",
+                              "id": "4jsivyly",
+                              "component": "fact",
+                              "args": {
+                                "label": "\"App\"",
+                                "value": "\"Cleis for Windows and macOS\""
+                              }
+                            },
+                            {
+                              "node": "use",
+                              "id": "dpunx2u6",
+                              "component": "fact",
+                              "args": {
+                                "label": "\"Data sent to MATV\"",
+                                "value": "\"None\""
+                              }
+                            }
+                          ]
+                        }
+                      ]
+                    },
+                    {
+                      "node": "use",
+                      "id": "rq6tqa5k",
+                      "component": "contact"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "node": "element",
+              "id": "6eer8sbi",
+              "tag": "main",
+              "attrs": [
+                {
+                  "name": "class",
+                  "value": "work"
+                },
+                {
+                  "name": "id",
+                  "value": "policy"
+                }
+              ],
+              "children": [
+                {
+                  "node": "element",
+                  "id": "3b6m0j1c",
+                  "tag": "div",
+                  "attrs": [
+                    {
+                      "name": "class",
+                      "value": "scroll-progress"
+                    },
+                    {
+                      "name": "data-revel-progress",
+                      "value": "parent"
+                    },
+                    {
+                      "name": "aria-hidden",
+                      "value": "true"
+                    }
+                  ],
+                  "children": [
+                    {
+                      "node": "element",
+                      "id": "xsw2cv80",
+                      "tag": "div",
+                      "attrs": [
+                        {
+                          "name": "class",
+                          "value": "scroll-progress-fill"
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "node": "element",
+                  "id": "43mhav4p",
+                  "tag": "div",
+                  "attrs": [
+                    {
+                      "name": "class",
+                      "value": "policy"
+                    }
+                  ],
+                  "children": [
+                    {
+                      "node": "element",
+                      "id": "qc1p5u4y",
+                      "tag": "section",
+                      "attrs": [
+                        {
+                          "name": "class",
+                          "value": "section section--flush"
+                        },
+                        {
+                          "name": "data-revel-appear",
+                          "value": "fade dur=1.5 delay=0.1"
+                        }
+                      ],
+                      "children": [
+                        {
+                          "node": "element",
+                          "id": "pmlne98r",
+                          "tag": "h2",
+                          "attrs": [
+                            {
+                              "name": "class",
+                              "value": "section-title"
+                            }
+                          ],
+                          "children": [
+                            {
+                              "node": "text",
+                              "text": "In short."
+                            }
+                          ]
+                        },
+                        {
+                          "node": "element",
+                          "id": "la13ncja",
+                          "tag": "div",
+                          "attrs": [
+                            {
+                              "name": "class",
+                              "value": "rich-text text-body"
+                            }
+                          ],
+                          "children": [
+                            {
+                              "node": "element",
+                              "id": "cx8tefy7",
+                              "tag": "ul",
+                              "children": [
+                                {
+                                  "node": "element",
+                                  "id": "c7dgxi6f",
+                                  "tag": "li",
+                                  "children": [
+                                    {
+                                      "node": "text",
+                                      "text": "There is no Cleis account and no Cleis server run by us. MATV never receives your passwords, your contacts, or any data from your Google or Microsoft account."
+                                    }
+                                  ]
+                                },
+                                {
+                                  "node": "element",
+                                  "id": "4bwldujf",
+                                  "tag": "li",
+                                  "children": [
+                                    {
+                                      "node": "text",
+                                      "text": "Cleis has no advertising, no analytics and no tracking."
+                                    }
+                                  ]
+                                },
+                                {
+                                  "node": "element",
+                                  "id": "ye3ks3x2",
+                                  "tag": "li",
+                                  "children": [
+                                    {
+                                      "node": "text",
+                                      "text": "Your vault is encrypted on your computer. When you choose to keep a copy elsewhere, that copy is the same encrypted file."
+                                    }
+                                  ]
+                                },
+                                {
+                                  "node": "element",
+                                  "id": "v54iic3w",
+                                  "tag": "li",
+                                  "children": [
+                                    {
+                                      "node": "text",
+                                      "text": "Data received from Google and Microsoft is used only to keep your vault in step between your computers and to sign you in to your organization. It is never sold, never used for advertising and never used to train AI models."
+                                    }
+                                  ]
+                                }
+                              ]
+                            }
+                          ]
+                        }
+                      ]
+                    },
+                    {
+                      "node": "element",
+                      "id": "swyo6dt9",
+                      "tag": "section",
+                      "attrs": [
+                        {
+                          "name": "class",
+                          "value": "section"
+                        },
+                        {
+                          "name": "data-revel-appear",
+                          "value": "fade dur=1.5 delay=0.1"
+                        }
+                      ],
+                      "children": [
+                        {
+                          "node": "element",
+                          "id": "onudud4a",
+                          "tag": "h2",
+                          "attrs": [
+                            {
+                              "name": "class",
+                              "value": "section-title"
+                            }
+                          ],
+                          "children": [
+                            {
+                              "node": "text",
+                              "text": "What Cleis keeps on your computer."
+                            }
+                          ]
+                        },
+                        {
+                          "node": "element",
+                          "id": "qcg2lp6t",
+                          "tag": "div",
+                          "attrs": [
+                            {
+                              "name": "class",
+                              "value": "rich-text text-body"
+                            }
+                          ],
+                          "children": [
+                            {
+                              "node": "element",
+                              "id": "otnih60j",
+                              "tag": "p",
+                              "children": [
+                                {
+                                  "node": "text",
+                                  "text": "Everything you put in Cleis (passwords, usernames, web addresses, two-factor secrets, recovery keys, notes, contacts, settings) is kept in a vault file on your computer. The vault is sealed with AES-256-GCM, with a key derived from your password by Argon2id. Your password is never written to disk and never sent anywhere."
+                                }
+                              ]
+                            },
+                            {
+                              "node": "element",
+                              "id": "oft684m2",
+                              "tag": "p",
+                              "children": [
+                                {
+                                  "node": "text",
+                                  "text": "If you choose to open Cleis with a PIN, Windows Hello, Touch ID or without typing anything, the key that opens the vault is protected by your operating system (Windows data protection, macOS Keychain) on that computer only."
+                                }
+                              ]
+                            },
+                            {
+                              "node": "element",
+                              "id": "sfihqpdj",
+                              "tag": "p",
+                              "children": [
+                                {
+                                  "node": "text",
+                                  "text": "The sign-in tokens Cleis needs to reach the places where you keep a copy of your vault (GitHub, Microsoft, Google, an SFTP server) are kept inside the encrypted vault. Dated backups are encrypted copies of the vault kept on your computer."
+                                }
+                              ]
+                            }
+                          ]
+                        }
+                      ]
+                    },
+                    {
+                      "node": "element",
+                      "id": "bz7n0nmw",
+                      "tag": "section",
+                      "attrs": [
+                        {
+                          "name": "class",
+                          "value": "section"
+                        },
+                        {
+                          "name": "data-revel-appear",
+                          "value": "fade dur=1.5 delay=0.1"
+                        }
+                      ],
+                      "children": [
+                        {
+                          "node": "element",
+                          "id": "onvv4y6q",
+                          "tag": "h2",
+                          "attrs": [
+                            {
+                              "name": "class",
+                              "value": "section-title"
+                            }
+                          ],
+                          "children": [
+                            {
+                              "node": "text",
+                              "text": "Copies you choose to keep elsewhere."
+                            }
+                          ]
+                        },
+                        {
+                          "node": "element",
+                          "id": "r8aoirlb",
+                          "tag": "div",
+                          "attrs": [
+                            {
+                              "name": "class",
+                              "value": "rich-text text-body"
+                            }
+                          ],
+                          "children": [
+                            {
+                              "node": "element",
+                              "id": "d31ksveq",
+                              "tag": "p",
+                              "children": [
+                                {
+                                  "node": "text",
+                                  "text": "To find your vault on another computer, you can choose a place where Cleis keeps an encrypted copy of it: a private GitHub repository, an SFTP server, a folder kept by a sync app, the app folder of your OneDrive, or the hidden app data folder of your Google Drive. Cleis sends that place only the encrypted vault file. The provider stores it under its own terms but cannot read it."
+                                }
+                              ]
+                            },
+                            {
+                              "node": "element",
+                              "id": "n1fej1z4",
+                              "tag": "p",
+                              "children": [
+                                {
+                                  "node": "text",
+                                  "text": "If you also chose to open Cleis without a password, the key of the vault is kept next to it in the same place, so that a new computer signed in to the same account opens your vault without typing anything. Anyone who gets into that account can then open your vault."
+                                }
+                              ]
+                            }
+                          ]
+                        }
+                      ]
+                    },
+                    {
+                      "node": "element",
+                      "id": "mrpsjlr8",
+                      "tag": "section",
+                      "attrs": [
+                        {
+                          "name": "class",
+                          "value": "section"
+                        },
+                        {
+                          "name": "data-revel-appear",
+                          "value": "fade dur=1.5 delay=0.1"
+                        }
+                      ],
+                      "children": [
+                        {
+                          "node": "element",
+                          "id": "1fd0yg5l",
+                          "tag": "h2",
+                          "attrs": [
+                            {
+                              "name": "class",
+                              "value": "section-title"
+                            }
+                          ],
+                          "children": [
+                            {
+                              "node": "text",
+                              "text": "Data from Google."
+                            }
+                          ]
+                        },
+                        {
+                          "node": "element",
+                          "id": "imff2hjk",
+                          "tag": "div",
+                          "attrs": [
+                            {
+                              "name": "class",
+                              "value": "rich-text text-body"
+                            }
+                          ],
+                          "children": [
+                            {
+                              "node": "element",
+                              "id": "suw0dpvh",
+                              "tag": "p",
+                              "children": [
+                                {
+                                  "node": "text",
+                                  "text": "Cleis asks Google only for these permissions, and only when you choose Google Drive as the place for your vault or sign in with Google to an organization that offers it."
+                                }
+                              ]
+                            },
+                            {
+                              "node": "element",
+                              "id": "m262ohdb",
+                              "tag": "h3",
+                              "children": [
+                                {
+                                  "node": "text",
+                                  "text": "drive.appdata"
+                                }
+                              ]
+                            },
+                            {
+                              "node": "element",
+                              "id": "fj5vu4fu",
+                              "tag": "p",
+                              "children": [
+                                {
+                                  "node": "text",
+                                  "text": "Create, read, update and delete the Cleis vault file in the hidden app data folder of your Google Drive. Cleis cannot see, open or change any other file of your Drive, and the folder is not shown in your Drive."
+                                }
+                              ]
+                            },
+                            {
+                              "node": "element",
+                              "id": "sg9n8c08",
+                              "tag": "h3",
+                              "children": [
+                                {
+                                  "node": "text",
+                                  "text": "openid, email, profile"
+                                }
+                              ]
+                            },
+                            {
+                              "node": "element",
+                              "id": "2tqaqy3u",
+                              "tag": "p",
+                              "children": [
+                                {
+                                  "node": "text",
+                                  "text": "Know which Google account is connected: its email address and account identifier. Google may include your name and picture in the sign-in token; Cleis does not use or keep them."
+                                }
+                              ]
+                            },
+                            {
+                              "node": "element",
+                              "id": "gmbhvkwg",
+                              "tag": "h3",
+                              "children": [
+                                {
+                                  "node": "text",
+                                  "text": "How it is used"
+                                }
+                              ]
+                            },
+                            {
+                              "node": "element",
+                              "id": "396hplwd",
+                              "tag": "ul",
+                              "children": [
+                                {
+                                  "node": "element",
+                                  "id": "6ea90npi",
+                                  "tag": "li",
+                                  "children": [
+                                    {
+                                      "node": "text",
+                                      "text": "Your vault file in the app data folder is read and written only to keep your vault in step between your computers. Its content is encrypted before it leaves your computer."
+                                    }
+                                  ]
+                                },
+                                {
+                                  "node": "element",
+                                  "id": "c8xcwtgj",
+                                  "tag": "li",
+                                  "children": [
+                                    {
+                                      "node": "text",
+                                      "text": "When you sign in with Google to an organization, the sign-in token goes once to that organization's own server, which checks it and records the account identifier to recognise you next time. That server is run by your organization, not by MATV."
+                                    }
+                                  ]
+                                },
+                                {
+                                  "node": "element",
+                                  "id": "r1sr4a0m",
+                                  "tag": "li",
+                                  "children": [
+                                    {
+                                      "node": "text",
+                                      "text": "The tokens that let Cleis reach your Drive are kept in your encrypted vault on your computer. They are not sent to MATV or to anyone else."
+                                    }
+                                  ]
+                                }
+                              ]
+                            },
+                            {
+                              "node": "element",
+                              "id": "awz69qts",
+                              "tag": "h3",
+                              "children": [
+                                {
+                                  "node": "text",
+                                  "text": "Sharing"
+                                }
+                              ]
+                            },
+                            {
+                              "node": "element",
+                              "id": "trvtp6ms",
+                              "tag": "p",
+                              "children": [
+                                {
+                                  "node": "text",
+                                  "text": "Data received from Google is not sold, not shared with or transferred to anyone, not used for advertising, not used to train artificial intelligence or machine learning models, and not read by anyone at MATV."
+                                }
+                              ]
+                            },
+                            {
+                              "node": "element",
+                              "id": "uw21n88q",
+                              "tag": "p",
+                              "children": [
+                                {
+                                  "node": "text",
+                                  "text": "Cleis's use and transfer to any other app of information received from Google APIs will adhere to the "
+                                },
+                                {
+                                  "node": "element",
+                                  "id": "oh13h4wt",
+                                  "tag": "a",
+                                  "attrs": [
+                                    {
+                                      "name": "class",
+                                      "value": "text-link"
+                                    },
+                                    {
+                                      "name": "href",
+                                      "value": "https://developers.google.com/terms/api-services-user-data-policy"
+                                    },
+                                    {
+                                      "name": "target",
+                                      "value": "_blank"
+                                    },
+                                    {
+                                      "name": "rel",
+                                      "value": "noopener"
+                                    }
+                                  ],
+                                  "children": [
+                                    {
+                                      "node": "text",
+                                      "text": "Google API Services User Data Policy"
+                                    }
+                                  ]
+                                },
+                                {
+                                  "node": "text",
+                                  "text": ", including the Limited Use requirements."
+                                }
+                              ]
+                            },
+                            {
+                              "node": "element",
+                              "id": "jbhtj78c",
+                              "tag": "h3",
+                              "children": [
+                                {
+                                  "node": "text",
+                                  "text": "Removing access"
+                                }
+                              ]
+                            },
+                            {
+                              "node": "element",
+                              "id": "m211s8d5",
+                              "tag": "p",
+                              "children": [
+                                {
+                                  "node": "text",
+                                  "text": "Remove the place in Cleis (Settings › Account), then revoke Cleis in your Google Account ("
+                                },
+                                {
+                                  "node": "element",
+                                  "id": "lcigdmgt",
+                                  "tag": "a",
+                                  "attrs": [
+                                    {
+                                      "name": "class",
+                                      "value": "text-link"
+                                    },
+                                    {
+                                      "name": "href",
+                                      "value": "https://myaccount.google.com/connections"
+                                    },
+                                    {
+                                      "name": "target",
+                                      "value": "_blank"
+                                    },
+                                    {
+                                      "name": "rel",
+                                      "value": "noopener"
+                                    }
+                                  ],
+                                  "children": [
+                                    {
+                                      "node": "text",
+                                      "text": "Third-party apps and services"
+                                    }
+                                  ]
+                                },
+                                {
+                                  "node": "text",
+                                  "text": "). To delete the copy kept in your Drive: Google Drive › Settings › Manage apps › Cleis › Delete hidden app data."
+                                }
+                              ]
+                            }
+                          ]
+                        }
+                      ]
+                    },
+                    {
+                      "node": "element",
+                      "id": "wrxfg8fk",
+                      "tag": "section",
+                      "attrs": [
+                        {
+                          "name": "class",
+                          "value": "section"
+                        },
+                        {
+                          "name": "data-revel-appear",
+                          "value": "fade dur=1.5 delay=0.1"
+                        }
+                      ],
+                      "children": [
+                        {
+                          "node": "element",
+                          "id": "5bgphc7l",
+                          "tag": "h2",
+                          "attrs": [
+                            {
+                              "name": "class",
+                              "value": "section-title"
+                            }
+                          ],
+                          "children": [
+                            {
+                              "node": "text",
+                              "text": "Data from Microsoft."
+                            }
+                          ]
+                        },
+                        {
+                          "node": "element",
+                          "id": "rtkoh60j",
+                          "tag": "div",
+                          "attrs": [
+                            {
+                              "name": "class",
+                              "value": "rich-text text-body"
+                            }
+                          ],
+                          "children": [
+                            {
+                              "node": "element",
+                              "id": "d7rvsp92",
+                              "tag": "p",
+                              "children": [
+                                {
+                                  "node": "text",
+                                  "text": "With OneDrive as the place for your vault, Cleis asks Microsoft for access to its own app folder in your OneDrive (Files.ReadWrite.AppFolder), to stay connected without asking you again (offline_access) and to know which account is connected (User.Read). It reads and writes only the encrypted vault file in that folder. Signing in with Microsoft to an organization works as described for Google above."
+                                }
+                              ]
+                            },
+                            {
+                              "node": "element",
+                              "id": "c277uk90",
+                              "tag": "p",
+                              "children": [
+                                {
+                                  "node": "text",
+                                  "text": "The same rules apply: not sold, not shared, not used for advertising or to train AI models."
+                                }
+                              ]
+                            },
+                            {
+                              "node": "element",
+                              "id": "902jx7gw",
+                              "tag": "p",
+                              "children": [
+                                {
+                                  "node": "text",
+                                  "text": "You can revoke Cleis at "
+                                },
+                                {
+                                  "node": "element",
+                                  "id": "wro7897i",
+                                  "tag": "a",
+                                  "attrs": [
+                                    {
+                                      "name": "class",
+                                      "value": "text-link"
+                                    },
+                                    {
+                                      "name": "href",
+                                      "value": "https://account.live.com/consent/Manage"
+                                    },
+                                    {
+                                      "name": "target",
+                                      "value": "_blank"
+                                    },
+                                    {
+                                      "name": "rel",
+                                      "value": "noopener"
+                                    }
+                                  ],
+                                  "children": [
+                                    {
+                                      "node": "text",
+                                      "text": "account.live.com/consent/Manage"
+                                    }
+                                  ]
+                                },
+                                {
+                                  "node": "text",
+                                  "text": " (personal accounts) or "
+                                },
+                                {
+                                  "node": "element",
+                                  "id": "bukfoydi",
+                                  "tag": "a",
+                                  "attrs": [
+                                    {
+                                      "name": "class",
+                                      "value": "text-link"
+                                    },
+                                    {
+                                      "name": "href",
+                                      "value": "https://myapps.microsoft.com"
+                                    },
+                                    {
+                                      "name": "target",
+                                      "value": "_blank"
+                                    },
+                                    {
+                                      "name": "rel",
+                                      "value": "noopener"
+                                    }
+                                  ],
+                                  "children": [
+                                    {
+                                      "node": "text",
+                                      "text": "myapps.microsoft.com"
+                                    }
+                                  ]
+                                },
+                                {
+                                  "node": "text",
+                                  "text": " (work or school accounts)."
+                                }
+                              ]
+                            }
+                          ]
+                        }
+                      ]
+                    },
+                    {
+                      "node": "element",
+                      "id": "94uqj40s",
+                      "tag": "section",
+                      "attrs": [
+                        {
+                          "name": "class",
+                          "value": "section"
+                        },
+                        {
+                          "name": "data-revel-appear",
+                          "value": "fade dur=1.5 delay=0.1"
+                        }
+                      ],
+                      "children": [
+                        {
+                          "node": "element",
+                          "id": "d8cy1x8d",
+                          "tag": "h2",
+                          "attrs": [
+                            {
+                              "name": "class",
+                              "value": "section-title"
+                            }
+                          ],
+                          "children": [
+                            {
+                              "node": "text",
+                              "text": "Organizations."
+                            }
+                          ]
+                        },
+                        {
+                          "node": "element",
+                          "id": "9szxbeyr",
+                          "tag": "div",
+                          "attrs": [
+                            {
+                              "name": "class",
+                              "value": "rich-text text-body"
+                            }
+                          ],
+                          "children": [
+                            {
+                              "node": "element",
+                              "id": "vdukqrtf",
+                              "tag": "p",
+                              "children": [
+                                {
+                                  "node": "text",
+                                  "text": "When you join an organization, its server receives the profile you set in Cleis (name, email address, photo), the encrypted items of the folders it shares with you, and the activity its policy asks for. That server is installed and run by the organization (on its NAS, its own server, a computer of the office, or a shared folder), which is responsible for that data."
+                                }
+                              ]
+                            }
+                          ]
+                        }
+                      ]
+                    },
+                    {
+                      "node": "element",
+                      "id": "v635pyug",
+                      "tag": "section",
+                      "attrs": [
+                        {
+                          "name": "class",
+                          "value": "section"
+                        },
+                        {
+                          "name": "data-revel-appear",
+                          "value": "fade dur=1.5 delay=0.1"
+                        }
+                      ],
+                      "children": [
+                        {
+                          "node": "element",
+                          "id": "5klp9ltg",
+                          "tag": "h2",
+                          "attrs": [
+                            {
+                              "name": "class",
+                              "value": "section-title"
+                            }
+                          ],
+                          "children": [
+                            {
+                              "node": "text",
+                              "text": "Connections Cleis makes."
+                            }
+                          ]
+                        },
+                        {
+                          "node": "element",
+                          "id": "7tcf7p03",
+                          "tag": "div",
+                          "attrs": [
+                            {
+                              "name": "class",
+                              "value": "rich-text text-body"
+                            }
+                          ],
+                          "children": [
+                            {
+                              "node": "element",
+                              "id": "qn7tnvcb",
+                              "tag": "ul",
+                              "children": [
+                                {
+                                  "node": "element",
+                                  "id": "15otpea9",
+                                  "tag": "li",
+                                  "children": [
+                                    {
+                                      "node": "text",
+                                      "text": "GitHub, to look for a new version of Cleis. As with any web request, GitHub sees your computer's IP address."
+                                    }
+                                  ]
+                                },
+                                {
+                                  "node": "element",
+                                  "id": "fiy1ij7t",
+                                  "tag": "li",
+                                  "children": [
+                                    {
+                                      "node": "text",
+                                      "text": "The places you chose for your vault, and the server of your organization."
+                                    }
+                                  ]
+                                },
+                                {
+                                  "node": "element",
+                                  "id": "xzy8pn9a",
+                                  "tag": "li",
+                                  "children": [
+                                    {
+                                      "node": "text",
+                                      "text": "The sign-in pages of GitHub, Google or Microsoft, opened in your browser when you connect an account."
+                                    }
+                                  ]
+                                }
+                              ]
+                            }
+                          ]
+                        }
+                      ]
+                    },
+                    {
+                      "node": "element",
+                      "id": "2ndjc597",
+                      "tag": "section",
+                      "attrs": [
+                        {
+                          "name": "class",
+                          "value": "section"
+                        },
+                        {
+                          "name": "data-revel-appear",
+                          "value": "fade dur=1.5 delay=0.1"
+                        }
+                      ],
+                      "children": [
+                        {
+                          "node": "element",
+                          "id": "1o1jegzn",
+                          "tag": "h2",
+                          "attrs": [
+                            {
+                              "name": "class",
+                              "value": "section-title"
+                            }
+                          ],
+                          "children": [
+                            {
+                              "node": "text",
+                              "text": "Keeping and deleting your data."
+                            }
+                          ]
+                        },
+                        {
+                          "node": "element",
+                          "id": "729t21mw",
+                          "tag": "div",
+                          "attrs": [
+                            {
+                              "name": "class",
+                              "value": "rich-text text-body"
+                            }
+                          ],
+                          "children": [
+                            {
+                              "node": "element",
+                              "id": "c8w8hs1n",
+                              "tag": "p",
+                              "children": [
+                                {
+                                  "node": "text",
+                                  "text": "Your data stays on your computer, and in the places you chose, until you delete it. Settings › Account › Delete account removes the vault and its backups from your computer and, if you tick it, the copy in your sync place. Uninstalling Cleis leaves the vault file in place, so that you can open it again later."
+                                }
+                              ]
+                            }
+                          ]
+                        }
+                      ]
+                    },
+                    {
+                      "node": "element",
+                      "id": "lcfmpqh7",
+                      "tag": "section",
+                      "attrs": [
+                        {
+                          "name": "class",
+                          "value": "section"
+                        },
+                        {
+                          "name": "data-revel-appear",
+                          "value": "fade dur=1.5 delay=0.1"
+                        }
+                      ],
+                      "children": [
+                        {
+                          "node": "element",
+                          "id": "3k7e8aud",
+                          "tag": "h2",
+                          "attrs": [
+                            {
+                              "name": "class",
+                              "value": "section-title"
+                            }
+                          ],
+                          "children": [
+                            {
+                              "node": "text",
+                              "text": "Children."
+                            }
+                          ]
+                        },
+                        {
+                          "node": "element",
+                          "id": "t7tabhpn",
+                          "tag": "div",
+                          "attrs": [
+                            {
+                              "name": "class",
+                              "value": "rich-text text-body"
+                            }
+                          ],
+                          "children": [
+                            {
+                              "node": "element",
+                              "id": "kl593g21",
+                              "tag": "p",
+                              "children": [
+                                {
+                                  "node": "text",
+                                  "text": "Cleis is not directed to children under 13."
+                                }
+                              ]
+                            }
+                          ]
+                        }
+                      ]
+                    },
+                    {
+                      "node": "element",
+                      "id": "1dsy86us",
+                      "tag": "section",
+                      "attrs": [
+                        {
+                          "name": "class",
+                          "value": "section"
+                        },
+                        {
+                          "name": "data-revel-appear",
+                          "value": "fade dur=1.5 delay=0.1"
+                        }
+                      ],
+                      "children": [
+                        {
+                          "node": "element",
+                          "id": "78i2co0k",
+                          "tag": "h2",
+                          "attrs": [
+                            {
+                              "name": "class",
+                              "value": "section-title"
+                            }
+                          ],
+                          "children": [
+                            {
+                              "node": "text",
+                              "text": "Changes and contact."
+                            }
+                          ]
+                        },
+                        {
+                          "node": "element",
+                          "id": "ie3m5asm",
+                          "tag": "div",
+                          "attrs": [
+                            {
+                              "name": "class",
+                              "value": "rich-text text-body"
+                            }
+                          ],
+                          "children": [
+                            {
+                              "node": "element",
+                              "id": "l4b4z32a",
+                              "tag": "p",
+                              "children": [
+                                {
+                                  "node": "text",
+                                  "text": "Changes to this policy are published on this page with a new date. Questions about this policy: "
+                                },
+                                {
+                                  "node": "element",
+                                  "id": "miw08a01",
+                                  "tag": "a",
+                                  "attrs": [
+                                    {
+                                      "name": "class",
+                                      "value": "text-link"
+                                    },
+                                    {
+                                      "name": "href",
+                                      "value": "mailto:matthis.vny@gmail.com"
+                                    }
+                                  ],
+                                  "children": [
+                                    {
+                                      "node": "text",
+                                      "text": "matthis.vny@gmail.com"
+                                    }
+                                  ]
+                                },
+                                {
+                                  "node": "text",
+                                  "text": "."
+                                }
+                              ]
+                            }
+                          ]
+                        }
+                      ]
+                    },
+                    {
+                      "node": "element",
+                      "id": "wlcynret",
+                      "tag": "div",
+                      "attrs": [
+                        {
+                          "name": "class",
+                          "value": "project-end"
+                        }
+                      ],
+                      "children": [
+                        {
+                          "node": "use",
+                          "id": "wdfszw9h",
+                          "component": "button",
+                          "args": {
+                            "label": "\"Cleis\"",
+                            "link": "\"/cleis/\""
+                          }
+                        },
+                        {
+                          "node": "element",
+                          "id": "149ockoc",
+                          "tag": "a",
+                          "attrs": [
+                            {
+                              "name": "class",
+                              "value": "back-to-top back-to-top--project-end"
+                            },
+                            {
+                              "name": "href",
+                              "value": "#top"
+                            },
+                            {
+                              "name": "aria-label",
+                              "value": "Back to top"
+                            }
+                          ],
+                          "children": [
+                            {
+                              "node": "element",
+                              "id": "dnl88ovw",
+                              "tag": "svg",
+                              "attrs": [
+                                {
+                                  "name": "class",
+                                  "value": "icone back-to-top-icon"
+                                },
+                                {
+                                  "name": "data-icon",
+                                  "value": "fleche-droite"
+                                },
+                                {
+                                  "name": "viewBox",
+                                  "value": "0 0 24 24"
+                                },
+                                {
+                                  "name": "width",
+                                  "value": "24"
+                                },
+                                {
+                                  "name": "height",
+                                  "value": "24"
+                                },
+                                {
+                                  "name": "fill",
+                                  "value": "none"
+                                },
+                                {
+                                  "name": "stroke",
+                                  "value": "currentColor"
+                                },
+                                {
+                                  "name": "stroke-width",
+                                  "value": "2"
+                                },
+                                {
+                                  "name": "stroke-linecap",
+                                  "value": "round"
+                                },
+                                {
+                                  "name": "stroke-linejoin",
+                                  "value": "round"
+                                },
+                                {
+                                  "name": "aria-hidden",
+                                  "value": "true"
+                                }
+                              ],
+                              "children": [
+                                {
+                                  "node": "html",
+                                  "html": "<path d=\"M5 12h14M13 6l6 6-6 6\"/>"
+                                }
+                              ]
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "name": "Cleis — Privacy policy"
     }
   ],
   "layouts": [
@@ -7350,6 +9807,75 @@
       },
       {
         "item": "rule",
+        "id": "xy2hu1qh",
+        "selector": ".policy",
+        "decls": [
+          {
+            "prop": "display",
+            "value": "flex"
+          },
+          {
+            "prop": "flex-direction",
+            "value": "column"
+          },
+          {
+            "prop": "gap",
+            "value": "60px"
+          },
+          {
+            "prop": "max-width",
+            "value": "720px"
+          },
+          {
+            "prop": "padding",
+            "value": "24px 20px 20px 0"
+          }
+        ]
+      },
+      {
+        "item": "rule",
+        "id": "l06p9qhw",
+        "selector": ".section.section--flush",
+        "decls": [
+          {
+            "prop": "border-top-width",
+            "value": "0"
+          },
+          {
+            "prop": "padding-top",
+            "value": "0"
+          }
+        ]
+      },
+      {
+        "item": "rule",
+        "id": "l9rkfc2p",
+        "selector": ".rich-text ul",
+        "decls": [
+          {
+            "prop": "display",
+            "value": "flex"
+          },
+          {
+            "prop": "flex-direction",
+            "value": "column"
+          },
+          {
+            "prop": "gap",
+            "value": "10px"
+          },
+          {
+            "prop": "margin",
+            "value": "0"
+          },
+          {
+            "prop": "padding-left",
+            "value": "18px"
+          }
+        ]
+      },
+      {
+        "item": "rule",
         "id": "miq3rrdu",
         "selector": ".sidebar",
         "media": "(max-width: 1199px)",
@@ -7393,6 +9919,18 @@
           {
             "prop": "overflow",
             "value": "visible"
+          }
+        ]
+      },
+      {
+        "item": "rule",
+        "id": "fshzd16h",
+        "selector": ".policy",
+        "media": "(max-width: 809px)",
+        "decls": [
+          {
+            "prop": "padding",
+            "value": "0 20px 20px"
           }
         ]
       }
