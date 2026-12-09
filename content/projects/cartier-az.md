@@ -5,7 +5,7 @@ overview: "Storyboarded and created the 3D Plane model, animated and integrated 
 cover: "/media/projects/cartier-az/cover.png"
 year: "2026"
 client: "Cartier"
-scope: "3D Animation  —Fx Integration — Colorgrading"
+scope: "3D Animation — FX Integration — Colorgrading"
 duration: "4 weeks"
 button_text: ""
 button_link: ""

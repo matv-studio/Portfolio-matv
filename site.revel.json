@@ -63,7 +63,7 @@
         "Data received from Google and Microsoft is used only to keep your vault in step between your computers and to sign you in to your organization. It is never sold, never used for advertising and never used to train AI models.": "Les données reçues de Google et de Microsoft servent uniquement à tenir votre coffre à jour entre vos ordinateurs et à vous connecter à votre organisation. Elles ne sont jamais vendues, jamais utilisées pour la publicité et jamais utilisées pour entraîner des modèles d'IA.",
         "Data received from Google is not sold, not shared with or transferred to anyone, not used for advertising, not used to train artificial intelligence or machine learning models, and not read by anyone at MATV.": "Les données reçues de Google ne sont ni vendues, ni partagées ou transférées à quiconque, ni utilisées pour la publicité, ni utilisées pour entraîner des modèles d'intelligence artificielle ou d'apprentissage automatique, ni lues par qui que ce soit chez MATV.",
         "Data sent to MATV": "Données envoyées à MATV",
-        "Designed and animated beautiful visuals brining clients vision to life": "Conception et animation de superbes visuels, donnant vie à la vision des clients",
+        "Designed and animated beautiful visuals bringing clients vision to life": "Conception et animation de superbes visuels, donnant vie à la vision des clients",
         "Details": "Détails",
         "Digital Artist": "Artiste digital",
         "Digital assets": "Assets digital",
@@ -72,13 +72,13 @@
         "Everything you put in Cleis (passwords, usernames, web addresses, two-factor secrets, recovery keys, notes, contacts, settings) is kept in a vault file on your computer. The vault is sealed with AES-256-GCM, with a key derived from your password by Argon2id. Your password is never written to disk and never sent anywhere.": "Tout ce que vous mettez dans Cleis (mots de passe, identifiants, adresses web, secrets de double authentification, clés de récupération, notes, contacts, réglages) est gardé dans un fichier coffre sur votre ordinateur. Le coffre est scellé avec AES-256-GCM, par une clé tirée de votre mot de passe par Argon2id. Votre mot de passe n'est jamais écrit sur le disque ni envoyé nulle part.",
         "Experience.": "Expérience.",
         "For teams": "Pour les équipes",
-        "Fully utilisizing my skill set in various project ranging from 3D animation, motion deisgn to webdesign and print": "Mettre pleinement à profit mes compétences dans divers projets allant de l'animation 3D et du motion design à la conception web et au print",
+        "Fully utilizing my skill set in various project ranging from 3D animation, motion design to webdesign and print": "Mettre pleinement à profit mes compétences dans divers projets allant de l'animation 3D et du motion design à la conception web et au print",
         "Fx & Integration": "Fx & Intégration",
         "Gallery": "Galerie",
         "Get in touch": "Contactez-moi",
         "GitHub, to look for a new version of Cleis. As with any web request, GitHub sees your computer's IP address.": "GitHub, pour chercher une nouvelle version de Cleis. Comme pour toute requête web, GitHub voit l'adresse IP de votre ordinateur.",
         "Google API Services User Data Policy": "Règle sur les données utilisateur des services d'API Google",
-        "Grapic Designer": "Graphiste",
+        "Graphic Designer": "Graphiste",
         "How Cleis handles your data, including data received from Google and Microsoft.": "Comment Cleis traite vos données, y compris celles reçues de Google et de Microsoft.",
         "How it is used": "Utilisation",
         "I find solutions to your creative and technical problems —": "Je trouve des solutions à vos problèmes créatifs et techniques —",
@@ -152,7 +152,7 @@
         "top — 0.21%": "top — 0,21 %",
         "top — 0.94%": "top — 0,94 %",
         "top — 2.1%": "top — 2,1 %",
-        "© 2025 All rights reserved": "© 2025 Tous droits réservés",
+        "© 2026 All rights reserved": "© 2026 Tous droits réservés",
         "— focused on creativity and efficiency.": "— axé sur la créativité et l'efficacité."
       }
     }
@@ -438,12 +438,41 @@
                                   ],
                                   "children": [
                                     {
-                                      "node": "image",
+                                      "node": "element",
                                       "id": "t8hgsxtu",
-                                      "src": "\"/media/brand/monogram.svg\"",
-                                      "alt": "\"\"",
-                                      "class": "\"profile-monogram\"",
-                                      "loading": "\"eager\""
+                                      "tag": "svg",
+                                      "attrs": [
+                                        {
+                                          "name": "class",
+                                          "value": "profile-monogram"
+                                        },
+                                        {
+                                          "name": "data-icon",
+                                          "value": "monogramme"
+                                        },
+                                        {
+                                          "name": "viewBox",
+                                          "value": "0 0 281.2 219.5"
+                                        },
+                                        {
+                                          "name": "fill",
+                                          "value": "currentColor"
+                                        },
+                                        {
+                                          "name": "stroke",
+                                          "value": "none"
+                                        },
+                                        {
+                                          "name": "aria-hidden",
+                                          "value": "true"
+                                        }
+                                      ],
+                                      "children": [
+                                        {
+                                          "node": "html",
+                                          "html": "<path d=\"M204.9 206.5H259c3.1 0 5.6-2.5 5.6-5.6V95.7c0-5.8-7.8-7.8-10.6-2.6l-54.1 105.2c-1.9 3.7.8 8.1 4.9 8.1Zm57-170.4-84.5 162c-2.7 5.2-8.1 8.5-14 8.5h-131c-8.7 0-15.8-7.1-15.8-15.8v-162c0-8.7 7.1-15.8 15.8-15.8h37.1c7.2 0 13.6 4.9 15.3 11.9l16.7 66c1.2 4.9 7.8 5.8 10.3 1.5l41.6-71.5c2.8-4.9 8-7.8 13.7-7.8h80.8c11.9 0 19.5 12.6 14 23.1Z\"/>"
+                                        }
+                                      ]
                                     },
                                     {
                                       "node": "element",
@@ -835,7 +864,7 @@
                               "id": "brsfwc2d",
                               "component": "stat",
                               "args": {
-                                "label": "\"Grapic Designer\"",
+                                "label": "\"Graphic Designer\"",
                                 "value": "\"Bac+3\""
                               }
                             },
@@ -2014,7 +2043,7 @@
                                 "kind": "\"Agency\"",
                                 "period": "\"2024 - Present\"",
                                 "role": "\"Creation and Digital innovation\"",
-                                "summary": "\"Fully utilisizing my skill set in various project ranging from 3D animation, motion deisgn to webdesign and print\""
+                                "summary": "\"Fully utilizing my skill set in various project ranging from 3D animation, motion design to webdesign and print\""
                               }
                             },
                             {
@@ -2025,7 +2054,7 @@
                                 "kind": "\"Freelance\"",
                                 "period": "\"2022 - 2024\"",
                                 "role": "\"3D Animator — Motion Designer\"",
-                                "summary": "\"Designed and animated beautiful visuals brining clients vision to life\""
+                                "summary": "\"Designed and animated beautiful visuals bringing clients vision to life\""
                               }
                             }
                           ]
@@ -6072,11 +6101,53 @@
                   ]
                 },
                 {
-                  "node": "image",
+                  "node": "element",
                   "id": "s5to6yb8",
-                  "src": "\"/media/icons/chevron.svg\"",
-                  "alt": "\"\"",
-                  "class": "\"toolset-chevron\""
+                  "tag": "svg",
+                  "attrs": [
+                    {
+                      "name": "class",
+                      "value": "toolset-chevron"
+                    },
+                    {
+                      "name": "data-icon",
+                      "value": "plus"
+                    },
+                    {
+                      "name": "viewBox",
+                      "value": "0 0 24 24"
+                    },
+                    {
+                      "name": "fill",
+                      "value": "none"
+                    },
+                    {
+                      "name": "stroke",
+                      "value": "currentColor"
+                    },
+                    {
+                      "name": "stroke-width",
+                      "value": "2"
+                    },
+                    {
+                      "name": "stroke-linecap",
+                      "value": "round"
+                    },
+                    {
+                      "name": "stroke-linejoin",
+                      "value": "round"
+                    },
+                    {
+                      "name": "aria-hidden",
+                      "value": "true"
+                    }
+                  ],
+                  "children": [
+                    {
+                      "node": "html",
+                      "html": "<path d=\"M12 5v14M5 12h14\"/>"
+                    }
+                  ]
                 }
               ]
             },
@@ -6131,7 +6202,7 @@
           "name": "summary",
           "label": "Summary",
           "type": "text",
-          "default": "Designed and animated beautiful visuals brining clients vision to life"
+          "default": "Designed and animated beautiful visuals bringing clients vision to life"
         }
       ],
       "body": [
@@ -6961,7 +7032,7 @@
                   "children": [
                     {
                       "node": "text",
-                      "text": "© 2025 All rights reserved"
+                      "text": "© 2026 All rights reserved"
                     }
                   ]
                 },
@@ -8043,7 +8114,7 @@
           },
           {
             "prop": "gap",
-            "value": "0"
+            "value": "16px"
           },
           {
             "prop": "padding",
