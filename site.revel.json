@@ -161,7 +161,12 @@
     "seo": {
       "sitemap_lastmod": true,
       "site_title": "MATV",
-      "description": "Portfolio of Matthis Verniory, digital artist: creative solutions to your technical problems."
+      "description": "Portfolio of Matthis Verniory, digital artist: creative solutions to your technical problems.",
+      "share_image": "/media/brand/share.png",
+      "favicon": "/media/brand/favicon-light.svg",
+      "favicon_dark": "/media/brand/favicon-dark.svg",
+      "favicon_png": "/media/brand/icon-192.png",
+      "touch_icon": "/media/brand/touch-icon.png"
     },
     "no_translate": [
       "MATV",
