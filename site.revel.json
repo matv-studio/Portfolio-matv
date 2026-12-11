@@ -1806,7 +1806,7 @@
                                   "attrs": [
                                     {
                                       "name": "class",
-                                      "value": "toolset-head"
+                                      "value": "toolset-head toolset-head-1"
                                     },
                                     {
                                       "name": "data-revel-part",
@@ -1821,7 +1821,7 @@
                                       "attrs": [
                                         {
                                           "name": "class",
-                                          "value": "toolset-label"
+                                          "value": "toolset-label-1"
                                         }
                                       ],
                                       "children": [
@@ -1830,7 +1830,7 @@
                                           "id": "wjetqwsd",
                                           "src": "\"/media/tools/groups/3d-tools.svg\"",
                                           "alt": "\"\"",
-                                          "class": "\"toolset-icon\""
+                                          "class": "\"toolset-icon toolset-icon-1\""
                                         },
                                         {
                                           "node": "element",
@@ -1839,7 +1839,7 @@
                                           "attrs": [
                                             {
                                               "name": "class",
-                                              "value": "toolset-text-1"
+                                              "value": "toolset-text-1-1"
                                             }
                                           ],
                                           "children": [
@@ -1867,7 +1867,7 @@
                                               "attrs": [
                                                 {
                                                   "name": "class",
-                                                  "value": "toolset-copy"
+                                                  "value": "toolset-copy-1"
                                                 }
                                               ],
                                               "children": [
@@ -1878,7 +1878,7 @@
                                                   "attrs": [
                                                     {
                                                       "name": "class",
-                                                      "value": "toolset-summary"
+                                                      "value": "toolset-summary toolset-summary-1"
                                                     }
                                                   ],
                                                   "children": [
@@ -1895,7 +1895,7 @@
                                                   "attrs": [
                                                     {
                                                       "name": "class",
-                                                      "value": "toolset-details"
+                                                      "value": "toolset-details toolset-details-1"
                                                     },
                                                     {
                                                       "name": "aria-hidden",
@@ -1922,7 +1922,7 @@
                                       "attrs": [
                                         {
                                           "name": "class",
-                                          "value": "toolset-chevron"
+                                          "value": "toolset-chevron toolset-chevron-1"
                                         },
                                         {
                                           "name": "data-revel-part",
@@ -1977,7 +1977,7 @@
                                   "attrs": [
                                     {
                                       "name": "class",
-                                      "value": "toolset-panel"
+                                      "value": "toolset-panel toolset-panel-1"
                                     }
                                   ],
                                   "children": [
@@ -1988,7 +1988,7 @@
                                       "attrs": [
                                         {
                                           "name": "class",
-                                          "value": "toolset-tools"
+                                          "value": "toolset-tools-1"
                                         }
                                       ],
                                       "children": [
@@ -2083,7 +2083,7 @@
                                   "attrs": [
                                     {
                                       "name": "class",
-                                      "value": "toolset-head"
+                                      "value": "toolset-head toolset-head-2"
                                     },
                                     {
                                       "name": "data-revel-part",
@@ -2098,7 +2098,7 @@
                                       "attrs": [
                                         {
                                           "name": "class",
-                                          "value": "toolset-label"
+                                          "value": "toolset-label-2"
                                         }
                                       ],
                                       "children": [
@@ -2107,7 +2107,7 @@
                                           "id": "a9ak794j",
                                           "src": "\"/media/tools/groups/common-tools.svg\"",
                                           "alt": "\"\"",
-                                          "class": "\"toolset-icon\""
+                                          "class": "\"toolset-icon toolset-icon-2\""
                                         },
                                         {
                                           "node": "element",
@@ -2116,7 +2116,7 @@
                                           "attrs": [
                                             {
                                               "name": "class",
-                                              "value": "toolset-text-1"
+                                              "value": "toolset-text-1-2"
                                             }
                                           ],
                                           "children": [
@@ -2144,7 +2144,7 @@
                                               "attrs": [
                                                 {
                                                   "name": "class",
-                                                  "value": "toolset-copy"
+                                                  "value": "toolset-copy-2"
                                                 }
                                               ],
                                               "children": [
@@ -2155,7 +2155,7 @@
                                                   "attrs": [
                                                     {
                                                       "name": "class",
-                                                      "value": "toolset-summary"
+                                                      "value": "toolset-summary toolset-summary-2"
                                                     }
                                                   ],
                                                   "children": [
@@ -2172,7 +2172,7 @@
                                                   "attrs": [
                                                     {
                                                       "name": "class",
-                                                      "value": "toolset-details"
+                                                      "value": "toolset-details toolset-details-2"
                                                     },
                                                     {
                                                       "name": "aria-hidden",
@@ -2199,7 +2199,7 @@
                                       "attrs": [
                                         {
                                           "name": "class",
-                                          "value": "toolset-chevron"
+                                          "value": "toolset-chevron toolset-chevron-2"
                                         },
                                         {
                                           "name": "data-revel-part",
@@ -2254,7 +2254,7 @@
                                   "attrs": [
                                     {
                                       "name": "class",
-                                      "value": "toolset-panel"
+                                      "value": "toolset-panel toolset-panel-2"
                                     }
                                   ],
                                   "children": [
@@ -2265,7 +2265,7 @@
                                       "attrs": [
                                         {
                                           "name": "class",
-                                          "value": "toolset-tools"
+                                          "value": "toolset-tools-2"
                                         }
                                       ],
                                       "children": [
@@ -2360,7 +2360,7 @@
                                   "attrs": [
                                     {
                                       "name": "class",
-                                      "value": "toolset-head"
+                                      "value": "toolset-head toolset-head-3"
                                     },
                                     {
                                       "name": "data-revel-part",
@@ -2375,7 +2375,7 @@
                                       "attrs": [
                                         {
                                           "name": "class",
-                                          "value": "toolset-label"
+                                          "value": "toolset-label-3"
                                         }
                                       ],
                                       "children": [
@@ -2384,7 +2384,7 @@
                                           "id": "iztxav0j",
                                           "src": "\"/media/tools/groups/web-design.svg\"",
                                           "alt": "\"\"",
-                                          "class": "\"toolset-icon\""
+                                          "class": "\"toolset-icon toolset-icon-3\""
                                         },
                                         {
                                           "node": "element",
@@ -2393,7 +2393,7 @@
                                           "attrs": [
                                             {
                                               "name": "class",
-                                              "value": "toolset-text-1"
+                                              "value": "toolset-text-1-3"
                                             }
                                           ],
                                           "children": [
@@ -2421,7 +2421,7 @@
                                               "attrs": [
                                                 {
                                                   "name": "class",
-                                                  "value": "toolset-copy"
+                                                  "value": "toolset-copy-3"
                                                 }
                                               ],
                                               "children": [
@@ -2432,7 +2432,7 @@
                                                   "attrs": [
                                                     {
                                                       "name": "class",
-                                                      "value": "toolset-summary"
+                                                      "value": "toolset-summary toolset-summary-3"
                                                     }
                                                   ],
                                                   "children": [
@@ -2449,7 +2449,7 @@
                                                   "attrs": [
                                                     {
                                                       "name": "class",
-                                                      "value": "toolset-details"
+                                                      "value": "toolset-details toolset-details-3"
                                                     },
                                                     {
                                                       "name": "aria-hidden",
@@ -2476,7 +2476,7 @@
                                       "attrs": [
                                         {
                                           "name": "class",
-                                          "value": "toolset-chevron"
+                                          "value": "toolset-chevron toolset-chevron-3"
                                         },
                                         {
                                           "name": "data-revel-part",
@@ -2531,7 +2531,7 @@
                                   "attrs": [
                                     {
                                       "name": "class",
-                                      "value": "toolset-panel"
+                                      "value": "toolset-panel toolset-panel-3"
                                     }
                                   ],
                                   "children": [
@@ -2542,7 +2542,7 @@
                                       "attrs": [
                                         {
                                           "name": "class",
-                                          "value": "toolset-tools"
+                                          "value": "toolset-tools-3"
                                         }
                                       ],
                                       "children": [
@@ -2617,7 +2617,7 @@
                                   "attrs": [
                                     {
                                       "name": "class",
-                                      "value": "toolset-head"
+                                      "value": "toolset-head toolset-head-4"
                                     },
                                     {
                                       "name": "data-revel-part",
@@ -2632,7 +2632,7 @@
                                       "attrs": [
                                         {
                                           "name": "class",
-                                          "value": "toolset-label"
+                                          "value": "toolset-label-4"
                                         }
                                       ],
                                       "children": [
@@ -2641,7 +2641,7 @@
                                           "id": "w4g0quz4",
                                           "src": "\"/media/tools/groups/ai-tools.svg\"",
                                           "alt": "\"\"",
-                                          "class": "\"toolset-icon\""
+                                          "class": "\"toolset-icon toolset-icon-4\""
                                         },
                                         {
                                           "node": "element",
@@ -2650,7 +2650,7 @@
                                           "attrs": [
                                             {
                                               "name": "class",
-                                              "value": "toolset-text-1"
+                                              "value": "toolset-text-1-4"
                                             }
                                           ],
                                           "children": [
@@ -2678,7 +2678,7 @@
                                               "attrs": [
                                                 {
                                                   "name": "class",
-                                                  "value": "toolset-copy"
+                                                  "value": "toolset-copy-4"
                                                 }
                                               ],
                                               "children": [
@@ -2689,7 +2689,7 @@
                                                   "attrs": [
                                                     {
                                                       "name": "class",
-                                                      "value": "toolset-summary"
+                                                      "value": "toolset-summary toolset-summary-4"
                                                     }
                                                   ],
                                                   "children": [
@@ -2706,7 +2706,7 @@
                                                   "attrs": [
                                                     {
                                                       "name": "class",
-                                                      "value": "toolset-details"
+                                                      "value": "toolset-details toolset-details-4"
                                                     },
                                                     {
                                                       "name": "aria-hidden",
@@ -2733,7 +2733,7 @@
                                       "attrs": [
                                         {
                                           "name": "class",
-                                          "value": "toolset-chevron"
+                                          "value": "toolset-chevron toolset-chevron-4"
                                         },
                                         {
                                           "name": "data-revel-part",
@@ -2788,7 +2788,7 @@
                                   "attrs": [
                                     {
                                       "name": "class",
-                                      "value": "toolset-panel"
+                                      "value": "toolset-panel toolset-panel-4"
                                     }
                                   ],
                                   "children": [
@@ -2799,7 +2799,7 @@
                                       "attrs": [
                                         {
                                           "name": "class",
-                                          "value": "toolset-tools"
+                                          "value": "toolset-tools-4"
                                         }
                                       ],
                                       "children": [
@@ -3556,7 +3556,7 @@
                               "attrs": [
                                 {
                                   "name": "class",
-                                  "value": "rich-text-h3-1 ts-heading-3-1"
+                                  "value": "ts-heading-3-1 rich-text-h3-1-1 ts-heading-3-1"
                                 }
                               ],
                               "children": [
@@ -3584,7 +3584,7 @@
                               "attrs": [
                                 {
                                   "name": "class",
-                                  "value": "rich-text-h3-2 ts-heading-3-1"
+                                  "value": "ts-heading-3-1 rich-text-h3-2-1 ts-heading-3-1"
                                 }
                               ],
                               "children": [
@@ -3612,7 +3612,7 @@
                               "attrs": [
                                 {
                                   "name": "class",
-                                  "value": "rich-text-h3-3 ts-heading-3-1"
+                                  "value": "ts-heading-3-1 rich-text-h3-3-1 ts-heading-3-1"
                                 }
                               ],
                               "children": [
@@ -4466,7 +4466,7 @@
                               "attrs": [
                                 {
                                   "name": "class",
-                                  "value": "rich-text-ul-1"
+                                  "value": "rich-text-ul-1-1"
                                 }
                               ],
                               "children": [
@@ -4730,7 +4730,7 @@
                               "attrs": [
                                 {
                                   "name": "class",
-                                  "value": "rich-text-h3-4 ts-heading-3-1"
+                                  "value": "ts-heading-3-1 rich-text-h3-4-1 ts-heading-3-1"
                                 }
                               ],
                               "children": [
@@ -4758,7 +4758,7 @@
                               "attrs": [
                                 {
                                   "name": "class",
-                                  "value": "rich-text-h3-5 ts-heading-3-1"
+                                  "value": "ts-heading-3-1 rich-text-h3-5-1 ts-heading-3-1"
                                 }
                               ],
                               "children": [
@@ -4786,7 +4786,7 @@
                               "attrs": [
                                 {
                                   "name": "class",
-                                  "value": "rich-text-h3-6 ts-heading-3-1"
+                                  "value": "ts-heading-3-1 rich-text-h3-6-1 ts-heading-3-1"
                                 }
                               ],
                               "children": [
@@ -4803,7 +4803,7 @@
                               "attrs": [
                                 {
                                   "name": "class",
-                                  "value": "rich-text-ul-2"
+                                  "value": "rich-text-ul-2-1"
                                 }
                               ],
                               "children": [
@@ -4849,7 +4849,7 @@
                               "attrs": [
                                 {
                                   "name": "class",
-                                  "value": "rich-text-h3-7 ts-heading-3-1"
+                                  "value": "ts-heading-3-1 rich-text-h3-7-1 ts-heading-3-1"
                                 }
                               ],
                               "children": [
@@ -4921,7 +4921,7 @@
                               "attrs": [
                                 {
                                   "name": "class",
-                                  "value": "rich-text-h3-8 ts-heading-3-1"
+                                  "value": "ts-heading-3-1 rich-text-h3-8-1 ts-heading-3-1"
                                 }
                               ],
                               "children": [
@@ -5233,7 +5233,7 @@
                               "attrs": [
                                 {
                                   "name": "class",
-                                  "value": "rich-text-ul-3"
+                                  "value": "rich-text-ul-3-1"
                                 }
                               ],
                               "children": [
@@ -8356,192 +8356,6 @@
       },
       {
         "item": "rule",
-        "id": "cljzszfo",
-        "selector": ".toolset-head",
-        "decls": [
-          {
-            "prop": "display",
-            "value": "flex"
-          },
-          {
-            "prop": "align-items",
-            "value": "center"
-          },
-          {
-            "prop": "gap",
-            "value": "10px"
-          },
-          {
-            "prop": "min-height",
-            "value": "68px"
-          },
-          {
-            "prop": "cursor",
-            "value": "pointer"
-          },
-          {
-            "prop": "list-style-type",
-            "value": "none"
-          },
-          {
-            "prop": "padding",
-            "value": "8px 12px"
-          },
-          {
-            "prop": "margin",
-            "value": "0 -12px"
-          },
-          {
-            "prop": "border-radius",
-            "value": "14px"
-          },
-          {
-            "prop": "transition",
-            "value": "background-color 0.3s ease"
-          }
-        ]
-      },
-      {
-        "item": "rule",
-        "id": "yhv20cya",
-        "selector": ".toolset-icon",
-        "decls": [
-          {
-            "prop": "flex",
-            "value": "none"
-          },
-          {
-            "prop": "width",
-            "value": "34px"
-          },
-          {
-            "prop": "height",
-            "value": "34px"
-          },
-          {
-            "prop": "object-fit",
-            "value": "contain"
-          },
-          {
-            "prop": "transition",
-            "value": "transform 0.5s cubic-bezier(0.34, 1.56, 0.64, 1)"
-          }
-        ]
-      },
-      {
-        "item": "rule",
-        "id": "dwbvaeb5",
-        "selector": ".toolset-summary",
-        "decls": [
-          {
-            "prop": "color",
-            "value": "var(--muted)"
-          },
-          {
-            "prop": "grid-column",
-            "value": "1"
-          },
-          {
-            "prop": "grid-row",
-            "value": "1"
-          },
-          {
-            "prop": "transition",
-            "value": "opacity 0.3s ease, transform 0.45s cubic-bezier(0.33, 1, 0.68, 1)"
-          }
-        ]
-      },
-      {
-        "item": "rule",
-        "id": "a3ganbxo",
-        "selector": ".toolset-details",
-        "decls": [
-          {
-            "prop": "color",
-            "value": "var(--muted)"
-          },
-          {
-            "prop": "grid-column",
-            "value": "1"
-          },
-          {
-            "prop": "grid-row",
-            "value": "1"
-          },
-          {
-            "prop": "opacity",
-            "value": "0"
-          },
-          {
-            "prop": "transform",
-            "value": "translateY(6px)"
-          },
-          {
-            "prop": "transition",
-            "value": "opacity 0.3s ease, transform 0.45s cubic-bezier(0.33, 1, 0.68, 1)"
-          }
-        ]
-      },
-      {
-        "item": "rule",
-        "id": "mbhdhwpx",
-        "selector": ".toolset-chevron",
-        "decls": [
-          {
-            "prop": "flex",
-            "value": "none"
-          },
-          {
-            "prop": "width",
-            "value": "32px"
-          },
-          {
-            "prop": "height",
-            "value": "32px"
-          },
-          {
-            "prop": "padding",
-            "value": "6px"
-          },
-          {
-            "prop": "border-radius",
-            "value": "999px"
-          },
-          {
-            "prop": "transition",
-            "value": "transform 0.55s cubic-bezier(0.34, 1.56, 0.64, 1), background-color 0.3s ease, color 0.3s ease"
-          }
-        ]
-      },
-      {
-        "item": "rule",
-        "id": "uuzz7vww",
-        "selector": ".toolset-tools",
-        "decls": [
-          {
-            "prop": "display",
-            "value": "flex"
-          },
-          {
-            "prop": "flex-direction",
-            "value": "column"
-          },
-          {
-            "prop": "gap",
-            "value": "7px"
-          },
-          {
-            "prop": "max-width",
-            "value": "228px"
-          },
-          {
-            "prop": "padding",
-            "value": "16px 0 6px 10px"
-          }
-        ]
-      },
-      {
-        "item": "rule",
         "id": "t3g55j5x",
         "selector": ".tool",
         "decls": [
@@ -9013,18 +8827,6 @@
           {
             "prop": "gap",
             "value": "12px"
-          }
-        ]
-      },
-      {
-        "item": "rule",
-        "id": "nnsoakju",
-        "selector": ".toolset-head",
-        "media": "(max-width: 809px)",
-        "decls": [
-          {
-            "prop": "min-height",
-            "value": "50px"
           }
         ]
       },
@@ -11816,39 +11618,6 @@
       },
       {
         "item": "rule",
-        "id": "bj0467nh",
-        "selector": ".rich-text-h3-1",
-        "decls": [
-          {
-            "prop": "color",
-            "value": "var(--text)"
-          }
-        ]
-      },
-      {
-        "item": "rule",
-        "id": "h8voq75u",
-        "selector": ".rich-text-h3-2",
-        "decls": [
-          {
-            "prop": "color",
-            "value": "var(--text)"
-          }
-        ]
-      },
-      {
-        "item": "rule",
-        "id": "ki43smpp",
-        "selector": ".rich-text-h3-3",
-        "decls": [
-          {
-            "prop": "color",
-            "value": "var(--text)"
-          }
-        ]
-      },
-      {
-        "item": "rule",
         "id": "yu8g2t39",
         "selector": ".text-link-1",
         "decls": [
@@ -12953,33 +12722,6 @@
       },
       {
         "item": "rule",
-        "id": "pwte6am8",
-        "selector": ".rich-text-ul-1",
-        "decls": [
-          {
-            "prop": "display",
-            "value": "flex"
-          },
-          {
-            "prop": "flex-direction",
-            "value": "column"
-          },
-          {
-            "prop": "gap",
-            "value": "10px"
-          },
-          {
-            "prop": "margin",
-            "value": "0"
-          },
-          {
-            "prop": "padding-left",
-            "value": "18px"
-          }
-        ]
-      },
-      {
-        "item": "rule",
         "id": "zo9hcyvi",
         "selector": ".section-5",
         "decls": [
@@ -13202,77 +12944,6 @@
       },
       {
         "item": "rule",
-        "id": "cmi38o17",
-        "selector": ".rich-text-h3-4",
-        "decls": [
-          {
-            "prop": "color",
-            "value": "var(--text)"
-          }
-        ]
-      },
-      {
-        "item": "rule",
-        "id": "qmury8y5",
-        "selector": ".rich-text-h3-5",
-        "decls": [
-          {
-            "prop": "color",
-            "value": "var(--text)"
-          }
-        ]
-      },
-      {
-        "item": "rule",
-        "id": "yeizsm7x",
-        "selector": ".rich-text-h3-6",
-        "decls": [
-          {
-            "prop": "color",
-            "value": "var(--text)"
-          }
-        ]
-      },
-      {
-        "item": "rule",
-        "id": "ubtnf4j3",
-        "selector": ".rich-text-ul-2",
-        "decls": [
-          {
-            "prop": "display",
-            "value": "flex"
-          },
-          {
-            "prop": "flex-direction",
-            "value": "column"
-          },
-          {
-            "prop": "gap",
-            "value": "10px"
-          },
-          {
-            "prop": "margin",
-            "value": "0"
-          },
-          {
-            "prop": "padding-left",
-            "value": "18px"
-          }
-        ]
-      },
-      {
-        "item": "rule",
-        "id": "trkd2u4i",
-        "selector": ".rich-text-h3-7",
-        "decls": [
-          {
-            "prop": "color",
-            "value": "var(--text)"
-          }
-        ]
-      },
-      {
-        "item": "rule",
         "id": "t4lidq6p",
         "selector": ".text-link-2",
         "decls": [
@@ -13302,17 +12973,6 @@
           {
             "prop": "text-decoration-color",
             "value": "var(--muted)"
-          }
-        ]
-      },
-      {
-        "item": "rule",
-        "id": "ulu0ab7r",
-        "selector": ".rich-text-h3-8",
-        "decls": [
-          {
-            "prop": "color",
-            "value": "var(--text)"
           }
         ]
       },
@@ -13637,33 +13297,6 @@
           {
             "prop": "font-size",
             "value": "15px"
-          }
-        ]
-      },
-      {
-        "item": "rule",
-        "id": "je1dofu1",
-        "selector": ".rich-text-ul-3",
-        "decls": [
-          {
-            "prop": "display",
-            "value": "flex"
-          },
-          {
-            "prop": "flex-direction",
-            "value": "column"
-          },
-          {
-            "prop": "gap",
-            "value": "10px"
-          },
-          {
-            "prop": "margin",
-            "value": "0"
-          },
-          {
-            "prop": "padding-left",
-            "value": "18px"
           }
         ]
       },
@@ -15290,95 +14923,6 @@
       },
       {
         "item": "rule",
-        "id": "bstwf8q0",
-        "selector": ".toolset-text-1",
-        "decls": [
-          {
-            "prop": "font-size",
-            "value": "var(--text-16)"
-          },
-          {
-            "prop": "line-height",
-            "value": "1.4"
-          },
-          {
-            "prop": "letter-spacing",
-            "value": "-0.03em"
-          },
-          {
-            "prop": "display",
-            "value": "flex"
-          },
-          {
-            "prop": "flex-direction",
-            "value": "column"
-          },
-          {
-            "prop": "flex",
-            "value": "1"
-          },
-          {
-            "prop": "min-width",
-            "value": "0"
-          },
-          {
-            "prop": "padding-right",
-            "value": "12px"
-          }
-        ]
-      },
-      {
-        "item": "rule",
-        "id": "rc6its2e",
-        "selector": ".toolset-text-1",
-        "media": "(max-width: 809px)",
-        "decls": [
-          {
-            "prop": "font-size",
-            "value": "15px"
-          }
-        ]
-      },
-      {
-        "item": "rule",
-        "id": "xukp9pxy",
-        "selector": ".toolset-head:hover",
-        "decls": [
-          {
-            "prop": "background-color",
-            "value": "var(--hover)"
-          }
-        ]
-      },
-      {
-        "item": "rule",
-        "id": "yve1xrpt",
-        "selector": ".toolset-label",
-        "decls": [
-          {
-            "prop": "display",
-            "value": "flex"
-          },
-          {
-            "prop": "align-items",
-            "value": "center"
-          },
-          {
-            "prop": "gap",
-            "value": "10px"
-          },
-          {
-            "prop": "flex",
-            "value": "1"
-          },
-          {
-            "prop": "min-width",
-            "value": "0"
-          }
-        ]
-      },
-      {
-        "item": "rule",
         "id": "gc49x14q",
         "selector": ".toolset-head:hover .toolset-icon",
         "decls": [
@@ -15390,42 +14934,12 @@
       },
       {
         "item": "rule",
-        "id": "dv5sylwf",
-        "selector": ".toolset-copy",
-        "decls": [
-          {
-            "prop": "display",
-            "value": "grid"
-          }
-        ]
-      },
-      {
-        "item": "rule",
         "id": "mrfhfkij",
         "selector": ".toolset-head:hover .toolset-chevron",
         "decls": [
           {
             "prop": "background-color",
             "value": "var(--line)"
-          }
-        ]
-      },
-      {
-        "item": "rule",
-        "id": "v304hprw",
-        "selector": ".toolset-panel",
-        "decls": [
-          {
-            "prop": "opacity",
-            "value": "0"
-          },
-          {
-            "prop": "transform",
-            "value": "translateY(-8px)"
-          },
-          {
-            "prop": "transition",
-            "value": "opacity 0.35s ease, transform 0.45s cubic-bezier(0.33, 1, 0.68, 1)"
           }
         ]
       },
@@ -16257,6 +15771,1443 @@
           {
             "prop": "padding-top",
             "value": "30px"
+          }
+        ]
+      },
+      {
+        "item": "rule",
+        "id": "s6zgrtzo",
+        "selector": ".toolset-head-1",
+        "decls": [
+          {
+            "prop": "display",
+            "value": "flex"
+          },
+          {
+            "prop": "align-items",
+            "value": "center"
+          },
+          {
+            "prop": "gap",
+            "value": "10px"
+          },
+          {
+            "prop": "min-height",
+            "value": "68px"
+          },
+          {
+            "prop": "cursor",
+            "value": "pointer"
+          },
+          {
+            "prop": "list-style-type",
+            "value": "none"
+          },
+          {
+            "prop": "padding",
+            "value": "8px 12px"
+          },
+          {
+            "prop": "margin",
+            "value": "0 -12px"
+          },
+          {
+            "prop": "border-radius",
+            "value": "14px"
+          },
+          {
+            "prop": "transition",
+            "value": "background-color 0.3s ease"
+          }
+        ]
+      },
+      {
+        "item": "rule",
+        "id": "ck100su7",
+        "selector": ".toolset-head-1",
+        "media": "(max-width: 809px)",
+        "decls": [
+          {
+            "prop": "min-height",
+            "value": "50px"
+          }
+        ]
+      },
+      {
+        "item": "rule",
+        "id": "yan77gru",
+        "selector": ".toolset-head-1:hover",
+        "decls": [
+          {
+            "prop": "background-color",
+            "value": "var(--hover)"
+          }
+        ]
+      },
+      {
+        "item": "rule",
+        "id": "g9hwlhhl",
+        "selector": ".toolset-label-1",
+        "decls": [
+          {
+            "prop": "display",
+            "value": "flex"
+          },
+          {
+            "prop": "align-items",
+            "value": "center"
+          },
+          {
+            "prop": "gap",
+            "value": "10px"
+          },
+          {
+            "prop": "flex",
+            "value": "1"
+          },
+          {
+            "prop": "min-width",
+            "value": "0"
+          }
+        ]
+      },
+      {
+        "item": "rule",
+        "id": "j6wunb4c",
+        "selector": ".toolset-icon-1",
+        "decls": [
+          {
+            "prop": "flex",
+            "value": "none"
+          },
+          {
+            "prop": "width",
+            "value": "34px"
+          },
+          {
+            "prop": "height",
+            "value": "34px"
+          },
+          {
+            "prop": "object-fit",
+            "value": "contain"
+          },
+          {
+            "prop": "transition",
+            "value": "transform 0.5s cubic-bezier(0.34, 1.56, 0.64, 1)"
+          }
+        ]
+      },
+      {
+        "item": "rule",
+        "id": "xy0641pz",
+        "selector": ".toolset-text-1-1",
+        "decls": [
+          {
+            "prop": "font-size",
+            "value": "var(--text-16)"
+          },
+          {
+            "prop": "line-height",
+            "value": "1.4"
+          },
+          {
+            "prop": "letter-spacing",
+            "value": "-0.03em"
+          },
+          {
+            "prop": "display",
+            "value": "flex"
+          },
+          {
+            "prop": "flex-direction",
+            "value": "column"
+          },
+          {
+            "prop": "flex",
+            "value": "1"
+          },
+          {
+            "prop": "min-width",
+            "value": "0"
+          },
+          {
+            "prop": "padding-right",
+            "value": "12px"
+          }
+        ]
+      },
+      {
+        "item": "rule",
+        "id": "asdcq0t6",
+        "selector": ".toolset-text-1-1",
+        "media": "(max-width: 809px)",
+        "decls": [
+          {
+            "prop": "font-size",
+            "value": "15px"
+          }
+        ]
+      },
+      {
+        "item": "rule",
+        "id": "f9i1m4gy",
+        "selector": ".toolset-copy-1",
+        "decls": [
+          {
+            "prop": "display",
+            "value": "grid"
+          }
+        ]
+      },
+      {
+        "item": "rule",
+        "id": "jwshb255",
+        "selector": ".toolset-summary-1",
+        "decls": [
+          {
+            "prop": "color",
+            "value": "var(--muted)"
+          },
+          {
+            "prop": "grid-column",
+            "value": "1"
+          },
+          {
+            "prop": "grid-row",
+            "value": "1"
+          },
+          {
+            "prop": "transition",
+            "value": "opacity 0.3s ease, transform 0.45s cubic-bezier(0.33, 1, 0.68, 1)"
+          }
+        ]
+      },
+      {
+        "item": "rule",
+        "id": "dvxt3z5q",
+        "selector": ".toolset-details-1",
+        "decls": [
+          {
+            "prop": "color",
+            "value": "var(--muted)"
+          },
+          {
+            "prop": "grid-column",
+            "value": "1"
+          },
+          {
+            "prop": "grid-row",
+            "value": "1"
+          },
+          {
+            "prop": "opacity",
+            "value": "0"
+          },
+          {
+            "prop": "transform",
+            "value": "translateY(6px)"
+          },
+          {
+            "prop": "transition",
+            "value": "opacity 0.3s ease, transform 0.45s cubic-bezier(0.33, 1, 0.68, 1)"
+          }
+        ]
+      },
+      {
+        "item": "rule",
+        "id": "vv8ddvti",
+        "selector": ".toolset-chevron-1",
+        "decls": [
+          {
+            "prop": "flex",
+            "value": "none"
+          },
+          {
+            "prop": "width",
+            "value": "32px"
+          },
+          {
+            "prop": "height",
+            "value": "32px"
+          },
+          {
+            "prop": "padding",
+            "value": "6px"
+          },
+          {
+            "prop": "border-radius",
+            "value": "999px"
+          },
+          {
+            "prop": "transition",
+            "value": "transform 0.55s cubic-bezier(0.34, 1.56, 0.64, 1), background-color 0.3s ease, color 0.3s ease"
+          }
+        ]
+      },
+      {
+        "item": "rule",
+        "id": "l7wacyb1",
+        "selector": ".toolset-panel-1",
+        "decls": [
+          {
+            "prop": "opacity",
+            "value": "0"
+          },
+          {
+            "prop": "transform",
+            "value": "translateY(-8px)"
+          },
+          {
+            "prop": "transition",
+            "value": "opacity 0.35s ease, transform 0.45s cubic-bezier(0.33, 1, 0.68, 1)"
+          }
+        ]
+      },
+      {
+        "item": "rule",
+        "id": "r05y4i07",
+        "selector": ".toolset-tools-1",
+        "decls": [
+          {
+            "prop": "display",
+            "value": "flex"
+          },
+          {
+            "prop": "flex-direction",
+            "value": "column"
+          },
+          {
+            "prop": "gap",
+            "value": "7px"
+          },
+          {
+            "prop": "max-width",
+            "value": "228px"
+          },
+          {
+            "prop": "padding",
+            "value": "16px 0 6px 10px"
+          }
+        ]
+      },
+      {
+        "item": "rule",
+        "id": "o98hb1pp",
+        "selector": ".toolset-head-2",
+        "decls": [
+          {
+            "prop": "display",
+            "value": "flex"
+          },
+          {
+            "prop": "align-items",
+            "value": "center"
+          },
+          {
+            "prop": "gap",
+            "value": "10px"
+          },
+          {
+            "prop": "min-height",
+            "value": "68px"
+          },
+          {
+            "prop": "cursor",
+            "value": "pointer"
+          },
+          {
+            "prop": "list-style-type",
+            "value": "none"
+          },
+          {
+            "prop": "padding",
+            "value": "8px 12px"
+          },
+          {
+            "prop": "margin",
+            "value": "0 -12px"
+          },
+          {
+            "prop": "border-radius",
+            "value": "14px"
+          },
+          {
+            "prop": "transition",
+            "value": "background-color 0.3s ease"
+          }
+        ]
+      },
+      {
+        "item": "rule",
+        "id": "gwy1mml9",
+        "selector": ".toolset-head-2",
+        "media": "(max-width: 809px)",
+        "decls": [
+          {
+            "prop": "min-height",
+            "value": "50px"
+          }
+        ]
+      },
+      {
+        "item": "rule",
+        "id": "xxezwt1i",
+        "selector": ".toolset-head-2:hover",
+        "decls": [
+          {
+            "prop": "background-color",
+            "value": "var(--hover)"
+          }
+        ]
+      },
+      {
+        "item": "rule",
+        "id": "du46hbo0",
+        "selector": ".toolset-label-2",
+        "decls": [
+          {
+            "prop": "display",
+            "value": "flex"
+          },
+          {
+            "prop": "align-items",
+            "value": "center"
+          },
+          {
+            "prop": "gap",
+            "value": "10px"
+          },
+          {
+            "prop": "flex",
+            "value": "1"
+          },
+          {
+            "prop": "min-width",
+            "value": "0"
+          }
+        ]
+      },
+      {
+        "item": "rule",
+        "id": "rwyti9hk",
+        "selector": ".toolset-icon-2",
+        "decls": [
+          {
+            "prop": "flex",
+            "value": "none"
+          },
+          {
+            "prop": "width",
+            "value": "34px"
+          },
+          {
+            "prop": "height",
+            "value": "34px"
+          },
+          {
+            "prop": "object-fit",
+            "value": "contain"
+          },
+          {
+            "prop": "transition",
+            "value": "transform 0.5s cubic-bezier(0.34, 1.56, 0.64, 1)"
+          }
+        ]
+      },
+      {
+        "item": "rule",
+        "id": "d1ouout7",
+        "selector": ".toolset-text-1-2",
+        "decls": [
+          {
+            "prop": "font-size",
+            "value": "var(--text-16)"
+          },
+          {
+            "prop": "line-height",
+            "value": "1.4"
+          },
+          {
+            "prop": "letter-spacing",
+            "value": "-0.03em"
+          },
+          {
+            "prop": "display",
+            "value": "flex"
+          },
+          {
+            "prop": "flex-direction",
+            "value": "column"
+          },
+          {
+            "prop": "flex",
+            "value": "1"
+          },
+          {
+            "prop": "min-width",
+            "value": "0"
+          },
+          {
+            "prop": "padding-right",
+            "value": "12px"
+          }
+        ]
+      },
+      {
+        "item": "rule",
+        "id": "c5girxms",
+        "selector": ".toolset-text-1-2",
+        "media": "(max-width: 809px)",
+        "decls": [
+          {
+            "prop": "font-size",
+            "value": "15px"
+          }
+        ]
+      },
+      {
+        "item": "rule",
+        "id": "f85xbrje",
+        "selector": ".toolset-copy-2",
+        "decls": [
+          {
+            "prop": "display",
+            "value": "grid"
+          }
+        ]
+      },
+      {
+        "item": "rule",
+        "id": "cypadp53",
+        "selector": ".toolset-summary-2",
+        "decls": [
+          {
+            "prop": "color",
+            "value": "var(--muted)"
+          },
+          {
+            "prop": "grid-column",
+            "value": "1"
+          },
+          {
+            "prop": "grid-row",
+            "value": "1"
+          },
+          {
+            "prop": "transition",
+            "value": "opacity 0.3s ease, transform 0.45s cubic-bezier(0.33, 1, 0.68, 1)"
+          }
+        ]
+      },
+      {
+        "item": "rule",
+        "id": "h610ufz0",
+        "selector": ".toolset-details-2",
+        "decls": [
+          {
+            "prop": "color",
+            "value": "var(--muted)"
+          },
+          {
+            "prop": "grid-column",
+            "value": "1"
+          },
+          {
+            "prop": "grid-row",
+            "value": "1"
+          },
+          {
+            "prop": "opacity",
+            "value": "0"
+          },
+          {
+            "prop": "transform",
+            "value": "translateY(6px)"
+          },
+          {
+            "prop": "transition",
+            "value": "opacity 0.3s ease, transform 0.45s cubic-bezier(0.33, 1, 0.68, 1)"
+          }
+        ]
+      },
+      {
+        "item": "rule",
+        "id": "dl2g7zzh",
+        "selector": ".toolset-chevron-2",
+        "decls": [
+          {
+            "prop": "flex",
+            "value": "none"
+          },
+          {
+            "prop": "width",
+            "value": "32px"
+          },
+          {
+            "prop": "height",
+            "value": "32px"
+          },
+          {
+            "prop": "padding",
+            "value": "6px"
+          },
+          {
+            "prop": "border-radius",
+            "value": "999px"
+          },
+          {
+            "prop": "transition",
+            "value": "transform 0.55s cubic-bezier(0.34, 1.56, 0.64, 1), background-color 0.3s ease, color 0.3s ease"
+          }
+        ]
+      },
+      {
+        "item": "rule",
+        "id": "b8w1ft0m",
+        "selector": ".toolset-panel-2",
+        "decls": [
+          {
+            "prop": "opacity",
+            "value": "0"
+          },
+          {
+            "prop": "transform",
+            "value": "translateY(-8px)"
+          },
+          {
+            "prop": "transition",
+            "value": "opacity 0.35s ease, transform 0.45s cubic-bezier(0.33, 1, 0.68, 1)"
+          }
+        ]
+      },
+      {
+        "item": "rule",
+        "id": "bcas6sw6",
+        "selector": ".toolset-tools-2",
+        "decls": [
+          {
+            "prop": "display",
+            "value": "flex"
+          },
+          {
+            "prop": "flex-direction",
+            "value": "column"
+          },
+          {
+            "prop": "gap",
+            "value": "7px"
+          },
+          {
+            "prop": "max-width",
+            "value": "228px"
+          },
+          {
+            "prop": "padding",
+            "value": "16px 0 6px 10px"
+          }
+        ]
+      },
+      {
+        "item": "rule",
+        "id": "vu8z0hv3",
+        "selector": ".toolset-head-3",
+        "decls": [
+          {
+            "prop": "display",
+            "value": "flex"
+          },
+          {
+            "prop": "align-items",
+            "value": "center"
+          },
+          {
+            "prop": "gap",
+            "value": "10px"
+          },
+          {
+            "prop": "min-height",
+            "value": "68px"
+          },
+          {
+            "prop": "cursor",
+            "value": "pointer"
+          },
+          {
+            "prop": "list-style-type",
+            "value": "none"
+          },
+          {
+            "prop": "padding",
+            "value": "8px 12px"
+          },
+          {
+            "prop": "margin",
+            "value": "0 -12px"
+          },
+          {
+            "prop": "border-radius",
+            "value": "14px"
+          },
+          {
+            "prop": "transition",
+            "value": "background-color 0.3s ease"
+          }
+        ]
+      },
+      {
+        "item": "rule",
+        "id": "fh34nb4v",
+        "selector": ".toolset-head-3",
+        "media": "(max-width: 809px)",
+        "decls": [
+          {
+            "prop": "min-height",
+            "value": "50px"
+          }
+        ]
+      },
+      {
+        "item": "rule",
+        "id": "ir5677ch",
+        "selector": ".toolset-head-3:hover",
+        "decls": [
+          {
+            "prop": "background-color",
+            "value": "var(--hover)"
+          }
+        ]
+      },
+      {
+        "item": "rule",
+        "id": "wp82ncs6",
+        "selector": ".toolset-label-3",
+        "decls": [
+          {
+            "prop": "display",
+            "value": "flex"
+          },
+          {
+            "prop": "align-items",
+            "value": "center"
+          },
+          {
+            "prop": "gap",
+            "value": "10px"
+          },
+          {
+            "prop": "flex",
+            "value": "1"
+          },
+          {
+            "prop": "min-width",
+            "value": "0"
+          }
+        ]
+      },
+      {
+        "item": "rule",
+        "id": "g0jb0yt1",
+        "selector": ".toolset-icon-3",
+        "decls": [
+          {
+            "prop": "flex",
+            "value": "none"
+          },
+          {
+            "prop": "width",
+            "value": "34px"
+          },
+          {
+            "prop": "height",
+            "value": "34px"
+          },
+          {
+            "prop": "object-fit",
+            "value": "contain"
+          },
+          {
+            "prop": "transition",
+            "value": "transform 0.5s cubic-bezier(0.34, 1.56, 0.64, 1)"
+          }
+        ]
+      },
+      {
+        "item": "rule",
+        "id": "mcovy3zt",
+        "selector": ".toolset-text-1-3",
+        "decls": [
+          {
+            "prop": "font-size",
+            "value": "var(--text-16)"
+          },
+          {
+            "prop": "line-height",
+            "value": "1.4"
+          },
+          {
+            "prop": "letter-spacing",
+            "value": "-0.03em"
+          },
+          {
+            "prop": "display",
+            "value": "flex"
+          },
+          {
+            "prop": "flex-direction",
+            "value": "column"
+          },
+          {
+            "prop": "flex",
+            "value": "1"
+          },
+          {
+            "prop": "min-width",
+            "value": "0"
+          },
+          {
+            "prop": "padding-right",
+            "value": "12px"
+          }
+        ]
+      },
+      {
+        "item": "rule",
+        "id": "ppiguoo7",
+        "selector": ".toolset-text-1-3",
+        "media": "(max-width: 809px)",
+        "decls": [
+          {
+            "prop": "font-size",
+            "value": "15px"
+          }
+        ]
+      },
+      {
+        "item": "rule",
+        "id": "ajhce5nv",
+        "selector": ".toolset-copy-3",
+        "decls": [
+          {
+            "prop": "display",
+            "value": "grid"
+          }
+        ]
+      },
+      {
+        "item": "rule",
+        "id": "di6348j4",
+        "selector": ".toolset-summary-3",
+        "decls": [
+          {
+            "prop": "color",
+            "value": "var(--muted)"
+          },
+          {
+            "prop": "grid-column",
+            "value": "1"
+          },
+          {
+            "prop": "grid-row",
+            "value": "1"
+          },
+          {
+            "prop": "transition",
+            "value": "opacity 0.3s ease, transform 0.45s cubic-bezier(0.33, 1, 0.68, 1)"
+          }
+        ]
+      },
+      {
+        "item": "rule",
+        "id": "sx2i39df",
+        "selector": ".toolset-details-3",
+        "decls": [
+          {
+            "prop": "color",
+            "value": "var(--muted)"
+          },
+          {
+            "prop": "grid-column",
+            "value": "1"
+          },
+          {
+            "prop": "grid-row",
+            "value": "1"
+          },
+          {
+            "prop": "opacity",
+            "value": "0"
+          },
+          {
+            "prop": "transform",
+            "value": "translateY(6px)"
+          },
+          {
+            "prop": "transition",
+            "value": "opacity 0.3s ease, transform 0.45s cubic-bezier(0.33, 1, 0.68, 1)"
+          }
+        ]
+      },
+      {
+        "item": "rule",
+        "id": "rinoil0m",
+        "selector": ".toolset-chevron-3",
+        "decls": [
+          {
+            "prop": "flex",
+            "value": "none"
+          },
+          {
+            "prop": "width",
+            "value": "32px"
+          },
+          {
+            "prop": "height",
+            "value": "32px"
+          },
+          {
+            "prop": "padding",
+            "value": "6px"
+          },
+          {
+            "prop": "border-radius",
+            "value": "999px"
+          },
+          {
+            "prop": "transition",
+            "value": "transform 0.55s cubic-bezier(0.34, 1.56, 0.64, 1), background-color 0.3s ease, color 0.3s ease"
+          }
+        ]
+      },
+      {
+        "item": "rule",
+        "id": "w26shs7h",
+        "selector": ".toolset-panel-3",
+        "decls": [
+          {
+            "prop": "opacity",
+            "value": "0"
+          },
+          {
+            "prop": "transform",
+            "value": "translateY(-8px)"
+          },
+          {
+            "prop": "transition",
+            "value": "opacity 0.35s ease, transform 0.45s cubic-bezier(0.33, 1, 0.68, 1)"
+          }
+        ]
+      },
+      {
+        "item": "rule",
+        "id": "kvq7ourf",
+        "selector": ".toolset-tools-3",
+        "decls": [
+          {
+            "prop": "display",
+            "value": "flex"
+          },
+          {
+            "prop": "flex-direction",
+            "value": "column"
+          },
+          {
+            "prop": "gap",
+            "value": "7px"
+          },
+          {
+            "prop": "max-width",
+            "value": "228px"
+          },
+          {
+            "prop": "padding",
+            "value": "16px 0 6px 10px"
+          }
+        ]
+      },
+      {
+        "item": "rule",
+        "id": "fuii9x9e",
+        "selector": ".toolset-head-4",
+        "decls": [
+          {
+            "prop": "display",
+            "value": "flex"
+          },
+          {
+            "prop": "align-items",
+            "value": "center"
+          },
+          {
+            "prop": "gap",
+            "value": "10px"
+          },
+          {
+            "prop": "min-height",
+            "value": "68px"
+          },
+          {
+            "prop": "cursor",
+            "value": "pointer"
+          },
+          {
+            "prop": "list-style-type",
+            "value": "none"
+          },
+          {
+            "prop": "padding",
+            "value": "8px 12px"
+          },
+          {
+            "prop": "margin",
+            "value": "0 -12px"
+          },
+          {
+            "prop": "border-radius",
+            "value": "14px"
+          },
+          {
+            "prop": "transition",
+            "value": "background-color 0.3s ease"
+          }
+        ]
+      },
+      {
+        "item": "rule",
+        "id": "aqvv26id",
+        "selector": ".toolset-head-4",
+        "media": "(max-width: 809px)",
+        "decls": [
+          {
+            "prop": "min-height",
+            "value": "50px"
+          }
+        ]
+      },
+      {
+        "item": "rule",
+        "id": "js8u7mn2",
+        "selector": ".toolset-head-4:hover",
+        "decls": [
+          {
+            "prop": "background-color",
+            "value": "var(--hover)"
+          }
+        ]
+      },
+      {
+        "item": "rule",
+        "id": "iqdejisy",
+        "selector": ".toolset-label-4",
+        "decls": [
+          {
+            "prop": "display",
+            "value": "flex"
+          },
+          {
+            "prop": "align-items",
+            "value": "center"
+          },
+          {
+            "prop": "gap",
+            "value": "10px"
+          },
+          {
+            "prop": "flex",
+            "value": "1"
+          },
+          {
+            "prop": "min-width",
+            "value": "0"
+          }
+        ]
+      },
+      {
+        "item": "rule",
+        "id": "huq0n7t9",
+        "selector": ".toolset-icon-4",
+        "decls": [
+          {
+            "prop": "flex",
+            "value": "none"
+          },
+          {
+            "prop": "width",
+            "value": "34px"
+          },
+          {
+            "prop": "height",
+            "value": "34px"
+          },
+          {
+            "prop": "object-fit",
+            "value": "contain"
+          },
+          {
+            "prop": "transition",
+            "value": "transform 0.5s cubic-bezier(0.34, 1.56, 0.64, 1)"
+          }
+        ]
+      },
+      {
+        "item": "rule",
+        "id": "p5gtyl7e",
+        "selector": ".toolset-text-1-4",
+        "decls": [
+          {
+            "prop": "font-size",
+            "value": "var(--text-16)"
+          },
+          {
+            "prop": "line-height",
+            "value": "1.4"
+          },
+          {
+            "prop": "letter-spacing",
+            "value": "-0.03em"
+          },
+          {
+            "prop": "display",
+            "value": "flex"
+          },
+          {
+            "prop": "flex-direction",
+            "value": "column"
+          },
+          {
+            "prop": "flex",
+            "value": "1"
+          },
+          {
+            "prop": "min-width",
+            "value": "0"
+          },
+          {
+            "prop": "padding-right",
+            "value": "12px"
+          }
+        ]
+      },
+      {
+        "item": "rule",
+        "id": "lti82zab",
+        "selector": ".toolset-text-1-4",
+        "media": "(max-width: 809px)",
+        "decls": [
+          {
+            "prop": "font-size",
+            "value": "15px"
+          }
+        ]
+      },
+      {
+        "item": "rule",
+        "id": "jrqq0ulw",
+        "selector": ".toolset-copy-4",
+        "decls": [
+          {
+            "prop": "display",
+            "value": "grid"
+          }
+        ]
+      },
+      {
+        "item": "rule",
+        "id": "luxntt8m",
+        "selector": ".toolset-summary-4",
+        "decls": [
+          {
+            "prop": "color",
+            "value": "var(--muted)"
+          },
+          {
+            "prop": "grid-column",
+            "value": "1"
+          },
+          {
+            "prop": "grid-row",
+            "value": "1"
+          },
+          {
+            "prop": "transition",
+            "value": "opacity 0.3s ease, transform 0.45s cubic-bezier(0.33, 1, 0.68, 1)"
+          }
+        ]
+      },
+      {
+        "item": "rule",
+        "id": "uwq70n4n",
+        "selector": ".toolset-details-4",
+        "decls": [
+          {
+            "prop": "color",
+            "value": "var(--muted)"
+          },
+          {
+            "prop": "grid-column",
+            "value": "1"
+          },
+          {
+            "prop": "grid-row",
+            "value": "1"
+          },
+          {
+            "prop": "opacity",
+            "value": "0"
+          },
+          {
+            "prop": "transform",
+            "value": "translateY(6px)"
+          },
+          {
+            "prop": "transition",
+            "value": "opacity 0.3s ease, transform 0.45s cubic-bezier(0.33, 1, 0.68, 1)"
+          }
+        ]
+      },
+      {
+        "item": "rule",
+        "id": "vbt9t6gk",
+        "selector": ".toolset-chevron-4",
+        "decls": [
+          {
+            "prop": "flex",
+            "value": "none"
+          },
+          {
+            "prop": "width",
+            "value": "32px"
+          },
+          {
+            "prop": "height",
+            "value": "32px"
+          },
+          {
+            "prop": "padding",
+            "value": "6px"
+          },
+          {
+            "prop": "border-radius",
+            "value": "999px"
+          },
+          {
+            "prop": "transition",
+            "value": "transform 0.55s cubic-bezier(0.34, 1.56, 0.64, 1), background-color 0.3s ease, color 0.3s ease"
+          }
+        ]
+      },
+      {
+        "item": "rule",
+        "id": "g2smnrn9",
+        "selector": ".toolset-panel-4",
+        "decls": [
+          {
+            "prop": "opacity",
+            "value": "0"
+          },
+          {
+            "prop": "transform",
+            "value": "translateY(-8px)"
+          },
+          {
+            "prop": "transition",
+            "value": "opacity 0.35s ease, transform 0.45s cubic-bezier(0.33, 1, 0.68, 1)"
+          }
+        ]
+      },
+      {
+        "item": "rule",
+        "id": "qhnnlbfa",
+        "selector": ".toolset-tools-4",
+        "decls": [
+          {
+            "prop": "display",
+            "value": "flex"
+          },
+          {
+            "prop": "flex-direction",
+            "value": "column"
+          },
+          {
+            "prop": "gap",
+            "value": "7px"
+          },
+          {
+            "prop": "max-width",
+            "value": "228px"
+          },
+          {
+            "prop": "padding",
+            "value": "16px 0 6px 10px"
+          }
+        ]
+      },
+      {
+        "item": "rule",
+        "id": "nbyldyif",
+        "selector": ".rich-text-h3-1-1",
+        "decls": [
+          {
+            "prop": "color",
+            "value": "var(--text)"
+          }
+        ]
+      },
+      {
+        "item": "rule",
+        "id": "mtbvglxt",
+        "selector": ".rich-text-h3-2-1",
+        "decls": [
+          {
+            "prop": "color",
+            "value": "var(--text)"
+          }
+        ]
+      },
+      {
+        "item": "rule",
+        "id": "fcnm7xbk",
+        "selector": ".rich-text-h3-3-1",
+        "decls": [
+          {
+            "prop": "color",
+            "value": "var(--text)"
+          }
+        ]
+      },
+      {
+        "item": "rule",
+        "id": "k0msszxh",
+        "selector": ".rich-text-ul-1-1",
+        "decls": [
+          {
+            "prop": "display",
+            "value": "flex"
+          },
+          {
+            "prop": "flex-direction",
+            "value": "column"
+          },
+          {
+            "prop": "gap",
+            "value": "10px"
+          },
+          {
+            "prop": "margin",
+            "value": "0"
+          },
+          {
+            "prop": "padding-left",
+            "value": "18px"
+          }
+        ]
+      },
+      {
+        "item": "rule",
+        "id": "gycekooy",
+        "selector": ".rich-text-h3-4-1",
+        "decls": [
+          {
+            "prop": "color",
+            "value": "var(--text)"
+          }
+        ]
+      },
+      {
+        "item": "rule",
+        "id": "ka8ia88h",
+        "selector": ".rich-text-h3-5-1",
+        "decls": [
+          {
+            "prop": "color",
+            "value": "var(--text)"
+          }
+        ]
+      },
+      {
+        "item": "rule",
+        "id": "lplyhhd3",
+        "selector": ".rich-text-h3-6-1",
+        "decls": [
+          {
+            "prop": "color",
+            "value": "var(--text)"
+          }
+        ]
+      },
+      {
+        "item": "rule",
+        "id": "f9rvmn2s",
+        "selector": ".rich-text-ul-2-1",
+        "decls": [
+          {
+            "prop": "display",
+            "value": "flex"
+          },
+          {
+            "prop": "flex-direction",
+            "value": "column"
+          },
+          {
+            "prop": "gap",
+            "value": "10px"
+          },
+          {
+            "prop": "margin",
+            "value": "0"
+          },
+          {
+            "prop": "padding-left",
+            "value": "18px"
+          }
+        ]
+      },
+      {
+        "item": "rule",
+        "id": "kik1dvhz",
+        "selector": ".rich-text-h3-7-1",
+        "decls": [
+          {
+            "prop": "color",
+            "value": "var(--text)"
+          }
+        ]
+      },
+      {
+        "item": "rule",
+        "id": "gmmf2bhn",
+        "selector": ".rich-text-h3-8-1",
+        "decls": [
+          {
+            "prop": "color",
+            "value": "var(--text)"
+          }
+        ]
+      },
+      {
+        "item": "rule",
+        "id": "hqmkwlvt",
+        "selector": ".rich-text-ul-3-1",
+        "decls": [
+          {
+            "prop": "display",
+            "value": "flex"
+          },
+          {
+            "prop": "flex-direction",
+            "value": "column"
+          },
+          {
+            "prop": "gap",
+            "value": "10px"
+          },
+          {
+            "prop": "margin",
+            "value": "0"
+          },
+          {
+            "prop": "padding-left",
+            "value": "18px"
           }
         ]
       }
