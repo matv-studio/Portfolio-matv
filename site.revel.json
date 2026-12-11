@@ -495,7 +495,24 @@
                                     },
                                     {
                                       "node": "element",
-                                      "id": "eqb5nmqy",
+                                      "id": "qkywxf97",
+                                      "tag": "p",
+                                      "attrs": [
+                                        {
+                                          "name": "class",
+                                          "value": "paragraph"
+                                        }
+                                      ],
+                                      "children": [
+                                        {
+                                          "node": "text",
+                                          "text": "M"
+                                        }
+                                      ]
+                                    },
+                                    {
+                                      "node": "element",
+                                      "id": "rwurbyta",
                                       "tag": "span",
                                       "attrs": [
                                         {
@@ -3011,7 +3028,13 @@
                     {
                       "node": "use",
                       "id": "v6nkh2n0",
-                      "component": "contact"
+                      "component": "contact",
+                      "attrs": [
+                        {
+                          "name": "class",
+                          "value": "contact-instance"
+                        }
+                      ]
                     }
                   ]
                 }
@@ -9675,7 +9698,7 @@
           },
           {
             "prop": "gap",
-            "value": "60px"
+            "value": "30px"
           },
           {
             "prop": "padding",
@@ -9774,7 +9797,7 @@
           },
           {
             "prop": "padding-top",
-            "value": "60px"
+            "value": "30px"
           },
           {
             "prop": "border-top",
@@ -10101,7 +10124,7 @@
           },
           {
             "prop": "padding-top",
-            "value": "60px"
+            "value": "30px"
           },
           {
             "prop": "border-top",
@@ -10181,7 +10204,7 @@
           },
           {
             "prop": "padding-top",
-            "value": "60px"
+            "value": "30px"
           },
           {
             "prop": "border-top",
@@ -11027,7 +11050,7 @@
           },
           {
             "prop": "padding-top",
-            "value": "60px"
+            "value": "30px"
           },
           {
             "prop": "border-top",
@@ -11054,7 +11077,7 @@
           },
           {
             "prop": "padding-top",
-            "value": "60px"
+            "value": "30px"
           },
           {
             "prop": "border-top",
@@ -11100,7 +11123,7 @@
           },
           {
             "prop": "padding-top",
-            "value": "60px"
+            "value": "30px"
           },
           {
             "prop": "border-top",
@@ -16210,10 +16233,186 @@
             "value": "rotate(-90deg)"
           }
         ]
+      },
+      {
+        "item": "rule",
+        "id": "apqeddur",
+        "selector": ".paragraph",
+        "decls": [
+          {
+            "prop": "font-size",
+            "value": "0.5px"
+          },
+          {
+            "prop": "align-self",
+            "value": "flex-end"
+          }
+        ]
+      },
+      {
+        "item": "rule",
+        "id": "evwyljic",
+        "selector": ".contact-instance",
+        "decls": [
+          {
+            "prop": "padding-top",
+            "value": "30px"
+          }
+        ]
       }
     ]
   },
   "library": {
+    "media": {
+      "folders": [
+        "Logo",
+        "Apps & Ranks",
+        "CMS",
+        "CMS/Cartier Panther",
+        "CMS/Cartier Watch",
+        "CMS/Haphazard",
+        "CMS/Marseille",
+        "CMS/CERA",
+        "CMS/Woodstower",
+        "CMS/MSD",
+        "CMS/Globe",
+        "CMS/Blazed",
+        "Logo/MATV",
+        "Fonts",
+        "Open sourced apps",
+        "Open sourced apps/Cleis"
+      ],
+      "items": {
+        "/media/brand/favicon-dark.svg": "Logo/MATV",
+        "/media/brand/favicon-light.svg": "Logo/MATV",
+        "/media/brand/icon-192.png": "Logo/MATV",
+        "/media/brand/monogram.svg": "Logo/MATV",
+        "/media/brand/portrait.jpg": "Logo/MATV",
+        "/media/brand/share.png": "Logo/MATV",
+        "/media/brand/touch-icon.png": "Logo/MATV",
+        "/media/cleis/cleis-contacts.png": "Open sourced apps/Cleis",
+        "/media/cleis/cleis-health-change.png": "Open sourced apps/Cleis",
+        "/media/cleis/cleis-shortcuts.png": "Open sourced apps/Cleis",
+        "/media/cleis/cleis-space-members.png": "Open sourced apps/Cleis",
+        "/media/cleis/cleis-unlock-pin.png": "Open sourced apps/Cleis",
+        "/media/cleis/cleis-vault.png": "Open sourced apps/Cleis",
+        "/media/clients/caisse-d-epargne.svg": "Logo",
+        "/media/clients/cartier.svg": "Logo",
+        "/media/clients/groupe-seb.svg": "Logo",
+        "/media/clients/msd.svg": "Logo",
+        "/media/clients/renault-trucks.svg": "Logo",
+        "/media/clients/volvo.svg": "Logo",
+        "/media/fonts/switzer/switzer-400.woff2": "Fonts",
+        "/media/fonts/switzer/switzer-500.woff2": "Fonts",
+        "/media/fonts/switzer/switzer-600.woff2": "Fonts",
+        "/media/icons/chevron.svg": "Logo",
+        "/media/projects/blazed/cover.jpg": "CMS/Blazed",
+        "/media/projects/blazed/film-2.mp4": "CMS/Blazed",
+        "/media/projects/blazed/film.mp4": "CMS/Blazed",
+        "/media/projects/blazed/gallery-01.webp": "CMS/Blazed",
+        "/media/projects/blazed/gallery-02.webp": "CMS/Blazed",
+        "/media/projects/blazed/gallery-03.jpg": "CMS/Blazed",
+        "/media/projects/blazed/gallery-04.webp": "CMS/Blazed",
+        "/media/projects/blazed/gallery-05.webp": "CMS/Blazed",
+        "/media/projects/blazed/gallery-06.webp": "CMS/Blazed",
+        "/media/projects/blazed/gallery-07.webp": "CMS/Blazed",
+        "/media/projects/blazed/gallery-08.webp": "CMS/Blazed",
+        "/media/projects/blazed/gallery-09.webp": "CMS/Blazed",
+        "/media/projects/captv/cover.jpg": "CMS/MSD",
+        "/media/projects/captv/film-2.mp4": "CMS/MSD",
+        "/media/projects/captv/film.mp4": "CMS/MSD",
+        "/media/projects/captv/gallery-01.png": "CMS/MSD",
+        "/media/projects/captv/gallery-02.jpg": "CMS/MSD",
+        "/media/projects/cartier-az/cover.png": "CMS/Cartier Panther",
+        "/media/projects/cartier-az/film.mp4": "CMS/Cartier Panther",
+        "/media/projects/cartier-az/gallery-01.gif": "CMS/Cartier Panther",
+        "/media/projects/cartier-az/gallery-02.png": "CMS/Cartier Panther",
+        "/media/projects/cartier-az/gallery-03.jpg": "CMS/Cartier Panther",
+        "/media/projects/cartier-az/gallery-04.jpg": "CMS/Cartier Panther",
+        "/media/projects/cartier-az/gallery-05.jpg": "CMS/Cartier Panther",
+        "/media/projects/cartier-az/gallery-06.jpg": "CMS/Cartier Panther",
+        "/media/projects/cartier-az/gallery-07.jpg": "CMS/Cartier Panther",
+        "/media/projects/cartier-az/gallery-08.jpg": "CMS/Cartier Panther",
+        "/media/projects/cartier-az/gallery-09.jpg": "CMS/Cartier Panther",
+        "/media/projects/cartier-az/gallery-10.jpg": "CMS/Cartier Panther",
+        "/media/projects/cera/cover.png": "CMS/CERA",
+        "/media/projects/cera/gallery-01.png": "CMS/CERA",
+        "/media/projects/cera/gallery-02.png": "CMS/CERA",
+        "/media/projects/cera/gallery-03.png": "CMS/CERA",
+        "/media/projects/cera/gallery-04.png": "CMS/CERA",
+        "/media/projects/cera/gallery-05.png": "CMS/CERA",
+        "/media/projects/globe/cover.jpg": "CMS/Globe",
+        "/media/projects/globe/film-2.mp4": "CMS/Globe",
+        "/media/projects/globe/film.mp4": "CMS/Globe",
+        "/media/projects/globe/gallery-01.webp": "CMS/Globe",
+        "/media/projects/globe/gallery-02.webp": "CMS/Globe",
+        "/media/projects/globe/gallery-03.webp": "CMS/Globe",
+        "/media/projects/haphazard/cover.png": "CMS/Haphazard",
+        "/media/projects/haphazard/film.mp4": "CMS/Haphazard",
+        "/media/projects/haphazard/gallery-01.jpg": "CMS/Haphazard",
+        "/media/projects/haphazard/gallery-02.jpg": "CMS/Haphazard",
+        "/media/projects/haphazard/gallery-03.jpg": "CMS/Marseille",
+        "/media/projects/haphazard/gallery-04.jpg": "CMS/Haphazard",
+        "/media/projects/haphazard/gallery-05.jpg": "CMS/Haphazard",
+        "/media/projects/haphazard/gallery-06.jpg": "CMS/Haphazard",
+        "/media/projects/marseille/cover.jpg": "CMS/Marseille",
+        "/media/projects/marseille/gallery-01.jpg": "CMS/Marseille",
+        "/media/projects/marseille/gallery-02.jpg": "CMS/Marseille",
+        "/media/projects/marseille/gallery-03.jpg": "CMS/Marseille",
+        "/media/projects/marseille/gallery-04.jpg": "CMS/Marseille",
+        "/media/projects/marseille/gallery-05.jpg": "CMS/Marseille",
+        "/media/projects/santos-dumont/cover.png": "CMS/Cartier Watch",
+        "/media/projects/santos-dumont/film.mp4": "CMS/Cartier Watch",
+        "/media/projects/santos-dumont/gallery-01.png": "CMS/Cartier Watch",
+        "/media/projects/santos-dumont/gallery-02.png": "CMS/Cartier Watch",
+        "/media/projects/santos-dumont/gallery-03.jpg": "CMS/Cartier Watch",
+        "/media/projects/santos-dumont/gallery-04.png": "CMS/Cartier Watch",
+        "/media/projects/santos-dumont/gallery-05.png": "CMS/Cartier Watch",
+        "/media/projects/townhall/cover.jpg": "CMS/MSD",
+        "/media/projects/townhall/film-2.mp4": "CMS/MSD",
+        "/media/projects/townhall/film.mp4": "CMS/MSD",
+        "/media/projects/townhall/gallery-01.jpg": "CMS/MSD",
+        "/media/projects/woodstower/cover.jpg": "CMS/Woodstower",
+        "/media/projects/woodstower/film.mp4": "CMS/Woodstower",
+        "/media/projects/woodstower/gallery-01.webp": "CMS/Woodstower",
+        "/media/projects/woodstower/gallery-02.jpg": "CMS/Woodstower",
+        "/media/projects/woodstower/gallery-03.webp": "CMS/Woodstower",
+        "/media/projects/woodstower/gallery-04.webp": "CMS/Woodstower",
+        "/media/projects/woodstower/gallery-05.jpg": "CMS/Woodstower",
+        "/media/projects/woodstower/gallery-06.webp": "CMS/Woodstower",
+        "/media/projects/woodstower/gallery-07.webp": "CMS/Woodstower",
+        "/media/projects/woodstower/gallery-08.webp": "CMS/Woodstower",
+        "/media/projects/woodstower/gallery-09.webp": "CMS/Woodstower",
+        "/media/ranks/cs2.svg": "Apps & Ranks",
+        "/media/ranks/csgo.svg": "Apps & Ranks",
+        "/media/ranks/rainbow-six.svg": "Apps & Ranks",
+        "/media/ranks/valorant.svg": "Apps & Ranks",
+        "/media/tools/after-effect.svg": "Apps & Ranks",
+        "/media/tools/blender.svg": "Apps & Ranks",
+        "/media/tools/claude-code.svg": "Apps & Ranks",
+        "/media/tools/davinci-resolve.png": "Apps & Ranks",
+        "/media/tools/figma.svg": "Apps & Ranks",
+        "/media/tools/framer.svg": "Apps & Ranks",
+        "/media/tools/google-labs-toolset.svg": "Apps & Ranks",
+        "/media/tools/groups/3d-tools.svg": "Apps & Ranks",
+        "/media/tools/groups/ai-tools.svg": "Apps & Ranks",
+        "/media/tools/groups/common-tools.svg": "Apps & Ranks",
+        "/media/tools/groups/web-design.svg": "Apps & Ranks",
+        "/media/tools/illustrator.svg": "Apps & Ranks",
+        "/media/tools/indesign.svg": "Apps & Ranks",
+        "/media/tools/magnific-spaces.svg": "Apps & Ranks",
+        "/media/tools/marmoset-toolbag.png": "Apps & Ranks",
+        "/media/tools/maya.svg": "Apps & Ranks",
+        "/media/tools/photoshop.svg": "Apps & Ranks",
+        "/media/tools/premier-pro.svg": "Apps & Ranks",
+        "/media/tools/substance-suite.svg": "Apps & Ranks",
+        "/media/tools/topaz-ai-upscale.png": "Apps & Ranks",
+        "/media/tools/unreal-engine.svg": "Apps & Ranks",
+        "/media/tools/webflow.svg": "Apps & Ranks",
+        "/media/tools/wordpress.svg": "Apps & Ranks",
+        "/media/tools/zbrush.svg": "Apps & Ranks"
+      }
+    },
     "components": {
       "folders": [
         "Profile",
