@@ -20,6 +20,7 @@
         "3D Animator — Motion Designer": "Animateur 3D — Motion Designer",
         "3D Modeling — Animation — FX & Integration": "Modélisation 3D — Animation — FX & Intégration",
         "3D tools": "Outils 3D",
+        "3D tools often used on my projects": "Outils 3D souvent utilisés sur mes projets",
         "3D tools used on a day to day basis.": "Outils 3D utilisés au quotidien.",
         "A password manager and contact book for Windows and macOS. Your vault stays encrypted on your own computer.": "Un gestionnaire de mots de passe et un carnet de contacts pour Windows et macOS. Votre coffre reste chiffré sur votre propre ordinateur.",
         "AI Tools": "Outils d'IA",
@@ -36,6 +37,7 @@
         "Back": "Retour",
         "Back to top": "Retour en haut",
         "Branding & Graphic design": "Branding & Design graphique",
+        "Building custom plugins and apps for established software": "Création de plugins et d'applications sur mesure pour des logiciels établis",
         "Changes and contact.": "Modifications et contact.",
         "Changes to this policy are published on this page with a new date. Questions about this policy:": "Les modifications de cette politique sont publiées sur cette page avec une nouvelle date. Questions sur cette politique :",
         "Children.": "Enfants.",
@@ -68,6 +70,8 @@
         "Digital Artist": "Artiste digital",
         "Digital assets": "Assets digital",
         "Duration": "Durée",
+        "Editing — Color Grading": "Montage — Étalonnage",
+        "Editing — FX — Color Grading": "Montage — FX — Étalonnage",
         "Encryption": "Chiffrement",
         "Everything you put in Cleis (passwords, usernames, web addresses, two-factor secrets, recovery keys, notes, contacts, settings) is kept in a vault file on your computer. The vault is sealed with AES-256-GCM, with a key derived from your password by Argon2id. Your password is never written to disk and never sent anywhere.": "Tout ce que vous mettez dans Cleis (mots de passe, identifiants, adresses web, secrets de double authentification, clés de récupération, notes, contacts, réglages) est gardé dans un fichier coffre sur votre ordinateur. Le coffre est scellé avec AES-256-GCM, par une clé tirée de votre mot de passe par Argon2id. Votre mot de passe n'est jamais écrit sur le disque ni envoyé nulle part.",
         "Experience.": "Expérience.",
@@ -78,12 +82,15 @@
         "Get in touch": "Contactez-moi",
         "GitHub, to look for a new version of Cleis. As with any web request, GitHub sees your computer's IP address.": "GitHub, pour chercher une nouvelle version de Cleis. Comme pour toute requête web, GitHub voit l'adresse IP de votre ordinateur.",
         "Google API Services User Data Policy": "Règle sur les données utilisateur des services d'API Google",
+        "Google video and image generation toolset": "Outils de génération d'images et de vidéos de Google",
         "Graphic Designer": "Graphiste",
+        "High def sculpting.": "Sculpture haute définition.",
         "How Cleis handles your data, including data received from Google and Microsoft.": "Comment Cleis traite vos données, y compris celles reçues de Google et de Microsoft.",
         "How it is used": "Utilisation",
         "I find solutions to your creative and technical problems —": "Je trouve des solutions à vos problèmes créatifs et techniques —",
         "If you also chose to open Cleis without a password, the key of the vault is kept next to it in the same place, so that a new computer signed in to the same account opens your vault without typing anything. Anyone who gets into that account can then open your vault.": "Si vous avez aussi choisi d'ouvrir Cleis sans mot de passe, la clé du coffre est gardée à côté de lui au même endroit, pour qu'un nouvel ordinateur connecté au même compte ouvre votre coffre sans rien saisir. Toute personne qui accède à ce compte peut alors ouvrir votre coffre.",
         "If you choose to open Cleis with a PIN, Windows Hello, Touch ID or without typing anything, the key that opens the vault is protected by your operating system (Windows data protection, macOS Keychain) on that computer only.": "Si vous choisissez d'ouvrir Cleis avec un code PIN, Windows Hello, Touch ID ou sans rien saisir, la clé qui ouvre le coffre est protégée par votre système (protection des données de Windows, trousseau de macOS), sur cet ordinateur seulement.",
+        "Illustration — Logo — Graphic Elements": "Illustration — Logo — Éléments graphiques",
         "Immortal 2": "Immortel 2",
         "In short.": "En bref.",
         "Info": "Infos",
@@ -92,10 +99,14 @@
         "Know which Google account is connected: its email address and account identifier. Google may include your name and picture in the sign-in token; Cleis does not use or keep them.": "Savoir quel compte Google est connecté : son adresse e-mail et son identifiant de compte. Google peut joindre votre nom et votre photo au jeton de connexion ; Cleis ne les utilise ni ne les garde.",
         "Let’s work together to bring your ideas to life.": "Travaillons ensemble et donnons vie à vos idées.",
         "Logo design": "Création de logo",
+        "Magnific Spaces node space creator": "Création d'espaces de travail en nœuds",
         "Modeling - Texturing - Rigging": "Modélisation - Texturation - Rigging",
+        "Modeling — Shading — Fx — Render": "Modélisation — Shading — FX — Rendu",
         "Motion design": "Design d'animation",
+        "Motion design — FX — Color Grading": "Motion design — FX — Étalonnage",
         "No account with us": "Aucun compte chez nous",
         "No advertising, no analytics, and no Cleis server collecting your data. How Cleis handles your data, including data from Google and Microsoft, is set out in the": "Ni publicité, ni mesure d'audience, ni serveur Cleis qui collecte vos données. La façon dont Cleis traite vos données, y compris celles de Google et de Microsoft, est décrite dans la",
+        "No-code web design — CMS": "Conception web sans code — CMS",
         "No-code web design.": "Conception web sans code.",
         "None": "Aucune",
         "On your other computers": "Sur vos autres ordinateurs",
@@ -110,6 +121,7 @@
         "Projects delivered": "Projets réalisés",
         "Ranks.": "Rangs.",
         "Reach out.": "Contactez-moi.",
+        "Real time rendering and game dev.": "Rendu temps réel et développement de jeux.",
         "Remove the place in Cleis (Settings › Account), then revoke Cleis in your Google Account (": "Retirez l'endroit dans Cleis (Réglages › Compte), puis révoquez Cleis dans votre compte Google (",
         "Removing access": "Retirer l'accès",
         "Scope": "Portée",
@@ -120,6 +132,7 @@
         "Social networks": "Réseaux sociaux",
         "Start a Project": "Démarrer un projet",
         "Story": "Le projet",
+        "Storyboard — Editing — Designing": "Storyboard — Montage — Design",
         "The places you chose for your vault, and the server of your organization.": "Les endroits choisis pour votre coffre, et le serveur de votre organisation.",
         "The same rules apply: not sold, not shared, not used for advertising or to train AI models.": "Les mêmes règles s'appliquent : ni vendues, ni partagées, ni utilisées pour la publicité ou pour entraîner des modèles d'IA.",
         "The sign-in pages of GitHub, Google or Microsoft, opened in your browser when you connect an account.": "Les pages de connexion de GitHub, Google ou Microsoft, ouvertes dans votre navigateur quand vous reliez un compte.",
@@ -132,6 +145,7 @@
         "Tools.": "Outils.",
         "Typography & color palettes": "Typographie et palettes de couleurs",
         "Updated": "Mise à jour",
+        "Video and Image Upscale": "Agrandissement de vidéos et d'images",
         "Web Design": "Design Web",
         "Web design": "Design web",
         "What Cleis keeps on your computer.": "Ce que Cleis garde sur votre ordinateur.",
@@ -1734,258 +1748,1087 @@
                             {
                               "name": "class",
                               "value": "toolsets"
+                            },
+                            {
+                              "name": "data-revel-base",
+                              "value": "accordion-group"
+                            },
+                            {
+                              "name": "data-revel-accordion"
+                            },
+                            {
+                              "name": "data-revel-widget"
+                            },
+                            {
+                              "name": "data-revel-own"
                             }
                           ],
                           "children": [
                             {
-                              "node": "use",
+                              "node": "element",
                               "id": "jdiugop8",
-                              "component": "toolset",
-                              "args": {
-                                "details": "\"3D tools often used on my projects\"",
-                                "icon": "\"/media/tools/groups/3d-tools.svg\"",
-                                "summary": "\"3D tools used on a day to day basis.\"",
-                                "title": "\"3D tools\""
-                              },
+                              "tag": "details",
+                              "attrs": [
+                                {
+                                  "name": "class",
+                                  "value": "toolset"
+                                },
+                                {
+                                  "name": "data-revel-item"
+                                },
+                                {
+                                  "name": "data-revel-name",
+                                  "value": "3D tools"
+                                }
+                              ],
                               "children": [
                                 {
-                                  "node": "use",
-                                  "id": "iph87f0l",
-                                  "component": "tool",
-                                  "args": {
-                                    "icon": "\"/media/tools/blender.svg\"",
-                                    "name": "\"Blender\"",
-                                    "uses": "\"Modeling — Shading — Fx — Render\""
-                                  }
+                                  "node": "element",
+                                  "id": "uqbdlp43",
+                                  "tag": "summary",
+                                  "attrs": [
+                                    {
+                                      "name": "class",
+                                      "value": "toolset-head"
+                                    },
+                                    {
+                                      "name": "data-revel-part",
+                                      "value": "summary"
+                                    }
+                                  ],
+                                  "children": [
+                                    {
+                                      "node": "element",
+                                      "id": "nocmhda7",
+                                      "tag": "div",
+                                      "attrs": [
+                                        {
+                                          "name": "class",
+                                          "value": "toolset-label"
+                                        }
+                                      ],
+                                      "children": [
+                                        {
+                                          "node": "image",
+                                          "id": "wjetqwsd",
+                                          "src": "\"/media/tools/groups/3d-tools.svg\"",
+                                          "alt": "\"\"",
+                                          "class": "\"toolset-icon\""
+                                        },
+                                        {
+                                          "node": "element",
+                                          "id": "zeiz8x5g",
+                                          "tag": "div",
+                                          "attrs": [
+                                            {
+                                              "name": "class",
+                                              "value": "toolset-text-1"
+                                            }
+                                          ],
+                                          "children": [
+                                            {
+                                              "node": "element",
+                                              "id": "wqsljnks",
+                                              "tag": "h3",
+                                              "attrs": [
+                                                {
+                                                  "name": "class",
+                                                  "value": "ts-heading-3-2-1"
+                                                }
+                                              ],
+                                              "children": [
+                                                {
+                                                  "node": "text",
+                                                  "text": "3D tools"
+                                                }
+                                              ]
+                                            },
+                                            {
+                                              "node": "element",
+                                              "id": "oqpd7bo7",
+                                              "tag": "div",
+                                              "attrs": [
+                                                {
+                                                  "name": "class",
+                                                  "value": "toolset-copy"
+                                                }
+                                              ],
+                                              "children": [
+                                                {
+                                                  "node": "element",
+                                                  "id": "ve7t4pp4",
+                                                  "tag": "p",
+                                                  "attrs": [
+                                                    {
+                                                      "name": "class",
+                                                      "value": "toolset-summary"
+                                                    }
+                                                  ],
+                                                  "children": [
+                                                    {
+                                                      "node": "text",
+                                                      "text": "3D tools used on a day to day basis."
+                                                    }
+                                                  ]
+                                                },
+                                                {
+                                                  "node": "element",
+                                                  "id": "vrfswnao",
+                                                  "tag": "p",
+                                                  "attrs": [
+                                                    {
+                                                      "name": "class",
+                                                      "value": "toolset-details"
+                                                    },
+                                                    {
+                                                      "name": "aria-hidden",
+                                                      "value": "true"
+                                                    }
+                                                  ],
+                                                  "children": [
+                                                    {
+                                                      "node": "text",
+                                                      "text": "3D tools often used on my projects"
+                                                    }
+                                                  ]
+                                                }
+                                              ]
+                                            }
+                                          ]
+                                        }
+                                      ]
+                                    },
+                                    {
+                                      "node": "element",
+                                      "id": "n1n4nvj5",
+                                      "tag": "svg",
+                                      "attrs": [
+                                        {
+                                          "name": "class",
+                                          "value": "toolset-chevron"
+                                        },
+                                        {
+                                          "name": "data-revel-part",
+                                          "value": "svg"
+                                        },
+                                        {
+                                          "name": "data-icon",
+                                          "value": "plus"
+                                        },
+                                        {
+                                          "name": "viewBox",
+                                          "value": "0 0 24 24"
+                                        },
+                                        {
+                                          "name": "fill",
+                                          "value": "none"
+                                        },
+                                        {
+                                          "name": "stroke",
+                                          "value": "currentColor"
+                                        },
+                                        {
+                                          "name": "stroke-width",
+                                          "value": "2"
+                                        },
+                                        {
+                                          "name": "stroke-linecap",
+                                          "value": "round"
+                                        },
+                                        {
+                                          "name": "stroke-linejoin",
+                                          "value": "round"
+                                        },
+                                        {
+                                          "name": "aria-hidden",
+                                          "value": "true"
+                                        }
+                                      ],
+                                      "children": [
+                                        {
+                                          "node": "html",
+                                          "html": "<path d=\"M12 5v14M5 12h14\"/>"
+                                        }
+                                      ]
+                                    }
+                                  ]
                                 },
                                 {
-                                  "node": "use",
-                                  "id": "vciylj2t",
-                                  "component": "tool",
-                                  "args": {
-                                    "icon": "\"/media/tools/maya.svg\"",
-                                    "name": "\"Maya\"",
-                                    "uses": "\"Modeling — Shading — Fx — Render\""
-                                  }
-                                },
-                                {
-                                  "node": "use",
-                                  "id": "acl7hdt9",
-                                  "component": "tool",
-                                  "args": {
-                                    "icon": "\"/media/tools/substance-suite.svg\"",
-                                    "name": "\"Substance suite\"",
-                                    "uses": "\"3D tools used on a day to day basis.\""
-                                  }
-                                },
-                                {
-                                  "node": "use",
-                                  "id": "dc2nwhm6",
-                                  "component": "tool",
-                                  "args": {
-                                    "icon": "\"/media/tools/marmoset-toolbag.png\"",
-                                    "name": "\"Marmoset Toolbag\"",
-                                    "uses": "\"3D tools used on a day to day basis.\""
-                                  }
-                                },
-                                {
-                                  "node": "use",
-                                  "id": "s6vkc0nj",
-                                  "component": "tool",
-                                  "args": {
-                                    "icon": "\"/media/tools/unreal-engine.svg\"",
-                                    "name": "\"Unreal Engine\"",
-                                    "uses": "\"Real time rendering and game dev.\""
-                                  }
-                                },
-                                {
-                                  "node": "use",
-                                  "id": "zk1de12a",
-                                  "component": "tool",
-                                  "args": {
-                                    "icon": "\"/media/tools/zbrush.svg\"",
-                                    "name": "\"Zbrush\"",
-                                    "uses": "\"High def sculpting.\""
-                                  }
+                                  "node": "element",
+                                  "id": "gt6ejd3y",
+                                  "tag": "div",
+                                  "attrs": [
+                                    {
+                                      "name": "class",
+                                      "value": "toolset-panel"
+                                    }
+                                  ],
+                                  "children": [
+                                    {
+                                      "node": "element",
+                                      "id": "ppawivgi",
+                                      "tag": "div",
+                                      "attrs": [
+                                        {
+                                          "name": "class",
+                                          "value": "toolset-tools"
+                                        }
+                                      ],
+                                      "children": [
+                                        {
+                                          "node": "use",
+                                          "id": "iph87f0l",
+                                          "component": "tool",
+                                          "args": {
+                                            "icon": "\"/media/tools/blender.svg\"",
+                                            "name": "\"Blender\"",
+                                            "uses": "\"Modeling — Shading — Fx — Render\""
+                                          }
+                                        },
+                                        {
+                                          "node": "use",
+                                          "id": "vciylj2t",
+                                          "component": "tool",
+                                          "args": {
+                                            "icon": "\"/media/tools/maya.svg\"",
+                                            "name": "\"Maya\"",
+                                            "uses": "\"Modeling — Shading — Fx — Render\""
+                                          }
+                                        },
+                                        {
+                                          "node": "use",
+                                          "id": "acl7hdt9",
+                                          "component": "tool",
+                                          "args": {
+                                            "icon": "\"/media/tools/substance-suite.svg\"",
+                                            "name": "\"Substance suite\"",
+                                            "uses": "\"3D tools used on a day to day basis.\""
+                                          }
+                                        },
+                                        {
+                                          "node": "use",
+                                          "id": "dc2nwhm6",
+                                          "component": "tool",
+                                          "args": {
+                                            "icon": "\"/media/tools/marmoset-toolbag.png\"",
+                                            "name": "\"Marmoset Toolbag\"",
+                                            "uses": "\"3D tools used on a day to day basis.\""
+                                          }
+                                        },
+                                        {
+                                          "node": "use",
+                                          "id": "s6vkc0nj",
+                                          "component": "tool",
+                                          "args": {
+                                            "icon": "\"/media/tools/unreal-engine.svg\"",
+                                            "name": "\"Unreal Engine\"",
+                                            "uses": "\"Real time rendering and game dev.\""
+                                          }
+                                        },
+                                        {
+                                          "node": "use",
+                                          "id": "zk1de12a",
+                                          "component": "tool",
+                                          "args": {
+                                            "icon": "\"/media/tools/zbrush.svg\"",
+                                            "name": "\"ZBrush\"",
+                                            "uses": "\"High def sculpting.\""
+                                          }
+                                        }
+                                      ]
+                                    }
+                                  ]
                                 }
                               ]
                             },
                             {
-                              "node": "use",
+                              "node": "element",
                               "id": "gd1f1kwb",
-                              "component": "toolset",
-                              "args": {
-                                "details": "\"Tools commonly used across every type of projects.\"",
-                                "icon": "\"/media/tools/groups/common-tools.svg\"",
-                                "summary": "\"Tools commonly used across every type of projects.\"",
-                                "title": "\"Common tools\""
-                              },
+                              "tag": "details",
+                              "attrs": [
+                                {
+                                  "name": "class",
+                                  "value": "toolset"
+                                },
+                                {
+                                  "name": "data-revel-item"
+                                },
+                                {
+                                  "name": "data-revel-name",
+                                  "value": "Common tools"
+                                }
+                              ],
                               "children": [
                                 {
-                                  "node": "use",
-                                  "id": "b8wibiqt",
-                                  "component": "tool",
-                                  "args": {
-                                    "icon": "\"/media/tools/davinci-resolve.png\"",
-                                    "name": "\"Davinci Resolve\"",
-                                    "uses": "\"Editing — FX — Color Gradeing\""
-                                  }
+                                  "node": "element",
+                                  "id": "lyqs1gn6",
+                                  "tag": "summary",
+                                  "attrs": [
+                                    {
+                                      "name": "class",
+                                      "value": "toolset-head"
+                                    },
+                                    {
+                                      "name": "data-revel-part",
+                                      "value": "summary"
+                                    }
+                                  ],
+                                  "children": [
+                                    {
+                                      "node": "element",
+                                      "id": "c7wz1rxq",
+                                      "tag": "div",
+                                      "attrs": [
+                                        {
+                                          "name": "class",
+                                          "value": "toolset-label"
+                                        }
+                                      ],
+                                      "children": [
+                                        {
+                                          "node": "image",
+                                          "id": "a9ak794j",
+                                          "src": "\"/media/tools/groups/common-tools.svg\"",
+                                          "alt": "\"\"",
+                                          "class": "\"toolset-icon\""
+                                        },
+                                        {
+                                          "node": "element",
+                                          "id": "kq3ckbek",
+                                          "tag": "div",
+                                          "attrs": [
+                                            {
+                                              "name": "class",
+                                              "value": "toolset-text-1"
+                                            }
+                                          ],
+                                          "children": [
+                                            {
+                                              "node": "element",
+                                              "id": "vehizd3q",
+                                              "tag": "h3",
+                                              "attrs": [
+                                                {
+                                                  "name": "class",
+                                                  "value": "ts-heading-3-2-1"
+                                                }
+                                              ],
+                                              "children": [
+                                                {
+                                                  "node": "text",
+                                                  "text": "Common tools"
+                                                }
+                                              ]
+                                            },
+                                            {
+                                              "node": "element",
+                                              "id": "s66pnsho",
+                                              "tag": "div",
+                                              "attrs": [
+                                                {
+                                                  "name": "class",
+                                                  "value": "toolset-copy"
+                                                }
+                                              ],
+                                              "children": [
+                                                {
+                                                  "node": "element",
+                                                  "id": "za2pgi1k",
+                                                  "tag": "p",
+                                                  "attrs": [
+                                                    {
+                                                      "name": "class",
+                                                      "value": "toolset-summary"
+                                                    }
+                                                  ],
+                                                  "children": [
+                                                    {
+                                                      "node": "text",
+                                                      "text": "Tools commonly used across every type of projects."
+                                                    }
+                                                  ]
+                                                },
+                                                {
+                                                  "node": "element",
+                                                  "id": "vgjomsix",
+                                                  "tag": "p",
+                                                  "attrs": [
+                                                    {
+                                                      "name": "class",
+                                                      "value": "toolset-details"
+                                                    },
+                                                    {
+                                                      "name": "aria-hidden",
+                                                      "value": "true"
+                                                    }
+                                                  ],
+                                                  "children": [
+                                                    {
+                                                      "node": "text",
+                                                      "text": "Tools commonly used across every type of projects."
+                                                    }
+                                                  ]
+                                                }
+                                              ]
+                                            }
+                                          ]
+                                        }
+                                      ]
+                                    },
+                                    {
+                                      "node": "element",
+                                      "id": "ypusnfp4",
+                                      "tag": "svg",
+                                      "attrs": [
+                                        {
+                                          "name": "class",
+                                          "value": "toolset-chevron"
+                                        },
+                                        {
+                                          "name": "data-revel-part",
+                                          "value": "svg"
+                                        },
+                                        {
+                                          "name": "data-icon",
+                                          "value": "plus"
+                                        },
+                                        {
+                                          "name": "viewBox",
+                                          "value": "0 0 24 24"
+                                        },
+                                        {
+                                          "name": "fill",
+                                          "value": "none"
+                                        },
+                                        {
+                                          "name": "stroke",
+                                          "value": "currentColor"
+                                        },
+                                        {
+                                          "name": "stroke-width",
+                                          "value": "2"
+                                        },
+                                        {
+                                          "name": "stroke-linecap",
+                                          "value": "round"
+                                        },
+                                        {
+                                          "name": "stroke-linejoin",
+                                          "value": "round"
+                                        },
+                                        {
+                                          "name": "aria-hidden",
+                                          "value": "true"
+                                        }
+                                      ],
+                                      "children": [
+                                        {
+                                          "node": "html",
+                                          "html": "<path d=\"M12 5v14M5 12h14\"/>"
+                                        }
+                                      ]
+                                    }
+                                  ]
                                 },
                                 {
-                                  "node": "use",
-                                  "id": "utpq9hb3",
-                                  "component": "tool",
-                                  "args": {
-                                    "icon": "\"/media/tools/after-effect.svg\"",
-                                    "name": "\"After Effect\"",
-                                    "uses": "\"Motion design — FX — ColorGrading\""
-                                  }
-                                },
-                                {
-                                  "node": "use",
-                                  "id": "j7g7mga7",
-                                  "component": "tool",
-                                  "args": {
-                                    "icon": "\"/media/tools/premier-pro.svg\"",
-                                    "name": "\"Premier Pro\"",
-                                    "uses": "\"Editing — Color Grading\""
-                                  }
-                                },
-                                {
-                                  "node": "use",
-                                  "id": "cd8d0gi2",
-                                  "component": "tool",
-                                  "args": {
-                                    "icon": "\"/media/tools/photoshop.svg\"",
-                                    "name": "\"Photoshop\"",
-                                    "uses": "\"Storyboard — Editing — Designing\""
-                                  }
-                                },
-                                {
-                                  "node": "use",
-                                  "id": "llzwawgt",
-                                  "component": "tool",
-                                  "args": {
-                                    "icon": "\"/media/tools/illustrator.svg\"",
-                                    "name": "\"Illustrator\"",
-                                    "uses": "\"Illustration — Logo — Graphic Elements\""
-                                  }
-                                },
-                                {
-                                  "node": "use",
-                                  "id": "wugx0lcf",
-                                  "component": "tool",
-                                  "args": {
-                                    "icon": "\"/media/tools/indesign.svg\"",
-                                    "name": "\"InDesign\"",
-                                    "uses": "\"Webdesign — Print\""
-                                  }
+                                  "node": "element",
+                                  "id": "eavyk3dj",
+                                  "tag": "div",
+                                  "attrs": [
+                                    {
+                                      "name": "class",
+                                      "value": "toolset-panel"
+                                    }
+                                  ],
+                                  "children": [
+                                    {
+                                      "node": "element",
+                                      "id": "il74b7dm",
+                                      "tag": "div",
+                                      "attrs": [
+                                        {
+                                          "name": "class",
+                                          "value": "toolset-tools"
+                                        }
+                                      ],
+                                      "children": [
+                                        {
+                                          "node": "use",
+                                          "id": "b8wibiqt",
+                                          "component": "tool",
+                                          "args": {
+                                            "icon": "\"/media/tools/davinci-resolve.png\"",
+                                            "name": "\"DaVinci Resolve\"",
+                                            "uses": "\"Editing — FX — Color Grading\""
+                                          }
+                                        },
+                                        {
+                                          "node": "use",
+                                          "id": "utpq9hb3",
+                                          "component": "tool",
+                                          "args": {
+                                            "icon": "\"/media/tools/after-effect.svg\"",
+                                            "name": "\"After Effects\"",
+                                            "uses": "\"Motion design — FX — Color Grading\""
+                                          }
+                                        },
+                                        {
+                                          "node": "use",
+                                          "id": "j7g7mga7",
+                                          "component": "tool",
+                                          "args": {
+                                            "icon": "\"/media/tools/premier-pro.svg\"",
+                                            "name": "\"Premiere Pro\"",
+                                            "uses": "\"Editing — Color Grading\""
+                                          }
+                                        },
+                                        {
+                                          "node": "use",
+                                          "id": "cd8d0gi2",
+                                          "component": "tool",
+                                          "args": {
+                                            "icon": "\"/media/tools/photoshop.svg\"",
+                                            "name": "\"Photoshop\"",
+                                            "uses": "\"Storyboard — Editing — Designing\""
+                                          }
+                                        },
+                                        {
+                                          "node": "use",
+                                          "id": "llzwawgt",
+                                          "component": "tool",
+                                          "args": {
+                                            "icon": "\"/media/tools/illustrator.svg\"",
+                                            "name": "\"Illustrator\"",
+                                            "uses": "\"Illustration — Logo — Graphic Elements\""
+                                          }
+                                        },
+                                        {
+                                          "node": "use",
+                                          "id": "wugx0lcf",
+                                          "component": "tool",
+                                          "args": {
+                                            "icon": "\"/media/tools/indesign.svg\"",
+                                            "name": "\"InDesign\"",
+                                            "uses": "\"Webdesign — Print\""
+                                          }
+                                        }
+                                      ]
+                                    }
+                                  ]
                                 }
                               ]
                             },
                             {
-                              "node": "use",
+                              "node": "element",
                               "id": "bey56q5v",
-                              "component": "toolset",
-                              "args": {
-                                "details": "\"No-code web design.\"",
-                                "icon": "\"/media/tools/groups/web-design.svg\"",
-                                "summary": "\"No-code web design.\"",
-                                "title": "\"Web Design\""
-                              },
+                              "tag": "details",
+                              "attrs": [
+                                {
+                                  "name": "class",
+                                  "value": "toolset"
+                                },
+                                {
+                                  "name": "data-revel-item"
+                                },
+                                {
+                                  "name": "data-revel-name",
+                                  "value": "Web Design"
+                                }
+                              ],
                               "children": [
                                 {
-                                  "node": "use",
-                                  "id": "cl1jde3b",
-                                  "component": "tool",
-                                  "args": {
-                                    "icon": "\"/media/tools/figma.svg\"",
-                                    "name": "\"Figma\"",
-                                    "uses": "\"Design — UX/UI — Design system — Moodboards\""
-                                  }
+                                  "node": "element",
+                                  "id": "vl5nhlvo",
+                                  "tag": "summary",
+                                  "attrs": [
+                                    {
+                                      "name": "class",
+                                      "value": "toolset-head"
+                                    },
+                                    {
+                                      "name": "data-revel-part",
+                                      "value": "summary"
+                                    }
+                                  ],
+                                  "children": [
+                                    {
+                                      "node": "element",
+                                      "id": "llcfrqnr",
+                                      "tag": "div",
+                                      "attrs": [
+                                        {
+                                          "name": "class",
+                                          "value": "toolset-label"
+                                        }
+                                      ],
+                                      "children": [
+                                        {
+                                          "node": "image",
+                                          "id": "iztxav0j",
+                                          "src": "\"/media/tools/groups/web-design.svg\"",
+                                          "alt": "\"\"",
+                                          "class": "\"toolset-icon\""
+                                        },
+                                        {
+                                          "node": "element",
+                                          "id": "ygwivl2g",
+                                          "tag": "div",
+                                          "attrs": [
+                                            {
+                                              "name": "class",
+                                              "value": "toolset-text-1"
+                                            }
+                                          ],
+                                          "children": [
+                                            {
+                                              "node": "element",
+                                              "id": "jaydfxsj",
+                                              "tag": "h3",
+                                              "attrs": [
+                                                {
+                                                  "name": "class",
+                                                  "value": "ts-heading-3-2-1"
+                                                }
+                                              ],
+                                              "children": [
+                                                {
+                                                  "node": "text",
+                                                  "text": "Web Design"
+                                                }
+                                              ]
+                                            },
+                                            {
+                                              "node": "element",
+                                              "id": "cdj6894f",
+                                              "tag": "div",
+                                              "attrs": [
+                                                {
+                                                  "name": "class",
+                                                  "value": "toolset-copy"
+                                                }
+                                              ],
+                                              "children": [
+                                                {
+                                                  "node": "element",
+                                                  "id": "biyol2ut",
+                                                  "tag": "p",
+                                                  "attrs": [
+                                                    {
+                                                      "name": "class",
+                                                      "value": "toolset-summary"
+                                                    }
+                                                  ],
+                                                  "children": [
+                                                    {
+                                                      "node": "text",
+                                                      "text": "No-code web design."
+                                                    }
+                                                  ]
+                                                },
+                                                {
+                                                  "node": "element",
+                                                  "id": "r6ouv26f",
+                                                  "tag": "p",
+                                                  "attrs": [
+                                                    {
+                                                      "name": "class",
+                                                      "value": "toolset-details"
+                                                    },
+                                                    {
+                                                      "name": "aria-hidden",
+                                                      "value": "true"
+                                                    }
+                                                  ],
+                                                  "children": [
+                                                    {
+                                                      "node": "text",
+                                                      "text": "No-code web design."
+                                                    }
+                                                  ]
+                                                }
+                                              ]
+                                            }
+                                          ]
+                                        }
+                                      ]
+                                    },
+                                    {
+                                      "node": "element",
+                                      "id": "dka81f4x",
+                                      "tag": "svg",
+                                      "attrs": [
+                                        {
+                                          "name": "class",
+                                          "value": "toolset-chevron"
+                                        },
+                                        {
+                                          "name": "data-revel-part",
+                                          "value": "svg"
+                                        },
+                                        {
+                                          "name": "data-icon",
+                                          "value": "plus"
+                                        },
+                                        {
+                                          "name": "viewBox",
+                                          "value": "0 0 24 24"
+                                        },
+                                        {
+                                          "name": "fill",
+                                          "value": "none"
+                                        },
+                                        {
+                                          "name": "stroke",
+                                          "value": "currentColor"
+                                        },
+                                        {
+                                          "name": "stroke-width",
+                                          "value": "2"
+                                        },
+                                        {
+                                          "name": "stroke-linecap",
+                                          "value": "round"
+                                        },
+                                        {
+                                          "name": "stroke-linejoin",
+                                          "value": "round"
+                                        },
+                                        {
+                                          "name": "aria-hidden",
+                                          "value": "true"
+                                        }
+                                      ],
+                                      "children": [
+                                        {
+                                          "node": "html",
+                                          "html": "<path d=\"M12 5v14M5 12h14\"/>"
+                                        }
+                                      ]
+                                    }
+                                  ]
                                 },
                                 {
-                                  "node": "use",
-                                  "id": "r37uip67",
-                                  "component": "tool",
-                                  "args": {
-                                    "icon": "\"/media/tools/framer.svg\"",
-                                    "name": "\"Framer\"",
-                                    "uses": "\"No-code web design — CMS\""
-                                  }
-                                },
-                                {
-                                  "node": "use",
-                                  "id": "osoy9c9u",
-                                  "component": "tool",
-                                  "args": {
-                                    "icon": "\"/media/tools/webflow.svg\"",
-                                    "name": "\"Webflow\"",
-                                    "uses": "\"No-code web design — CMS\""
-                                  }
-                                },
-                                {
-                                  "node": "use",
-                                  "id": "v6vqbdok",
-                                  "component": "tool",
-                                  "args": {
-                                    "icon": "\"/media/tools/wordpress.svg\"",
-                                    "name": "\"Wordpress\"",
-                                    "uses": "\"No-code web design — CMS\""
-                                  }
+                                  "node": "element",
+                                  "id": "t045l9dx",
+                                  "tag": "div",
+                                  "attrs": [
+                                    {
+                                      "name": "class",
+                                      "value": "toolset-panel"
+                                    }
+                                  ],
+                                  "children": [
+                                    {
+                                      "node": "element",
+                                      "id": "lecj6cby",
+                                      "tag": "div",
+                                      "attrs": [
+                                        {
+                                          "name": "class",
+                                          "value": "toolset-tools"
+                                        }
+                                      ],
+                                      "children": [
+                                        {
+                                          "node": "use",
+                                          "id": "cl1jde3b",
+                                          "component": "tool",
+                                          "args": {
+                                            "icon": "\"/media/tools/figma.svg\"",
+                                            "name": "\"Figma\"",
+                                            "uses": "\"Design — UX/UI — Design system — Moodboards\""
+                                          }
+                                        },
+                                        {
+                                          "node": "use",
+                                          "id": "r37uip67",
+                                          "component": "tool",
+                                          "args": {
+                                            "icon": "\"/media/tools/framer.svg\"",
+                                            "name": "\"Framer\"",
+                                            "uses": "\"No-code web design — CMS\""
+                                          }
+                                        },
+                                        {
+                                          "node": "use",
+                                          "id": "osoy9c9u",
+                                          "component": "tool",
+                                          "args": {
+                                            "icon": "\"/media/tools/webflow.svg\"",
+                                            "name": "\"Webflow\"",
+                                            "uses": "\"No-code web design — CMS\""
+                                          }
+                                        },
+                                        {
+                                          "node": "use",
+                                          "id": "v6vqbdok",
+                                          "component": "tool",
+                                          "args": {
+                                            "icon": "\"/media/tools/wordpress.svg\"",
+                                            "name": "\"WordPress\"",
+                                            "uses": "\"No-code web design — CMS\""
+                                          }
+                                        }
+                                      ]
+                                    }
+                                  ]
                                 }
                               ]
                             },
                             {
-                              "node": "use",
+                              "node": "element",
                               "id": "oqxfrl3n",
-                              "component": "toolset",
-                              "args": {
-                                "details": "\"Assets and concepts explorations.\"",
-                                "icon": "\"/media/tools/groups/ai-tools.svg\"",
-                                "summary": "\"Assets and concepts explorations.\"",
-                                "title": "\"AI Tools\""
-                              },
+                              "tag": "details",
+                              "attrs": [
+                                {
+                                  "name": "class",
+                                  "value": "toolset"
+                                },
+                                {
+                                  "name": "data-revel-item"
+                                },
+                                {
+                                  "name": "data-revel-name",
+                                  "value": "AI Tools"
+                                }
+                              ],
                               "children": [
                                 {
-                                  "node": "use",
-                                  "id": "t8tsqcnm",
-                                  "component": "tool",
-                                  "args": {
-                                    "icon": "\"/media/tools/topaz-ai-upscale.png\"",
-                                    "name": "\"Topaz Ai Upscale\"",
-                                    "uses": "\"Video and Image Upscale\""
-                                  }
+                                  "node": "element",
+                                  "id": "kbikde7i",
+                                  "tag": "summary",
+                                  "attrs": [
+                                    {
+                                      "name": "class",
+                                      "value": "toolset-head"
+                                    },
+                                    {
+                                      "name": "data-revel-part",
+                                      "value": "summary"
+                                    }
+                                  ],
+                                  "children": [
+                                    {
+                                      "node": "element",
+                                      "id": "np82vv22",
+                                      "tag": "div",
+                                      "attrs": [
+                                        {
+                                          "name": "class",
+                                          "value": "toolset-label"
+                                        }
+                                      ],
+                                      "children": [
+                                        {
+                                          "node": "image",
+                                          "id": "w4g0quz4",
+                                          "src": "\"/media/tools/groups/ai-tools.svg\"",
+                                          "alt": "\"\"",
+                                          "class": "\"toolset-icon\""
+                                        },
+                                        {
+                                          "node": "element",
+                                          "id": "zu4a19li",
+                                          "tag": "div",
+                                          "attrs": [
+                                            {
+                                              "name": "class",
+                                              "value": "toolset-text-1"
+                                            }
+                                          ],
+                                          "children": [
+                                            {
+                                              "node": "element",
+                                              "id": "uvaq235g",
+                                              "tag": "h3",
+                                              "attrs": [
+                                                {
+                                                  "name": "class",
+                                                  "value": "ts-heading-3-2-1"
+                                                }
+                                              ],
+                                              "children": [
+                                                {
+                                                  "node": "text",
+                                                  "text": "AI Tools"
+                                                }
+                                              ]
+                                            },
+                                            {
+                                              "node": "element",
+                                              "id": "zu0olhcq",
+                                              "tag": "div",
+                                              "attrs": [
+                                                {
+                                                  "name": "class",
+                                                  "value": "toolset-copy"
+                                                }
+                                              ],
+                                              "children": [
+                                                {
+                                                  "node": "element",
+                                                  "id": "v0z74xlk",
+                                                  "tag": "p",
+                                                  "attrs": [
+                                                    {
+                                                      "name": "class",
+                                                      "value": "toolset-summary"
+                                                    }
+                                                  ],
+                                                  "children": [
+                                                    {
+                                                      "node": "text",
+                                                      "text": "Assets and concepts explorations."
+                                                    }
+                                                  ]
+                                                },
+                                                {
+                                                  "node": "element",
+                                                  "id": "uccbrrso",
+                                                  "tag": "p",
+                                                  "attrs": [
+                                                    {
+                                                      "name": "class",
+                                                      "value": "toolset-details"
+                                                    },
+                                                    {
+                                                      "name": "aria-hidden",
+                                                      "value": "true"
+                                                    }
+                                                  ],
+                                                  "children": [
+                                                    {
+                                                      "node": "text",
+                                                      "text": "Assets and concepts explorations."
+                                                    }
+                                                  ]
+                                                }
+                                              ]
+                                            }
+                                          ]
+                                        }
+                                      ]
+                                    },
+                                    {
+                                      "node": "element",
+                                      "id": "is8gd9ok",
+                                      "tag": "svg",
+                                      "attrs": [
+                                        {
+                                          "name": "class",
+                                          "value": "toolset-chevron"
+                                        },
+                                        {
+                                          "name": "data-revel-part",
+                                          "value": "svg"
+                                        },
+                                        {
+                                          "name": "data-icon",
+                                          "value": "plus"
+                                        },
+                                        {
+                                          "name": "viewBox",
+                                          "value": "0 0 24 24"
+                                        },
+                                        {
+                                          "name": "fill",
+                                          "value": "none"
+                                        },
+                                        {
+                                          "name": "stroke",
+                                          "value": "currentColor"
+                                        },
+                                        {
+                                          "name": "stroke-width",
+                                          "value": "2"
+                                        },
+                                        {
+                                          "name": "stroke-linecap",
+                                          "value": "round"
+                                        },
+                                        {
+                                          "name": "stroke-linejoin",
+                                          "value": "round"
+                                        },
+                                        {
+                                          "name": "aria-hidden",
+                                          "value": "true"
+                                        }
+                                      ],
+                                      "children": [
+                                        {
+                                          "node": "html",
+                                          "html": "<path d=\"M12 5v14M5 12h14\"/>"
+                                        }
+                                      ]
+                                    }
+                                  ]
                                 },
                                 {
-                                  "node": "use",
-                                  "id": "q8cdb8up",
-                                  "component": "tool",
-                                  "args": {
-                                    "icon": "\"/media/tools/google-labs-toolset.svg\"",
-                                    "name": "\"Google labs toolset\"",
-                                    "uses": "\"Google video and image generation toolset\""
-                                  }
-                                },
-                                {
-                                  "node": "use",
-                                  "id": "l994ge39",
-                                  "component": "tool",
-                                  "args": {
-                                    "icon": "\"/media/tools/magnific-spaces.svg\"",
-                                    "name": "\"Magnific Spaces\"",
-                                    "uses": "\"Magnific Spaces node space creator\""
-                                  }
-                                },
-                                {
-                                  "node": "use",
-                                  "id": "yl8e1a11",
-                                  "component": "tool",
-                                  "args": {
-                                    "icon": "\"/media/tools/claude-code.svg\"",
-                                    "name": "\"Claude Code\"",
-                                    "uses": "\"Building custom plugin and apps for established softwares\""
-                                  }
+                                  "node": "element",
+                                  "id": "a4pbp49z",
+                                  "tag": "div",
+                                  "attrs": [
+                                    {
+                                      "name": "class",
+                                      "value": "toolset-panel"
+                                    }
+                                  ],
+                                  "children": [
+                                    {
+                                      "node": "element",
+                                      "id": "a1w5g64f",
+                                      "tag": "div",
+                                      "attrs": [
+                                        {
+                                          "name": "class",
+                                          "value": "toolset-tools"
+                                        }
+                                      ],
+                                      "children": [
+                                        {
+                                          "node": "use",
+                                          "id": "t8tsqcnm",
+                                          "component": "tool",
+                                          "args": {
+                                            "icon": "\"/media/tools/topaz-ai-upscale.png\"",
+                                            "name": "\"Topaz AI Upscale\"",
+                                            "uses": "\"Video and Image Upscale\""
+                                          }
+                                        },
+                                        {
+                                          "node": "use",
+                                          "id": "q8cdb8up",
+                                          "component": "tool",
+                                          "args": {
+                                            "icon": "\"/media/tools/google-labs-toolset.svg\"",
+                                            "name": "\"Google Labs toolset\"",
+                                            "uses": "\"Google video and image generation toolset\""
+                                          }
+                                        },
+                                        {
+                                          "node": "use",
+                                          "id": "l994ge39",
+                                          "component": "tool",
+                                          "args": {
+                                            "icon": "\"/media/tools/magnific-spaces.svg\"",
+                                            "name": "\"Magnific Spaces\"",
+                                            "uses": "\"Magnific Spaces node space creator\""
+                                          }
+                                        },
+                                        {
+                                          "node": "use",
+                                          "id": "yl8e1a11",
+                                          "component": "tool",
+                                          "args": {
+                                            "icon": "\"/media/tools/claude-code.svg\"",
+                                            "name": "\"Claude Code\"",
+                                            "uses": "\"Building custom plugins and apps for established software\""
+                                          }
+                                        }
+                                      ]
+                                    }
+                                  ]
                                 }
                               ]
                             }
@@ -5983,205 +6826,6 @@
       ]
     },
     {
-      "id": "toolset",
-      "name": "Toolset",
-      "props": [
-        {
-          "name": "icon",
-          "label": "Icon",
-          "type": "image",
-          "default": "/media/tools/groups/3d-tools.svg"
-        },
-        {
-          "name": "title",
-          "label": "Title",
-          "type": "text",
-          "default": "3D tools"
-        },
-        {
-          "name": "summary",
-          "label": "Summary",
-          "type": "text",
-          "default": "3D tools used on a day to day basis."
-        },
-        {
-          "name": "details",
-          "label": "Details (open)",
-          "type": "text",
-          "default": "3D tools often used on my projects"
-        }
-      ],
-      "body": [
-        {
-          "node": "element",
-          "id": "qfor5spv",
-          "tag": "details",
-          "attrs": [
-            {
-              "name": "class",
-              "value": "toolset"
-            }
-          ],
-          "children": [
-            {
-              "node": "element",
-              "id": "zfdwrgm5",
-              "tag": "summary",
-              "attrs": [
-                {
-                  "name": "class",
-                  "value": "toolset-head"
-                }
-              ],
-              "children": [
-                {
-                  "node": "image",
-                  "id": "y3m6qsu9",
-                  "src": "icon",
-                  "alt": "\"\"",
-                  "class": "\"toolset-icon\""
-                },
-                {
-                  "node": "element",
-                  "id": "lrmw4xwh",
-                  "tag": "div",
-                  "attrs": [
-                    {
-                      "name": "class",
-                      "value": "toolset-text-1"
-                    }
-                  ],
-                  "children": [
-                    {
-                      "node": "element",
-                      "id": "e2q9zxsk",
-                      "tag": "h3",
-                      "attrs": [
-                        {
-                          "name": "class",
-                          "value": "ts-heading-3-2-1"
-                        }
-                      ],
-                      "children": [
-                        {
-                          "node": "out",
-                          "expr": "title"
-                        }
-                      ]
-                    },
-                    {
-                      "node": "element",
-                      "id": "r5s1y187",
-                      "tag": "p",
-                      "attrs": [
-                        {
-                          "name": "class",
-                          "value": "toolset-summary"
-                        }
-                      ],
-                      "children": [
-                        {
-                          "node": "out",
-                          "expr": "summary"
-                        }
-                      ]
-                    },
-                    {
-                      "node": "element",
-                      "id": "q9dpvvy3",
-                      "tag": "p",
-                      "attrs": [
-                        {
-                          "name": "class",
-                          "value": "toolset-details"
-                        }
-                      ],
-                      "children": [
-                        {
-                          "node": "out",
-                          "expr": "details"
-                        }
-                      ]
-                    }
-                  ]
-                },
-                {
-                  "node": "element",
-                  "id": "s5to6yb8",
-                  "tag": "svg",
-                  "attrs": [
-                    {
-                      "name": "class",
-                      "value": "toolset-chevron"
-                    },
-                    {
-                      "name": "data-icon",
-                      "value": "plus"
-                    },
-                    {
-                      "name": "viewBox",
-                      "value": "0 0 24 24"
-                    },
-                    {
-                      "name": "fill",
-                      "value": "none"
-                    },
-                    {
-                      "name": "stroke",
-                      "value": "currentColor"
-                    },
-                    {
-                      "name": "stroke-width",
-                      "value": "2"
-                    },
-                    {
-                      "name": "stroke-linecap",
-                      "value": "round"
-                    },
-                    {
-                      "name": "stroke-linejoin",
-                      "value": "round"
-                    },
-                    {
-                      "name": "aria-hidden",
-                      "value": "true"
-                    }
-                  ],
-                  "children": [
-                    {
-                      "node": "html",
-                      "html": "<path d=\"M12 5v14M5 12h14\"/>"
-                    }
-                  ]
-                }
-              ]
-            },
-            {
-              "node": "element",
-              "id": "q62jz86r",
-              "tag": "div",
-              "attrs": [
-                {
-                  "name": "class",
-                  "value": "toolset-tools"
-                },
-                {
-                  "name": "data-revel-slot"
-                }
-              ],
-              "children": [
-                {
-                  "node": "use",
-                  "id": "bapnl2kr",
-                  "component": "tool"
-                }
-              ]
-            }
-          ]
-        }
-      ]
-    },
-    {
       "id": "experience",
       "name": "Experience",
       "props": [
@@ -7194,6 +7838,10 @@
             "value": "#e3e3e3"
           },
           {
+            "prop": "--hover",
+            "value": "#f3f3f3"
+          },
+          {
             "prop": "--available",
             "value": "#00ff40"
           },
@@ -7240,6 +7888,10 @@
           {
             "prop": "--line",
             "value": "#2f2f2f"
+          },
+          {
+            "prop": "--hover",
+            "value": "#1c1c1c"
           },
           {
             "prop": "--available",
@@ -7675,7 +8327,7 @@
           },
           {
             "prop": "gap",
-            "value": "10px"
+            "value": "4px"
           }
         ]
       },
@@ -7707,6 +8359,22 @@
           {
             "prop": "list-style-type",
             "value": "none"
+          },
+          {
+            "prop": "padding",
+            "value": "8px 12px"
+          },
+          {
+            "prop": "margin",
+            "value": "0 -12px"
+          },
+          {
+            "prop": "border-radius",
+            "value": "14px"
+          },
+          {
+            "prop": "transition",
+            "value": "background-color 0.3s ease"
           }
         ]
       },
@@ -7730,6 +8398,10 @@
           {
             "prop": "object-fit",
             "value": "contain"
+          },
+          {
+            "prop": "transition",
+            "value": "transform 0.5s cubic-bezier(0.34, 1.56, 0.64, 1)"
           }
         ]
       },
@@ -7741,6 +8413,18 @@
           {
             "prop": "color",
             "value": "var(--muted)"
+          },
+          {
+            "prop": "grid-column",
+            "value": "1"
+          },
+          {
+            "prop": "grid-row",
+            "value": "1"
+          },
+          {
+            "prop": "transition",
+            "value": "opacity 0.3s ease, transform 0.45s cubic-bezier(0.33, 1, 0.68, 1)"
           }
         ]
       },
@@ -7750,12 +8434,28 @@
         "selector": ".toolset-details",
         "decls": [
           {
-            "prop": "display",
-            "value": "none"
-          },
-          {
             "prop": "color",
             "value": "var(--muted)"
+          },
+          {
+            "prop": "grid-column",
+            "value": "1"
+          },
+          {
+            "prop": "grid-row",
+            "value": "1"
+          },
+          {
+            "prop": "opacity",
+            "value": "0"
+          },
+          {
+            "prop": "transform",
+            "value": "translateY(6px)"
+          },
+          {
+            "prop": "transition",
+            "value": "opacity 0.3s ease, transform 0.45s cubic-bezier(0.33, 1, 0.68, 1)"
           }
         ]
       },
@@ -7770,19 +8470,23 @@
           },
           {
             "prop": "width",
-            "value": "20px"
+            "value": "32px"
           },
           {
             "prop": "height",
-            "value": "50px"
+            "value": "32px"
           },
           {
-            "prop": "object-fit",
-            "value": "contain"
+            "prop": "padding",
+            "value": "6px"
+          },
+          {
+            "prop": "border-radius",
+            "value": "999px"
           },
           {
             "prop": "transition",
-            "value": "transform 0.4s cubic-bezier(0.33, 1, 0.68, 1)"
+            "value": "transform 0.55s cubic-bezier(0.34, 1.56, 0.64, 1), background-color 0.3s ease, color 0.3s ease"
           }
         ]
       },
@@ -8285,7 +8989,7 @@
         "decls": [
           {
             "prop": "gap",
-            "value": "24px"
+            "value": "12px"
           }
         ]
       },
@@ -8343,7 +9047,7 @@
         "decls": [
           {
             "prop": "transform",
-            "value": "rotate(180deg)"
+            "value": "rotate(135deg)"
           }
         ]
       },
@@ -8353,8 +9057,12 @@
         "selector": "[open] .toolset-details",
         "decls": [
           {
-            "prop": "display",
-            "value": "block"
+            "prop": "opacity",
+            "value": "1"
+          },
+          {
+            "prop": "transform",
+            "value": "none"
           }
         ]
       },
@@ -8364,8 +9072,12 @@
         "selector": "[open] .toolset-summary",
         "decls": [
           {
-            "prop": "display",
-            "value": "none"
+            "prop": "opacity",
+            "value": "0"
+          },
+          {
+            "prop": "transform",
+            "value": "translateY(-6px)"
           }
         ]
       },
@@ -14601,6 +15313,111 @@
           {
             "prop": "font-size",
             "value": "15px"
+          }
+        ]
+      },
+      {
+        "item": "rule",
+        "id": "xukp9pxy",
+        "selector": ".toolset-head:hover",
+        "decls": [
+          {
+            "prop": "background-color",
+            "value": "var(--hover)"
+          }
+        ]
+      },
+      {
+        "item": "rule",
+        "id": "yve1xrpt",
+        "selector": ".toolset-label",
+        "decls": [
+          {
+            "prop": "display",
+            "value": "flex"
+          },
+          {
+            "prop": "align-items",
+            "value": "center"
+          },
+          {
+            "prop": "gap",
+            "value": "10px"
+          },
+          {
+            "prop": "flex",
+            "value": "1"
+          },
+          {
+            "prop": "min-width",
+            "value": "0"
+          }
+        ]
+      },
+      {
+        "item": "rule",
+        "id": "gc49x14q",
+        "selector": ".toolset-head:hover .toolset-icon",
+        "decls": [
+          {
+            "prop": "transform",
+            "value": "scale(1.08)"
+          }
+        ]
+      },
+      {
+        "item": "rule",
+        "id": "dv5sylwf",
+        "selector": ".toolset-copy",
+        "decls": [
+          {
+            "prop": "display",
+            "value": "grid"
+          }
+        ]
+      },
+      {
+        "item": "rule",
+        "id": "mrfhfkij",
+        "selector": ".toolset-head:hover .toolset-chevron",
+        "decls": [
+          {
+            "prop": "background-color",
+            "value": "var(--line)"
+          }
+        ]
+      },
+      {
+        "item": "rule",
+        "id": "v304hprw",
+        "selector": ".toolset-panel",
+        "decls": [
+          {
+            "prop": "opacity",
+            "value": "0"
+          },
+          {
+            "prop": "transform",
+            "value": "translateY(-8px)"
+          },
+          {
+            "prop": "transition",
+            "value": "opacity 0.35s ease, transform 0.45s cubic-bezier(0.33, 1, 0.68, 1)"
+          }
+        ]
+      },
+      {
+        "item": "rule",
+        "id": "snkv1v5m",
+        "selector": "[open] .toolset-panel",
+        "decls": [
+          {
+            "prop": "opacity",
+            "value": "1"
+          },
+          {
+            "prop": "transform",
+            "value": "none"
           }
         ]
       },
