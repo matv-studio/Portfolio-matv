@@ -175,7 +175,7 @@
     "seo": {
       "sitemap_lastmod": true,
       "site_title": "MATV",
-      "description": "Portfolio of Matthis Verniory, digital artist: creative solutions to your technical problems.",
+      "description": "Matthis Verniory, digital artist Portfolio.",
       "share_image": "/media/brand/share.png",
       "favicon": "/media/brand/favicon-light.svg",
       "favicon_dark": "/media/brand/favicon-dark.svg",
@@ -226,7 +226,7 @@
   "data": {
     "site": {
       "title": "MATV",
-      "description": "Portfolio of Matthis Verniory, digital artist.",
+      "description": "Matthis Verniory, digital artist Portfolio.",
       "email": "matthis.vny@gmail.com",
       "phone": "+33 6 68 92 20 73",
       "menus": {
@@ -255,7 +255,7 @@
       "props": {
         "seo": {
           "title": "MATV — Portfolio",
-          "description": "Portfolio of Matthis Verniory, digital artist: creative solutions to your technical problems."
+          "description": "Matthis Verniory, digital artist: creative solutions to your technical problems."
         }
       },
       "body": [
@@ -424,7 +424,7 @@
                             {
                               "node": "image",
                               "id": "mu55hsd2",
-                              "src": "\"/media/brand/portrait.jpg\"",
+                              "src": "\"/media/background.png\"",
                               "alt": "\"Portrait of Matthis Verniory\"",
                               "class": "\"profile-avatar\"",
                               "loading": "\"eager\"",
@@ -17234,6 +17234,7 @@
         "Open sourced apps/Cleis"
       ],
       "items": {
+        "/media/background.png": "Logo/MATV",
         "/media/brand/favicon-dark.svg": "Logo/MATV",
         "/media/brand/favicon-light.svg": "Logo/MATV",
         "/media/brand/icon-192.png": "Logo/MATV",
