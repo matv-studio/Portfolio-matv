@@ -1015,21 +1015,46 @@
                                 {
                                   "node": "element",
                                   "id": "vc8hznsk",
-                                  "tag": "picture",
-                                  "attrs": [],
+                                  "tag": "span",
+                                  "attrs": [
+                                    {
+                                      "name": "class",
+                                      "value": "app-row-icons-1"
+                                    }
+                                  ],
                                   "children": [
                                     {
                                       "node": "element",
                                       "id": "gb4dk3j4",
-                                      "tag": "source",
+                                      "tag": "img",
                                       "attrs": [
                                         {
-                                          "name": "media",
-                                          "value": "(prefers-color-scheme: dark)"
+                                          "name": "class",
+                                          "value": "app-row-icon-1"
                                         },
                                         {
-                                          "name": "srcset",
-                                          "value": "/media/apps/cleis-dark.png"
+                                          "name": "src",
+                                          "value": "/media/apps/cleis.png"
+                                        },
+                                        {
+                                          "name": "alt",
+                                          "value": ""
+                                        },
+                                        {
+                                          "name": "width",
+                                          "value": "44"
+                                        },
+                                        {
+                                          "name": "height",
+                                          "value": "44"
+                                        },
+                                        {
+                                          "name": "loading",
+                                          "value": "lazy"
+                                        },
+                                        {
+                                          "name": "decoding",
+                                          "value": "async"
                                         }
                                       ],
                                       "children": []
@@ -1041,11 +1066,11 @@
                                       "attrs": [
                                         {
                                           "name": "class",
-                                          "value": "app-row-icon-1"
+                                          "value": "app-row-icon-1 app-row-icon-hover-1"
                                         },
                                         {
                                           "name": "src",
-                                          "value": "/media/apps/cleis.png"
+                                          "value": "/media/apps/cleis-dark.png"
                                         },
                                         {
                                           "name": "alt",
@@ -1196,21 +1221,46 @@
                                 {
                                   "node": "element",
                                   "id": "m96akv98",
-                                  "tag": "picture",
-                                  "attrs": [],
+                                  "tag": "span",
+                                  "attrs": [
+                                    {
+                                      "name": "class",
+                                      "value": "app-row-icons-1"
+                                    }
+                                  ],
                                   "children": [
                                     {
                                       "node": "element",
                                       "id": "2hrfefe9",
-                                      "tag": "source",
+                                      "tag": "img",
                                       "attrs": [
                                         {
-                                          "name": "media",
-                                          "value": "(prefers-color-scheme: dark)"
+                                          "name": "class",
+                                          "value": "app-row-icon-1"
                                         },
                                         {
-                                          "name": "srcset",
-                                          "value": "/media/apps/revel-dark.png"
+                                          "name": "src",
+                                          "value": "/media/apps/revel.png"
+                                        },
+                                        {
+                                          "name": "alt",
+                                          "value": ""
+                                        },
+                                        {
+                                          "name": "width",
+                                          "value": "44"
+                                        },
+                                        {
+                                          "name": "height",
+                                          "value": "44"
+                                        },
+                                        {
+                                          "name": "loading",
+                                          "value": "lazy"
+                                        },
+                                        {
+                                          "name": "decoding",
+                                          "value": "async"
                                         }
                                       ],
                                       "children": []
@@ -1222,11 +1272,11 @@
                                       "attrs": [
                                         {
                                           "name": "class",
-                                          "value": "app-row-icon-1"
+                                          "value": "app-row-icon-1 app-row-icon-hover-1"
                                         },
                                         {
                                           "name": "src",
-                                          "value": "/media/apps/revel.png"
+                                          "value": "/media/apps/revel-dark.png"
                                         },
                                         {
                                           "name": "alt",
@@ -1377,21 +1427,46 @@
                                 {
                                   "node": "element",
                                   "id": "gt4gblj8",
-                                  "tag": "picture",
-                                  "attrs": [],
+                                  "tag": "span",
+                                  "attrs": [
+                                    {
+                                      "name": "class",
+                                      "value": "app-row-icons-1"
+                                    }
+                                  ],
                                   "children": [
                                     {
                                       "node": "element",
                                       "id": "dxurotc4",
-                                      "tag": "source",
+                                      "tag": "img",
                                       "attrs": [
                                         {
-                                          "name": "media",
-                                          "value": "(prefers-color-scheme: dark)"
+                                          "name": "class",
+                                          "value": "app-row-icon-1"
                                         },
                                         {
-                                          "name": "srcset",
-                                          "value": "/media/apps/obview-dark.svg"
+                                          "name": "src",
+                                          "value": "/media/apps/obview.svg"
+                                        },
+                                        {
+                                          "name": "alt",
+                                          "value": ""
+                                        },
+                                        {
+                                          "name": "width",
+                                          "value": "44"
+                                        },
+                                        {
+                                          "name": "height",
+                                          "value": "44"
+                                        },
+                                        {
+                                          "name": "loading",
+                                          "value": "lazy"
+                                        },
+                                        {
+                                          "name": "decoding",
+                                          "value": "async"
                                         }
                                       ],
                                       "children": []
@@ -1403,11 +1478,11 @@
                                       "attrs": [
                                         {
                                           "name": "class",
-                                          "value": "app-row-icon-1"
+                                          "value": "app-row-icon-1 app-row-icon-hover-1"
                                         },
                                         {
                                           "name": "src",
-                                          "value": "/media/apps/obview.svg"
+                                          "value": "/media/apps/obview-dark.svg"
                                         },
                                         {
                                           "name": "alt",
@@ -21426,6 +21501,29 @@
       {
         "item": "rule",
         "id": "hmqlze8u",
+        "selector": ".app-row-icons-1",
+        "decls": [
+          {
+            "prop": "position",
+            "value": "relative"
+          },
+          {
+            "prop": "display",
+            "value": "block"
+          },
+          {
+            "prop": "width",
+            "value": "44px"
+          },
+          {
+            "prop": "height",
+            "value": "44px"
+          }
+        ]
+      },
+      {
+        "item": "rule",
+        "id": "by39nwqn",
         "selector": ".app-row-icon-1",
         "decls": [
           {
@@ -21444,7 +21542,41 @@
       },
       {
         "item": "rule",
-        "id": "by39nwqn",
+        "id": "bxalh07w",
+        "selector": ".app-row-icon-hover-1",
+        "decls": [
+          {
+            "prop": "position",
+            "value": "absolute"
+          },
+          {
+            "prop": "inset",
+            "value": "0"
+          },
+          {
+            "prop": "opacity",
+            "value": "0"
+          },
+          {
+            "prop": "transition",
+            "value": "opacity 0.25s ease"
+          }
+        ]
+      },
+      {
+        "item": "rule",
+        "id": "6d8jmb18",
+        "selector": ".app-row-1:hover .app-row-icon-hover-1, .app-row-1:focus-visible .app-row-icon-hover-1",
+        "decls": [
+          {
+            "prop": "opacity",
+            "value": "1"
+          }
+        ]
+      },
+      {
+        "item": "rule",
+        "id": "o27d1d38",
         "selector": ".app-row-text-1",
         "decls": [
           {
@@ -21467,7 +21599,7 @@
       },
       {
         "item": "rule",
-        "id": "bxalh07w",
+        "id": "1firbrop",
         "selector": ".app-row-name-1",
         "decls": [
           {
@@ -21486,7 +21618,7 @@
       },
       {
         "item": "rule",
-        "id": "6d8jmb18",
+        "id": "9y8rccze",
         "selector": ".app-row-line-1",
         "decls": [
           {
@@ -21513,7 +21645,7 @@
       },
       {
         "item": "rule",
-        "id": "o27d1d38",
+        "id": "01btgsbi",
         "selector": ".app-row-arrow-1",
         "decls": [
           {
@@ -21536,7 +21668,7 @@
       },
       {
         "item": "rule",
-        "id": "1firbrop",
+        "id": "35fvnrrh",
         "selector": ".app-row-1:hover .app-row-arrow-1",
         "decls": [
           {
