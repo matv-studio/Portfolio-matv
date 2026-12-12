@@ -10203,7 +10203,13 @@
                               "src": "cover",
                               "alt": "name",
                               "sizes": "\"(max-width: 809px) 100vw, 33vw\"",
-                              "class": "\"gallery-image-7\""
+                              "class": "\"gallery-image-7\"",
+                              "attrs": [
+                                {
+                                  "name": "data-revel-on",
+                                  "value": "click zoom:zoom:gallery:count:0b0b0c@92 self"
+                                }
+                              ]
                             }
                           ]
                         },
@@ -10234,7 +10240,13 @@
                                   "src": "picture",
                                   "alt": "name",
                                   "sizes": "\"(max-width: 809px) 100vw, 33vw\"",
-                                  "class": "\"gallery-image-8\""
+                                  "class": "\"gallery-image-8\"",
+                                  "attrs": [
+                                    {
+                                      "name": "data-revel-on",
+                                      "value": "click zoom:zoom:gallery:count:0b0b0c@92 self"
+                                    }
+                                  ]
                                 }
                               ]
                             }
@@ -12191,7 +12203,7 @@
           },
           {
             "prop": "transition",
-            "value": "opacity 0.3s cubic-bezier(0.33, 1, 0.68, 1)"
+            "value": "background-color 0.3s cubic-bezier(0.33, 1, 0.68, 1), color 0.3s cubic-bezier(0.33, 1, 0.68, 1)"
           }
         ]
       },
@@ -12201,8 +12213,12 @@
         "selector": ".button:hover",
         "decls": [
           {
-            "prop": "opacity",
-            "value": "0.85"
+            "prop": "background-color",
+            "value": "var(--available)"
+          },
+          {
+            "prop": "color",
+            "value": "#0a0a0a"
           }
         ]
       },
