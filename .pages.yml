@@ -143,6 +143,82 @@ content:
     type: rich-text
     options:
       format: html
+- name: revel_manual
+  label: Revel manual
+  type: collection
+  path: content/revel-manual
+  filename: '{fields.slug}.md'
+  view:
+    primary: title
+    fields:
+    - title
+    - chapter
+  fields:
+  - {name: title, label: Title, type: string, required: true}
+  - {name: slug, label: Slug, type: string, required: true}
+  - {name: order, label: Order, type: number}
+  - {name: chapter, label: Chapter, type: string}
+  - {name: chapter_start, label: Opens its chapter, type: boolean}
+  - {name: summary, label: Chapter summary, type: string}
+  - {name: cover, label: Chapter picture, type: image}
+  - {name: lead, label: Lead, type: text}
+  - name: seo
+    label: SEO
+    type: object
+    fields:
+    - {name: title, label: Title, type: string}
+    - {name: description, label: Description, type: text}
+  - name: sections
+    label: On this page
+    type: object
+    list: true
+    fields:
+    - {name: id, label: Anchor, type: string}
+    - {name: title, label: Title, type: string}
+  - {name: related, label: See also, type: string, list: true}
+  - name: body
+    label: Page
+    type: rich-text
+    options:
+      format: html
+- name: cleis_manual
+  label: Cleis manual
+  type: collection
+  path: content/cleis-manual
+  filename: '{fields.slug}.md'
+  view:
+    primary: title
+    fields:
+    - title
+    - chapter
+  fields:
+  - {name: title, label: Title, type: string, required: true}
+  - {name: slug, label: Slug, type: string, required: true}
+  - {name: order, label: Order, type: number}
+  - {name: chapter, label: Chapter, type: string}
+  - {name: chapter_start, label: Opens its chapter, type: boolean}
+  - {name: summary, label: Chapter summary, type: string}
+  - {name: cover, label: Chapter picture, type: image}
+  - {name: lead, label: Lead, type: text}
+  - name: seo
+    label: SEO
+    type: object
+    fields:
+    - {name: title, label: Title, type: string}
+    - {name: description, label: Description, type: text}
+  - name: sections
+    label: On this page
+    type: object
+    list: true
+    fields:
+    - {name: id, label: Anchor, type: string}
+    - {name: title, label: Title, type: string}
+  - {name: related, label: See also, type: string, list: true}
+  - name: body
+    label: Page
+    type: rich-text
+    options:
+      format: html
 media:
   input: media
   output: /media
