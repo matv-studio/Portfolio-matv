@@ -1,0 +1,70 @@
+---
+name: "Cleis"
+slug: "cleis"
+order: 1
+title: "Cleis — Passwords, contacts, calendar and pages, end-to-end encrypted"
+description: "Cleis keeps your passwords, contacts, calendar and notes in one vault encrypted on your computer, kept in step on all your computers and shared with your team."
+overview: "Passwords, contacts, calendar and pages in one vault, encrypted on your own computers."
+line: "Passwords, contacts, calendar and pages, end-to-end encrypted."
+icon: "/media/apps/cleis.png"
+icon_dark: "/media/apps/cleis-dark.png"
+download: "https://github.com/matv-studio/Cleis/releases/latest"
+manual: "/cleis/manual/"
+privacy: "/cleis/privacy/"
+hero: "/media/cleis/cleis-banner.png"
+hero_alt: "Cleis: passwords, contacts, calendar and pages, end-to-end encrypted, on Windows and macOS"
+hero_animated: false
+facts:
+  - label: "Year"
+    value: "2026"
+  - label: "Platforms"
+    value: "Windows — macOS"
+  - label: "Scope"
+    value: "Passwords — Contacts — Calendar — Pages"
+  - label: "Encryption"
+    value: "AES-256-GCM — Argon2id"
+features:
+  - image: "/media/cleis/cleis-vault.png"
+    title: "Vault"
+    text: "Passwords, two-factor codes and subscriptions with their renewal dates, your own columns and formulas, folders, favourites and a history of every change."
+    wide: false
+  - image: "/media/cleis/cleis-quick-access.png"
+    title: "Autofill everywhere"
+    text: "A shortcut fills the app or the website in front of you: Cleis finds the matching account, types or pastes it, and can empty the clipboard right after."
+    wide: false
+  - image: "/media/cleis/cleis-calendar.png"
+    title: "Calendar and tasks"
+    text: "Day, week, month and team views, tasks with durations, Outlook, Microsoft 365 and Google calendars beside yours, and a private link to publish your own."
+    wide: false
+  - image: "/media/cleis/cleis-library.png"
+    title: "Library"
+    text: "Pages with rich blocks: columns, equations, bookmarks, synced blocks, files and media. Every change is merged between your computers, never overwritten."
+    wide: false
+  - image: "/media/cleis/cleis-projects.png"
+    title: "Tables and views"
+    text: "Databases inside your pages, with views by person, status, calendar or timeline, relations between tables and their own fields."
+    wide: false
+  - image: "/media/cleis/cleis-contacts.png"
+    title: "Contacts"
+    text: "Contact types with their own fields, labels, birthdays, duplicates merged, and imports from Outlook, Google, Thunderbird or LinkedIn."
+    wide: false
+  - image: "/media/cleis/cleis-health.png"
+    title: "Health"
+    text: "Weak, reused and old passwords and accounts without two-factor codes, vault by vault, in one place."
+    wide: false
+  - image: "/media/cleis/cleis-sync.png"
+    title: "Sync and backups"
+    text: "Choose where your vault is kept in step, see every computer that opens it, and restore a dated backup in one click."
+    wide: false
+  - image: "/media/cleis/cleis-settings.png"
+    title: "Security"
+    text: "End-to-end encryption by default, audited Rust cryptography only, and Cleis opened with your password, a PIN, Windows Hello or Touch ID, with an optional authenticator code and an offline recovery key."
+    wide: true
+---
+<p>Cleis keeps your passwords, contacts, calendar and notes in one encrypted vault on your computer. Everything is sealed on the device before it leaves it: the places where your vault is synced and your team's server only ever see encrypted files. A native app, written in Rust and drawn by the GPU.</p>
+<h3>On all your computers</h3>
+<p>OneDrive, Google Drive, a NAS (Synology, QNAP, Nextcloud), an SFTP server, a GitHub repository or any folder. Cleis only sends what changed and keeps dated backups on each computer.</p>
+<h3>For teams</h3>
+<p>Shared spaces, roles, a security policy and an activity log, served by a small Cleis server you run yourself on a NAS, a Linux server or in Docker, or through a shared folder.</p>
+<h3>No account with us</h3>
+<p>No advertising, no analytics, and no Cleis server collecting your data. How Cleis handles your data, including data received from Google and Microsoft, is set out in its <a class="text-link-1" href="/cleis/privacy/">privacy policy</a>.</p>
