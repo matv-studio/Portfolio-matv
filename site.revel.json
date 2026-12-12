@@ -25391,6 +25391,14 @@
         "css": "@keyframes to-top-in{from{opacity:0;visibility:hidden;transform:translateY(calc(-100% + 8px))}to{opacity:1;visibility:visible;transform:translateY(-100%)}}@supports (animation-timeline: scroll()){.to-top{animation:to-top-in linear both;animation-timeline:scroll(nearest block);animation-range:0 120px}}"
       },
       {
+        "item": "raw",
+        "css": ":root .rv-zm{grid-template-columns:minmax(0,1fr)}:root .rv-zm-stage{min-width:0}:root .rv-zm-btn[hidden]{display:none}"
+      },
+      {
+        "item": "raw",
+        "css": "@container (max-width: 360px){.lang-tools{gap:6px}.lang-tools .lang-switch-link{padding:5px 8px}.lang-tools .theme-switch{width:31px;height:31px}}@container (max-width: 330px){.app-actions .lang-row-main .button{padding-left:12px;padding-right:12px}}@container (max-width: 290px){.app-actions .lang-tools .lang-switch-link[aria-current=\"page\"]{display:none}}"
+      },
+      {
         "item": "rule",
         "id": "typ6qtue",
         "selector": ".lang-row",
@@ -25401,7 +25409,7 @@
           },
           {
             "prop": "flex-wrap",
-            "value": "wrap"
+            "value": "nowrap"
           },
           {
             "prop": "align-items",
@@ -25425,6 +25433,14 @@
           {
             "prop": "justify-content",
             "value": "space-between"
+          },
+          {
+            "prop": "flex-wrap",
+            "value": "nowrap"
+          },
+          {
+            "prop": "container-type",
+            "value": "inline-size"
           }
         ]
       },
@@ -25439,7 +25455,7 @@
           },
           {
             "prop": "flex-wrap",
-            "value": "wrap"
+            "value": "nowrap"
           },
           {
             "prop": "align-items",
@@ -25448,12 +25464,31 @@
           {
             "prop": "gap",
             "value": "8px"
+          },
+          {
+            "prop": "min-width",
+            "value": "0"
           }
         ]
       },
       {
         "item": "rule",
         "id": "a1d7hstf",
+        "selector": ".lang-row-main > *",
+        "decls": [
+          {
+            "prop": "flex",
+            "value": "none"
+          },
+          {
+            "prop": "white-space",
+            "value": "nowrap"
+          }
+        ]
+      },
+      {
+        "item": "rule",
+        "id": "3k8itsnh",
         "selector": ".lang-row-main:not(:has(*))",
         "decls": [
           {
@@ -25464,7 +25499,7 @@
       },
       {
         "item": "rule",
-        "id": "3k8itsnh",
+        "id": "8l4dxcuz",
         "selector": ".lang-tools",
         "decls": [
           {
@@ -25483,7 +25518,7 @@
       },
       {
         "item": "rule",
-        "id": "8l4dxcuz",
+        "id": "5kzlkzrd",
         "selector": ".lang-switch",
         "decls": [
           {
@@ -25510,7 +25545,7 @@
       },
       {
         "item": "rule",
-        "id": "5kzlkzrd",
+        "id": "dajjfu4v",
         "selector": ".lang-switch-link",
         "decls": [
           {
@@ -25553,7 +25588,7 @@
       },
       {
         "item": "rule",
-        "id": "dajjfu4v",
+        "id": "dx9ac1tj",
         "selector": ".lang-switch-link:hover",
         "decls": [
           {
@@ -25564,7 +25599,7 @@
       },
       {
         "item": "rule",
-        "id": "dx9ac1tj",
+        "id": "tpnxrkci",
         "selector": ".lang-switch-link[aria-current=\"page\"]",
         "decls": [
           {
@@ -25579,7 +25614,7 @@
       },
       {
         "item": "rule",
-        "id": "tpnxrkci",
+        "id": "6vvj0ubv",
         "selector": ".theme-switch",
         "decls": [
           {
@@ -25634,7 +25669,7 @@
       },
       {
         "item": "rule",
-        "id": "6vvj0ubv",
+        "id": "ja7i43ew",
         "selector": ".theme-switch:hover",
         "decls": [
           {
@@ -25645,7 +25680,7 @@
       },
       {
         "item": "rule",
-        "id": "ja7i43ew",
+        "id": "aghl59ds",
         "selector": ".theme-switch-icon",
         "decls": [
           {
@@ -25668,7 +25703,7 @@
       },
       {
         "item": "rule",
-        "id": "aghl59ds",
+        "id": "mk5iyv5c",
         "selector": ".theme-switch-sun",
         "decls": [
           {
@@ -25683,7 +25718,7 @@
       },
       {
         "item": "rule",
-        "id": "mk5iyv5c",
+        "id": "f7vox9fz",
         "selector": ".theme-switch.is-active .theme-switch-sun",
         "decls": [
           {
@@ -25698,7 +25733,7 @@
       },
       {
         "item": "rule",
-        "id": "f7vox9fz",
+        "id": "jlwumbiv",
         "selector": ".theme-switch.is-active .theme-switch-moon",
         "decls": [
           {
@@ -25713,7 +25748,7 @@
       },
       {
         "item": "rule",
-        "id": "jlwumbiv",
+        "id": "fh63tv6x",
         "selector": ".lang-switch--dock .lang-switch-link",
         "decls": [
           {
@@ -25724,7 +25759,7 @@
       },
       {
         "item": "rule",
-        "id": "fh63tv6x",
+        "id": "xdcyo3lo",
         "selector": ".theme-switch--dock",
         "decls": [
           {
@@ -25739,7 +25774,7 @@
       },
       {
         "item": "rule",
-        "id": "xdcyo3lo",
+        "id": "xh1b3uba",
         "selector": ".lang-dock",
         "decls": [
           {
@@ -25778,7 +25813,7 @@
       },
       {
         "item": "rule",
-        "id": "xh1b3uba",
+        "id": "rl5we8cj",
         "selector": "body.lang-ready:not(.lang-seen) .lang-dock",
         "decls": [
           {
@@ -25805,7 +25840,7 @@
       },
       {
         "item": "rule",
-        "id": "rl5we8cj",
+        "id": "n5hz5adg",
         "selector": ".lang-dock.lang-dock--always",
         "decls": [
           {
@@ -25832,7 +25867,7 @@
       },
       {
         "item": "rule",
-        "id": "n5hz5adg",
+        "id": "iok8valv",
         "selector": ".lang-dock-wrap",
         "decls": [
           {
@@ -25855,7 +25890,7 @@
       },
       {
         "item": "rule",
-        "id": "iok8valv",
+        "id": "auc649zu",
         "selector": ".lang-dock-wrap .lang-dock",
         "decls": [
           {
@@ -25874,7 +25909,7 @@
       },
       {
         "item": "rule",
-        "id": "auc649zu",
+        "id": "wndmjami",
         "selector": ".lang-dock-wrap .lang-dock",
         "decls": [
           {
@@ -25891,10 +25926,6 @@
           }
         ],
         "media": "(max-width: 809px)"
-      },
-      {
-        "item": "raw",
-        "css": ":root .rv-zm{grid-template-columns:minmax(0,1fr)}:root .rv-zm-stage{min-width:0}:root .rv-zm-btn[hidden]{display:none}"
       }
     ]
   },
