@@ -167,7 +167,117 @@
         "top — 0.94%": "top — 0,94 %",
         "top — 2.1%": "top — 2,1 %",
         "© 2026 All rights reserved": "© 2026 Tous droits réservés",
-        "— focused on creativity and efficiency.": "— axé sur la créativité et l'efficacité."
+        "— focused on creativity and efficiency.": "— axé sur la créativité et l'efficacité.",
+        "Cleis — Passwords, contacts, calendar and pages, end-to-end encrypted": "Cleis — Mots de passe, contacts, agenda et pages, chiffrés de bout en bout",
+        "Cleis keeps your passwords, contacts, calendar and notes in one vault encrypted on your computer, kept in step on all your computers and shared with your team.": "Cleis garde vos mots de passe, contacts, agenda et notes dans un coffre chiffré sur votre ordinateur, tenu à jour sur tous vos ordinateurs et partagé avec votre équipe.",
+        "Passwords, contacts, calendar and pages in one vault, encrypted on your own computers.": "Mots de passe, contacts, agenda et pages dans un seul coffre, chiffré sur vos propres ordinateurs.",
+        "Passwords — Contacts — Calendar — Pages": "Mots de passe — Contacts — Agenda — Pages",
+        "Cleis keeps your passwords, contacts, calendar and notes in one encrypted vault on your computer. Everything is sealed on the device before it leaves it: the places where your vault is synced and your team's server only ever see encrypted files. A native app, written in Rust and drawn by the GPU.": "Cleis garde vos mots de passe, vos contacts, votre agenda et vos notes dans un coffre chiffré sur votre ordinateur. Tout est scellé sur l'appareil avant d'en sortir : les lieux où le coffre se synchronise et le serveur de votre équipe ne voient que des fichiers chiffrés. Une application native, écrite en Rust et dessinée par la carte graphique.",
+        "On all your computers": "Sur tous vos ordinateurs",
+        "OneDrive, Google Drive, a NAS (Synology, QNAP, Nextcloud), an SFTP server, a GitHub repository or any folder. Cleis only sends what changed and keeps dated backups on each computer.": "OneDrive, Google Drive, un NAS (Synology, QNAP, Nextcloud), un serveur SFTP, un dépôt GitHub ou n'importe quel dossier. Cleis n'envoie que ce qui a changé et garde des sauvegardes datées sur chaque ordinateur.",
+        "Shared spaces, roles, a security policy and an activity log, served by a small Cleis server you run yourself on a NAS, a Linux server or in Docker, or through a shared folder.": "Espaces partagés, rôles, règles de sécurité et journal d'activité, servis par un petit serveur Cleis que vous faites tourner vous-même sur un NAS, un serveur Linux ou dans Docker, ou par un dossier partagé.",
+        "Cleis: passwords, contacts, calendar and pages, end-to-end encrypted, on Windows and macOS": "Cleis : mots de passe, contacts, agenda et pages, chiffrés de bout en bout, sous Windows et macOS",
+        "Vault": "Coffre",
+        "Passwords, two-factor codes and subscriptions with their renewal dates, your own columns and formulas, folders, favourites and a history of every change.": "Mots de passe, codes à deux facteurs et abonnements avec leurs dates de renouvellement, vos propres colonnes et formules, dossiers, favoris et historique de chaque modification.",
+        "Autofill everywhere": "Saisie automatique partout",
+        "A shortcut fills the app or the website in front of you: Cleis finds the matching account, types or pastes it, and can empty the clipboard right after.": "Un raccourci remplit l'application ou le site au premier plan : Cleis trouve le compte correspondant, le tape ou le colle, et peut vider le presse-papiers juste après.",
+        "Calendar and tasks": "Agenda et tâches",
+        "Day, week, month and team views, tasks with durations, Outlook, Microsoft 365 and Google calendars beside yours, and a private link to publish your own.": "Vues jour, semaine, mois et équipe, tâches avec durée, agendas Outlook, Microsoft 365 et Google à côté du vôtre, et un lien privé pour publier le vôtre.",
+        "Library": "Bibliothèque",
+        "Pages with rich blocks: columns, equations, bookmarks, synced blocks, files and media. Every change is merged between your computers, never overwritten.": "Des pages en blocs riches : colonnes, équations, signets, blocs synchronisés, fichiers et médias. Chaque modification est fusionnée entre vos ordinateurs, jamais écrasée.",
+        "Tables and views": "Tables et vues",
+        "Databases inside your pages, with views by person, status, calendar or timeline, relations between tables and their own fields.": "Des bases de données dans vos pages, avec des vues par personne, par état, en calendrier ou en frise, des relations entre tables et leurs propres champs.",
+        "Contacts": "Contacts",
+        "Contact types with their own fields, labels, birthdays, duplicates merged, and imports from Outlook, Google, Thunderbird or LinkedIn.": "Types de contacts avec leurs propres champs, étiquettes, anniversaires, doublons fusionnés, et import depuis Outlook, Google, Thunderbird ou LinkedIn.",
+        "Health": "Santé",
+        "Weak, reused and old passwords and accounts without two-factor codes, vault by vault, in one place.": "Mots de passe faibles, réutilisés ou anciens et comptes sans double authentification, coffre par coffre, au même endroit.",
+        "Sync and backups": "Synchronisation et sauvegardes",
+        "Choose where your vault is kept in step, see every computer that opens it, and restore a dated backup in one click.": "Choisissez où le coffre se tient à jour, voyez chaque ordinateur qui l'ouvre, et rétablissez une sauvegarde datée en un clic.",
+        "Security": "Sécurité",
+        "End-to-end encryption by default, audited Rust cryptography only, and Cleis opened with your password, a PIN, Windows Hello or Touch ID, with an optional authenticator code and an offline recovery key.": "Chiffrement de bout en bout par défaut, uniquement de la cryptographie Rust auditée, et Cleis ouvert par votre mot de passe, un code PIN, Windows Hello ou Touch ID, avec un code d'authentification facultatif et une clé de secours hors ligne.",
+        "Revel — Design, animate and publish real websites": "Revel — Concevoir, animer et publier de vrais sites",
+        "Revel is a visual website editor for Windows, macOS and Linux: layers, styles, a CMS and animations without code, and a site in plain files that you own and host anywhere.": "Revel est un éditeur visuel de sites pour Windows, macOS et Linux : calques, styles, CMS et animations sans code, et un site en fichiers simples que vous possédez et hébergez où vous voulez.",
+        "Design, animate and publish real websites. No code, no account, no subscription.": "Concevoir, animer et publier de vrais sites. Sans code, sans compte, sans abonnement.",
+        "Windows — macOS — Linux": "Windows — macOS — Linux",
+        "Design — Motion — CMS — Publishing": "Design — Animation — CMS — Publication",
+        "License": "Licence",
+        "Revel edits a website on the page itself: layers, styles, breakpoints, components and a CMS, the way Webflow, Framer or Figma work. Everything runs on your computer, and the site is standard files that keep working without Revel.": "Revel modifie un site sur la page elle-même : calques, styles, points de rupture, composants et CMS, comme Webflow, Framer ou Figma. Tout tourne sur votre ordinateur, et le site est fait de fichiers standard qui fonctionnent sans Revel.",
+        "Motion without code": "Animation sans code",
+        "Appear, text, hover, press, loop and scroll animations, springs, drag, overlays, 3D objects and page transitions, set on any layer and played by a few kilobytes of script.": "Apparitions, textes, survols, appuis, boucles et défilement, ressorts, glisser, panneaux, objets 3D et transitions de page, posés sur n'importe quel calque et joués par quelques kilo-octets de script.",
+        "Yours, everywhere": "À vous, partout",
+        "Publish to any SFTP host or to GitHub Pages, or copy the folder wherever you like. This site is made and published with Revel.": "Publiez sur n'importe quel hébergement SFTP ou sur GitHub Pages, ou copiez le dossier où vous voulez. Ce site est fait et publié avec Revel.",
+        "Eyecandy Demo, the site Revel installs on first launch: a split-letter headline over a liquid chrome drop, then a pinned horizontal gallery": "Eyecandy Demo, le site que Revel installe au premier lancement : un titre en lettres séparées sur une goutte de chrome liquide, puis une galerie horizontale épinglée",
+        "Build on the page": "Construire sur la page",
+        "Sections, text, images, buttons and ready-made blocks, written directly in the page. Each layer carries its own styles, and every screen size is set separately.": "Sections, textes, images, boutons et blocs prêts à l'emploi, écrits directement dans la page. Chaque calque porte ses propres styles, et chaque taille d'écran se règle à part.",
+        "Animate everything": "Tout animer",
+        "Four moments on any layer, plus loops and text effects, ready-made curves and springs, and custom scroll animations that follow an element, its section or the page.": "Quatre moments sur n'importe quel calque, des boucles et des effets de texte, des courbes et des ressorts, et des animations au défilement qui suivent un élément, sa section ou la page.",
+        "28 templates": "28 modèles",
+        "Agency, restaurant, shop, clinic, event, portfolio, 3D gallery and more, in light and dark, in English and French.": "Agence, restaurant, boutique, cabinet, événement, portfolio, galerie 3D et d'autres, en clair et en sombre, en anglais et en français.",
+        "Content, languages, shop": "Contenus, langues, boutique",
+        "A CMS compatible with Pages CMS, a site map with broken-link checks, multilingual sites, a cart with Stripe or PayPal links and forms received by email.": "Un CMS compatible avec Pages CMS, un plan du site qui repère les liens cassés, des sites multilingues, un panier avec liens Stripe ou PayPal et des formulaires reçus par e-mail.",
+        "Eyecandy Demo": "Eyecandy Demo",
+        "An exhibition in seven rooms about motion, made only with Revel's tools and installed on first launch: open it, take it apart, reuse anything.": "Une exposition en sept salles sur le mouvement, faite uniquement avec les outils de Revel et installée au premier lancement : ouvrez-la, démontez-la, reprenez ce que vous voulez.",
+        "A gallery fed by the CMS": "Une galerie nourrie par le CMS",
+        "A pinned horizontal gallery driven by the page scroll: add a piece in the CMS and it joins the line.": "Une galerie horizontale épinglée, menée par le défilement de la page : ajoutez une pièce dans le CMS et elle rejoint la file.",
+        "Touch": "Toucher",
+        "Stickers to throw with momentum, collisions and elastic edges, and an image that reveals another one under the pointer.": "Des autocollants à lancer, avec élan, collisions et bords élastiques, et une image qui en révèle une autre sous le pointeur.",
+        "Light and dark": "Clair et sombre",
+        "Every color follows the theme, and visitors switch with one tap.": "Chaque couleur suit le thème, et les visiteurs basculent d'un geste.",
+        "Obview 3D — A fast 3D viewer for CAD files and meshes": "Obview 3D — Une visionneuse 3D rapide pour les fichiers CAO et les maillages",
+        "Obview 3D opens STEP, IGES, STL, OBJ, glTF and FBX files of hundreds of megabytes in a moment, and converts them to optimized meshes.": "Obview 3D ouvre en un instant des fichiers STEP, IGES, STL, OBJ, glTF et FBX de plusieurs centaines de mégaoctets, et les convertit en maillages optimisés.",
+        "A desktop 3D viewer for CAD files and meshes, fast with models of hundreds of megabytes.": "Une visionneuse 3D de bureau pour les fichiers CAO et les maillages, rapide avec des modèles de plusieurs centaines de mégaoctets.",
+        "Formats": "Formats",
+        "Renderer": "Rendu",
+        "Obview opens CAD files with their exact surfaces (OpenCASCADE) and meshes of hundreds of megabytes, drawn by Vulkan with mesh shaders and clustered geometry that keeps its detail where you look.": "Obview ouvre les fichiers CAO avec leurs surfaces exactes (OpenCASCADE) et des maillages de plusieurs centaines de mégaoctets, dessinés par Vulkan avec des mesh shaders et une géométrie en grappes qui garde son détail là où vous regardez.",
+        "Convert in one click": "Convertir en un clic",
+        "Turn a CAD file into an optimized GLB, OBJ or FBX mesh: density, structure, parts and Draco compression, with the result shown before saving.": "Transformez un fichier CAO en maillage GLB, OBJ ou FBX optimisé : densité, structure, pièces et compression Draco, avec le résultat montré avant l'enregistrement.",
+        "Made to be handled": "Fait pour être manipulé",
+        "Navigation schemes of the usual 3D software, section, measure and exploded view, tabs and several views side by side, in a light or dark theme.": "Les navigations des logiciels 3D courants, coupe, mesure et vue éclatée, onglets et plusieurs vues côte à côte, en thème clair ou sombre.",
+        "Obview 3D showing a machined part, with the view cube in the corner": "Obview 3D montrant une pièce usinée, avec le cube de vue dans le coin",
+        "Lighting": "Éclairage",
+        "Studio, interior, outdoor and neon lighting from HDR images, with the environment as background if you want it.": "Éclairages studio, intérieur, extérieur et néon tirés d'images HDR, avec l'environnement en fond si vous le souhaitez.",
+        "Render views": "Vues de rendu",
+        "Edges, topology, gloss and the other render channels, shown one by one like a material viewer.": "Arêtes, topologie, brillance et les autres couches de rendu, montrées une à une comme dans une visionneuse de matières.",
+        "Conversion": "Conversion",
+        "Formats, density, parts and compression, with the number of triangles and the deviation from the exact surface before you save.": "Formats, densité, pièces et compression, avec le nombre de triangles et l'écart à la surface exacte avant l'enregistrement.",
+        "Several views": "Plusieurs vues",
+        "Files side by side, with linked cameras and a linked selection.": "Des fichiers côte à côte, avec caméras liées et sélection liée.",
+        "Section": "Coupe",
+        "A cutting plane you drag through the model to look inside.": "Un plan de coupe que l'on fait glisser dans le modèle pour voir à l'intérieur.",
+        "Measure": "Mesure",
+        "Distances between points, edges and faces, with their components along each axis.": "Distances entre points, arêtes et faces, avec leurs composantes sur chaque axe.",
+        "Exploded view": "Vue éclatée",
+        "The parts of an assembly moved apart with a single slider.": "Les pièces d'un assemblage écartées d'un seul curseur.",
+        "Recent files": "Fichiers récents",
+        "A home with thumbnails of the files you opened, ready to open again.": "Un accueil avec les vignettes des fichiers ouverts, prêts à être rouverts.",
+        "Download": "Télécharger",
+        "Features": "Fonctions",
+        "No advertising, no analytics, and no Cleis server collecting your data. How Cleis handles your data, including data received from Google and Microsoft, is set out in its ": "Ni publicité, ni mesure d'audience, ni serveur Cleis qui recueille vos données. La façon dont Cleis traite vos données, y compris celles reçues de Google et de Microsoft, est décrite dans sa ",
+        "Cleis — Vault": "Cleis — Coffre",
+        "Cleis — Autofill everywhere": "Cleis — Saisie automatique partout",
+        "Cleis — Calendar and tasks": "Cleis — Agenda et tâches",
+        "Cleis — Library": "Cleis — Bibliothèque",
+        "Cleis — Tables and views": "Cleis — Tables et vues",
+        "Cleis — Contacts": "Cleis — Contacts",
+        "Cleis — Health": "Cleis — Santé",
+        "Cleis — Sync and backups": "Cleis — Synchronisation et sauvegardes",
+        "Cleis — Security": "Cleis — Sécurité",
+        "Revel — Build on the page": "Revel — Construire sur la page",
+        "Revel — Animate everything": "Revel — Tout animer",
+        "Revel — 28 templates": "Revel — 28 modèles",
+        "Revel — Content, languages, shop": "Revel — Contenus, langues, boutique",
+        "Revel — Eyecandy Demo": "Revel — Eyecandy Demo",
+        "Revel — A gallery fed by the CMS": "Revel — Une galerie nourrie par le CMS",
+        "Revel — Touch": "Revel — Toucher",
+        "Revel — Light and dark": "Revel — Clair et sombre",
+        "Obview 3D — Lighting": "Obview 3D — Éclairage",
+        "Obview 3D — Render views": "Obview 3D — Vues de rendu",
+        "Obview 3D — Conversion": "Obview 3D — Conversion",
+        "Obview 3D — Several views": "Obview 3D — Plusieurs vues",
+        "Obview 3D — Section": "Obview 3D — Coupe",
+        "Obview 3D — Measure": "Obview 3D — Mesure",
+        "Obview 3D — Exploded view": "Obview 3D — Vue éclatée",
+        "Obview 3D — Recent files": "Obview 3D — Fichiers récents"
       }
     }
   ],
@@ -3152,14 +3262,14 @@
       "layout": "base",
       "props": {
         "seo": {
-          "description": "Cleis keeps your passwords and contacts in a vault encrypted on your own computer, fills them in for you, and shares chosen folders with your team.",
-          "title": "Cleis — Password manager for Windows and macOS"
+          "title": "Cleis — Passwords, contacts, calendar and pages, end-to-end encrypted",
+          "description": "Cleis keeps your passwords, contacts, calendar and notes in one vault encrypted on your computer, kept in step on all your computers and shared with your team."
         }
       },
       "body": [
         {
           "node": "element",
-          "id": "csceld9o",
+          "id": "fptpqrbz",
           "tag": "nav",
           "attrs": [
             {
@@ -3178,7 +3288,7 @@
           "children": [
             {
               "node": "element",
-              "id": "afuh5864",
+              "id": "qt9pyeti",
               "tag": "a",
               "attrs": [
                 {
@@ -3199,7 +3309,7 @@
             },
             {
               "node": "element",
-              "id": "sl1oqggu",
+              "id": "n3f7n7qp",
               "tag": "a",
               "attrs": [
                 {
@@ -3222,7 +3332,7 @@
         },
         {
           "node": "element",
-          "id": "i5r3x4pm",
+          "id": "qco3ky8l",
           "tag": "div",
           "attrs": [
             {
@@ -3233,7 +3343,7 @@
           "children": [
             {
               "node": "element",
-              "id": "py6m4gpz",
+              "id": "ctf4wz6g",
               "tag": "aside",
               "attrs": [
                 {
@@ -3248,7 +3358,7 @@
               "children": [
                 {
                   "node": "element",
-                  "id": "rjyzte8t",
+                  "id": "nsh98o1i",
                   "tag": "div",
                   "attrs": [
                     {
@@ -3267,7 +3377,7 @@
                   "children": [
                     {
                       "node": "element",
-                      "id": "erzsd4dr",
+                      "id": "vcbx4e64",
                       "tag": "div",
                       "attrs": [
                         {
@@ -3280,7 +3390,7 @@
                 },
                 {
                   "node": "element",
-                  "id": "9qelmclr",
+                  "id": "z5q15ncn",
                   "tag": "div",
                   "attrs": [
                     {
@@ -3291,7 +3401,7 @@
                   "children": [
                     {
                       "node": "element",
-                      "id": "bl67gnoi",
+                      "id": "70q1njjv",
                       "tag": "header",
                       "attrs": [
                         {
@@ -3310,7 +3420,7 @@
                       "children": [
                         {
                           "node": "element",
-                          "id": "tyib5l7s",
+                          "id": "4wxvw8m4",
                           "tag": "a",
                           "attrs": [
                             {
@@ -3325,7 +3435,7 @@
                           "children": [
                             {
                               "node": "element",
-                              "id": "3c0gkukx",
+                              "id": "rb2tc9j2",
                               "tag": "svg",
                               "attrs": [
                                 {
@@ -3382,7 +3492,7 @@
                             },
                             {
                               "node": "element",
-                              "id": "j3242982",
+                              "id": "0wa0i3f7",
                               "tag": "span",
                               "children": [
                                 {
@@ -3395,7 +3505,7 @@
                         },
                         {
                           "node": "element",
-                          "id": "po63ffj7",
+                          "id": "fiiftx1a",
                           "tag": "h1",
                           "attrs": [
                             {
@@ -3412,7 +3522,7 @@
                         },
                         {
                           "node": "element",
-                          "id": "e4jrrgox",
+                          "id": "6vmrvsui",
                           "tag": "p",
                           "attrs": [
                             {
@@ -3423,17 +3533,17 @@
                           "children": [
                             {
                               "node": "text",
-                              "text": "A password manager and contact book for Windows and macOS. Your vault stays encrypted on your own computer."
+                              "text": "Passwords, contacts, calendar and pages in one vault, encrypted on your own computers."
                             }
                           ]
                         },
                         {
                           "node": "use",
-                          "id": "289tu971",
+                          "id": "f7zfsbzr",
                           "component": "button",
                           "args": {
-                            "label": "\"Privacy policy\"",
-                            "link": "\"/cleis/privacy/\""
+                            "label": "\"Download\"",
+                            "link": "\"https://github.com/matv-studio/Cleis/releases/latest\""
                           },
                           "attrs": [
                             {
@@ -3446,7 +3556,7 @@
                     },
                     {
                       "node": "element",
-                      "id": "b6hdf42y",
+                      "id": "3mi4kxlp",
                       "tag": "section",
                       "attrs": [
                         {
@@ -3465,7 +3575,7 @@
                       "children": [
                         {
                           "node": "element",
-                          "id": "3anpzx8t",
+                          "id": "iu51cn3c",
                           "tag": "div",
                           "attrs": [
                             {
@@ -3476,39 +3586,43 @@
                           "children": [
                             {
                               "node": "use",
-                              "id": "cjijf9e3",
+                              "id": "rg0vm76v",
                               "component": "fact",
                               "args": {
                                 "label": "\"Year\"",
                                 "value": "\"2026\""
-                              }
+                              },
+                              "attrs": []
                             },
                             {
                               "node": "use",
-                              "id": "3kvswkaj",
+                              "id": "edmqb8z3",
                               "component": "fact",
                               "args": {
                                 "label": "\"Platforms\"",
                                 "value": "\"Windows — macOS\""
-                              }
+                              },
+                              "attrs": []
                             },
                             {
                               "node": "use",
-                              "id": "dc2b1r11",
+                              "id": "03811txm",
                               "component": "fact",
                               "args": {
                                 "label": "\"Scope\"",
-                                "value": "\"Passwords — Contacts — Teams\""
-                              }
+                                "value": "\"Passwords — Contacts — Calendar — Pages\""
+                              },
+                              "attrs": []
                             },
                             {
                               "node": "use",
-                              "id": "4o8rez4c",
+                              "id": "1c0x97zw",
                               "component": "fact",
                               "args": {
                                 "label": "\"Encryption\"",
                                 "value": "\"AES-256-GCM — Argon2id\""
-                              }
+                              },
+                              "attrs": []
                             }
                           ]
                         }
@@ -3516,7 +3630,7 @@
                     },
                     {
                       "node": "element",
-                      "id": "ky8d514i",
+                      "id": "ry8seasc",
                       "tag": "section",
                       "attrs": [
                         {
@@ -3535,7 +3649,7 @@
                       "children": [
                         {
                           "node": "element",
-                          "id": "9mjfhhag",
+                          "id": "ue4tnqky",
                           "tag": "div",
                           "attrs": [
                             {
@@ -3546,18 +3660,19 @@
                           "children": [
                             {
                               "node": "element",
-                              "id": "cqt8jksz",
+                              "id": "zhsxv3qe",
                               "tag": "p",
+                              "attrs": [],
                               "children": [
                                 {
                                   "node": "text",
-                                  "text": "Cleis keeps passwords, two-factor codes, recovery keys and contacts in a vault sealed on your computer, with AES-256-GCM and a key derived from your password by Argon2id. A keyboard shortcut types them into the app or web page in front of you."
+                                  "text": "Cleis keeps your passwords, contacts, calendar and notes in one encrypted vault on your computer. Everything is sealed on the device before it leaves it: the places where your vault is synced and your team's server only ever see encrypted files. A native app, written in Rust and drawn by the GPU."
                                 }
                               ]
                             },
                             {
                               "node": "element",
-                              "id": "prfk3ckn",
+                              "id": "ot392mln",
                               "tag": "h3",
                               "attrs": [
                                 {
@@ -3568,29 +3683,30 @@
                               "children": [
                                 {
                                   "node": "text",
-                                  "text": "On your other computers"
+                                  "text": "On all your computers"
                                 }
                               ]
                             },
                             {
                               "node": "element",
-                              "id": "c5jbd278",
+                              "id": "094fkctf",
                               "tag": "p",
+                              "attrs": [],
                               "children": [
                                 {
                                   "node": "text",
-                                  "text": "An encrypted copy of the vault can be kept where you choose: a private GitHub repository, an SFTP server, a synced folder, or the app folder of OneDrive or Google Drive. The provider stores the file but cannot read it. With Google Drive, Cleis only reaches its own hidden app data folder."
+                                  "text": "OneDrive, Google Drive, a NAS (Synology, QNAP, Nextcloud), an SFTP server, a GitHub repository or any folder. Cleis only sends what changed and keeps dated backups on each computer."
                                 }
                               ]
                             },
                             {
                               "node": "element",
-                              "id": "r4c7c4p6",
+                              "id": "91bxaao2",
                               "tag": "h3",
                               "attrs": [
                                 {
                                   "name": "class",
-                                  "value": "ts-heading-3-1 rich-text-h3-2-1 ts-heading-3-1"
+                                  "value": "ts-heading-3-1 rich-text-h3-1-1 ts-heading-3-1"
                                 }
                               ],
                               "children": [
@@ -3602,23 +3718,24 @@
                             },
                             {
                               "node": "element",
-                              "id": "kyqjr06i",
+                              "id": "v8atdr9y",
                               "tag": "p",
+                              "attrs": [],
                               "children": [
                                 {
                                   "node": "text",
-                                  "text": "An organization shares chosen folders between its members, with rights per folder, from a server it installs itself (a NAS, a Linux server, a computer of the office) or from a shared folder."
+                                  "text": "Shared spaces, roles, a security policy and an activity log, served by a small Cleis server you run yourself on a NAS, a Linux server or in Docker, or through a shared folder."
                                 }
                               ]
                             },
                             {
                               "node": "element",
-                              "id": "3ps67grg",
+                              "id": "rdcbkp7j",
                               "tag": "h3",
                               "attrs": [
                                 {
                                   "name": "class",
-                                  "value": "ts-heading-3-1 rich-text-h3-3-1 ts-heading-3-1"
+                                  "value": "ts-heading-3-1 rich-text-h3-1-1 ts-heading-3-1"
                                 }
                               ],
                               "children": [
@@ -3630,16 +3747,17 @@
                             },
                             {
                               "node": "element",
-                              "id": "csorv2qp",
+                              "id": "360j2dqm",
                               "tag": "p",
+                              "attrs": [],
                               "children": [
                                 {
                                   "node": "text",
-                                  "text": "No advertising, no analytics, and no Cleis server collecting your data. How Cleis handles your data, including data from Google and Microsoft, is set out in the "
+                                  "text": "No advertising, no analytics, and no Cleis server collecting your data. How Cleis handles your data, including data received from Google and Microsoft, is set out in its "
                                 },
                                 {
                                   "node": "element",
-                                  "id": "iuf5kfeb",
+                                  "id": "avs5vhxw",
                                   "tag": "a",
                                   "attrs": [
                                     {
@@ -3670,7 +3788,7 @@
                     },
                     {
                       "node": "use",
-                      "id": "ozq5afmp",
+                      "id": "vtqyl1sh",
                       "component": "contact"
                     }
                   ]
@@ -3679,7 +3797,7 @@
             },
             {
               "node": "element",
-              "id": "6gcjkd5g",
+              "id": "0q4au6nf",
               "tag": "main",
               "attrs": [
                 {
@@ -3694,7 +3812,7 @@
               "children": [
                 {
                   "node": "element",
-                  "id": "49p1354l",
+                  "id": "bj47z8a4",
                   "tag": "div",
                   "attrs": [
                     {
@@ -3713,7 +3831,7 @@
                   "children": [
                     {
                       "node": "element",
-                      "id": "mzzjwrhe",
+                      "id": "fzaiew8r",
                       "tag": "div",
                       "attrs": [
                         {
@@ -3726,7 +3844,7 @@
                 },
                 {
                   "node": "element",
-                  "id": "2135shaz",
+                  "id": "04cj69zp",
                   "tag": "div",
                   "attrs": [
                     {
@@ -3736,28 +3854,36 @@
                   ],
                   "children": [
                     {
+                      "node": "image",
+                      "id": "qpc8supd",
+                      "src": "\"/media/cleis/cleis-banner.png\"",
+                      "alt": "\"Cleis: passwords, contacts, calendar and pages, end-to-end encrypted, on Windows and macOS\"",
+                      "sizes": "\"(max-width: 809px) 100vw, (max-width: 1199px) 50vw, 66vw\"",
+                      "class": "\"app-hero\""
+                    },
+                    {
                       "node": "element",
-                      "id": "gylno7a7",
+                      "id": "ygq6f4lt",
                       "tag": "div",
                       "attrs": [
                         {
                           "name": "class",
-                          "value": "gallery-grid-1"
+                          "value": "app-features"
                         },
                         {
-                          "name": "data-revel-masonry",
-                          "value": "order"
+                          "name": "aria-label",
+                          "value": "Features"
                         }
                       ],
                       "children": [
                         {
                           "node": "element",
-                          "id": "7ff2c1ds",
-                          "tag": "div",
+                          "id": "dqf5k5zw",
+                          "tag": "article",
                           "attrs": [
                             {
                               "name": "class",
-                              "value": "gallery-item"
+                              "value": "app-feature"
                             },
                             {
                               "name": "data-revel-appear",
@@ -3767,22 +3893,69 @@
                           "children": [
                             {
                               "node": "image",
-                              "id": "bqgzbepy",
+                              "id": "jid1ko8h",
                               "src": "\"/media/cleis/cleis-vault.png\"",
-                              "alt": "\"Cleis vault: passwords with their two-factor codes, subscriptions and recovery keys\"",
-                              "sizes": "\"(max-width: 809px) 100vw, 33vw\"",
-                              "class": "\"gallery-image-1\""
+                              "alt": "\"Cleis — Vault\"",
+                              "sizes": "\"(max-width: 809px) 100vw, (max-width: 1199px) 50vw, 33vw\"",
+                              "class": "\"app-feature-image\""
+                            },
+                            {
+                              "node": "element",
+                              "id": "w8m3adjp",
+                              "tag": "div",
+                              "attrs": [
+                                {
+                                  "name": "class",
+                                  "value": "app-feature-text"
+                                }
+                              ],
+                              "children": [
+                                {
+                                  "node": "element",
+                                  "id": "30imn469",
+                                  "tag": "h3",
+                                  "attrs": [
+                                    {
+                                      "name": "class",
+                                      "value": "ts-heading-3-1"
+                                    }
+                                  ],
+                                  "children": [
+                                    {
+                                      "node": "text",
+                                      "text": "Vault"
+                                    }
+                                  ]
+                                },
+                                {
+                                  "node": "element",
+                                  "id": "0vu9nfsv",
+                                  "tag": "p",
+                                  "attrs": [
+                                    {
+                                      "name": "class",
+                                      "value": "app-feature-copy"
+                                    }
+                                  ],
+                                  "children": [
+                                    {
+                                      "node": "text",
+                                      "text": "Passwords, two-factor codes and subscriptions with their renewal dates, your own columns and formulas, folders, favourites and a history of every change."
+                                    }
+                                  ]
+                                }
+                              ]
                             }
                           ]
                         },
                         {
                           "node": "element",
-                          "id": "i1khu9ov",
-                          "tag": "div",
+                          "id": "0ruuy0ln",
+                          "tag": "article",
                           "attrs": [
                             {
                               "name": "class",
-                              "value": "gallery-item"
+                              "value": "app-feature"
                             },
                             {
                               "name": "data-revel-appear",
@@ -3792,22 +3965,357 @@
                           "children": [
                             {
                               "node": "image",
-                              "id": "mvcgr20p",
+                              "id": "7u2gl5qn",
+                              "src": "\"/media/cleis/cleis-quick-access.png\"",
+                              "alt": "\"Cleis — Autofill everywhere\"",
+                              "sizes": "\"(max-width: 809px) 100vw, (max-width: 1199px) 50vw, 33vw\"",
+                              "class": "\"app-feature-image\""
+                            },
+                            {
+                              "node": "element",
+                              "id": "ic6wr2we",
+                              "tag": "div",
+                              "attrs": [
+                                {
+                                  "name": "class",
+                                  "value": "app-feature-text"
+                                }
+                              ],
+                              "children": [
+                                {
+                                  "node": "element",
+                                  "id": "4zyax7ou",
+                                  "tag": "h3",
+                                  "attrs": [
+                                    {
+                                      "name": "class",
+                                      "value": "ts-heading-3-1"
+                                    }
+                                  ],
+                                  "children": [
+                                    {
+                                      "node": "text",
+                                      "text": "Autofill everywhere"
+                                    }
+                                  ]
+                                },
+                                {
+                                  "node": "element",
+                                  "id": "vs6675cv",
+                                  "tag": "p",
+                                  "attrs": [
+                                    {
+                                      "name": "class",
+                                      "value": "app-feature-copy"
+                                    }
+                                  ],
+                                  "children": [
+                                    {
+                                      "node": "text",
+                                      "text": "A shortcut fills the app or the website in front of you: Cleis finds the matching account, types or pastes it, and can empty the clipboard right after."
+                                    }
+                                  ]
+                                }
+                              ]
+                            }
+                          ]
+                        },
+                        {
+                          "node": "element",
+                          "id": "728mwv7j",
+                          "tag": "article",
+                          "attrs": [
+                            {
+                              "name": "class",
+                              "value": "app-feature"
+                            },
+                            {
+                              "name": "data-revel-appear",
+                              "value": "fade dur=1.5 delay=0"
+                            }
+                          ],
+                          "children": [
+                            {
+                              "node": "image",
+                              "id": "1dh586ot",
+                              "src": "\"/media/cleis/cleis-calendar.png\"",
+                              "alt": "\"Cleis — Calendar and tasks\"",
+                              "sizes": "\"(max-width: 809px) 100vw, (max-width: 1199px) 50vw, 33vw\"",
+                              "class": "\"app-feature-image\""
+                            },
+                            {
+                              "node": "element",
+                              "id": "7x3hzkw4",
+                              "tag": "div",
+                              "attrs": [
+                                {
+                                  "name": "class",
+                                  "value": "app-feature-text"
+                                }
+                              ],
+                              "children": [
+                                {
+                                  "node": "element",
+                                  "id": "5amivcca",
+                                  "tag": "h3",
+                                  "attrs": [
+                                    {
+                                      "name": "class",
+                                      "value": "ts-heading-3-1"
+                                    }
+                                  ],
+                                  "children": [
+                                    {
+                                      "node": "text",
+                                      "text": "Calendar and tasks"
+                                    }
+                                  ]
+                                },
+                                {
+                                  "node": "element",
+                                  "id": "ty69uttv",
+                                  "tag": "p",
+                                  "attrs": [
+                                    {
+                                      "name": "class",
+                                      "value": "app-feature-copy"
+                                    }
+                                  ],
+                                  "children": [
+                                    {
+                                      "node": "text",
+                                      "text": "Day, week, month and team views, tasks with durations, Outlook, Microsoft 365 and Google calendars beside yours, and a private link to publish your own."
+                                    }
+                                  ]
+                                }
+                              ]
+                            }
+                          ]
+                        },
+                        {
+                          "node": "element",
+                          "id": "0gr9fqbm",
+                          "tag": "article",
+                          "attrs": [
+                            {
+                              "name": "class",
+                              "value": "app-feature"
+                            },
+                            {
+                              "name": "data-revel-appear",
+                              "value": "fade dur=1.5 delay=0"
+                            }
+                          ],
+                          "children": [
+                            {
+                              "node": "image",
+                              "id": "w8yem1i9",
+                              "src": "\"/media/cleis/cleis-library.png\"",
+                              "alt": "\"Cleis — Library\"",
+                              "sizes": "\"(max-width: 809px) 100vw, (max-width: 1199px) 50vw, 33vw\"",
+                              "class": "\"app-feature-image\""
+                            },
+                            {
+                              "node": "element",
+                              "id": "ykmwsefi",
+                              "tag": "div",
+                              "attrs": [
+                                {
+                                  "name": "class",
+                                  "value": "app-feature-text"
+                                }
+                              ],
+                              "children": [
+                                {
+                                  "node": "element",
+                                  "id": "0yqdcn1c",
+                                  "tag": "h3",
+                                  "attrs": [
+                                    {
+                                      "name": "class",
+                                      "value": "ts-heading-3-1"
+                                    }
+                                  ],
+                                  "children": [
+                                    {
+                                      "node": "text",
+                                      "text": "Library"
+                                    }
+                                  ]
+                                },
+                                {
+                                  "node": "element",
+                                  "id": "lg7duwj3",
+                                  "tag": "p",
+                                  "attrs": [
+                                    {
+                                      "name": "class",
+                                      "value": "app-feature-copy"
+                                    }
+                                  ],
+                                  "children": [
+                                    {
+                                      "node": "text",
+                                      "text": "Pages with rich blocks: columns, equations, bookmarks, synced blocks, files and media. Every change is merged between your computers, never overwritten."
+                                    }
+                                  ]
+                                }
+                              ]
+                            }
+                          ]
+                        },
+                        {
+                          "node": "element",
+                          "id": "07ufzbnr",
+                          "tag": "article",
+                          "attrs": [
+                            {
+                              "name": "class",
+                              "value": "app-feature"
+                            },
+                            {
+                              "name": "data-revel-appear",
+                              "value": "fade dur=1.5 delay=0"
+                            }
+                          ],
+                          "children": [
+                            {
+                              "node": "image",
+                              "id": "14crq20h",
+                              "src": "\"/media/cleis/cleis-projects.png\"",
+                              "alt": "\"Cleis — Tables and views\"",
+                              "sizes": "\"(max-width: 809px) 100vw, (max-width: 1199px) 50vw, 33vw\"",
+                              "class": "\"app-feature-image\""
+                            },
+                            {
+                              "node": "element",
+                              "id": "dow01b4p",
+                              "tag": "div",
+                              "attrs": [
+                                {
+                                  "name": "class",
+                                  "value": "app-feature-text"
+                                }
+                              ],
+                              "children": [
+                                {
+                                  "node": "element",
+                                  "id": "nb89s46d",
+                                  "tag": "h3",
+                                  "attrs": [
+                                    {
+                                      "name": "class",
+                                      "value": "ts-heading-3-1"
+                                    }
+                                  ],
+                                  "children": [
+                                    {
+                                      "node": "text",
+                                      "text": "Tables and views"
+                                    }
+                                  ]
+                                },
+                                {
+                                  "node": "element",
+                                  "id": "dxorri7n",
+                                  "tag": "p",
+                                  "attrs": [
+                                    {
+                                      "name": "class",
+                                      "value": "app-feature-copy"
+                                    }
+                                  ],
+                                  "children": [
+                                    {
+                                      "node": "text",
+                                      "text": "Databases inside your pages, with views by person, status, calendar or timeline, relations between tables and their own fields."
+                                    }
+                                  ]
+                                }
+                              ]
+                            }
+                          ]
+                        },
+                        {
+                          "node": "element",
+                          "id": "es2ks9y8",
+                          "tag": "article",
+                          "attrs": [
+                            {
+                              "name": "class",
+                              "value": "app-feature"
+                            },
+                            {
+                              "name": "data-revel-appear",
+                              "value": "fade dur=1.5 delay=0"
+                            }
+                          ],
+                          "children": [
+                            {
+                              "node": "image",
+                              "id": "pzftm65r",
                               "src": "\"/media/cleis/cleis-contacts.png\"",
-                              "alt": "\"Cleis contacts: a contact book next to the passwords\"",
-                              "sizes": "\"(max-width: 809px) 100vw, 33vw\"",
-                              "class": "\"gallery-image-2\""
+                              "alt": "\"Cleis — Contacts\"",
+                              "sizes": "\"(max-width: 809px) 100vw, (max-width: 1199px) 50vw, 33vw\"",
+                              "class": "\"app-feature-image\""
+                            },
+                            {
+                              "node": "element",
+                              "id": "9mfve1g8",
+                              "tag": "div",
+                              "attrs": [
+                                {
+                                  "name": "class",
+                                  "value": "app-feature-text"
+                                }
+                              ],
+                              "children": [
+                                {
+                                  "node": "element",
+                                  "id": "mwwclbnc",
+                                  "tag": "h3",
+                                  "attrs": [
+                                    {
+                                      "name": "class",
+                                      "value": "ts-heading-3-1"
+                                    }
+                                  ],
+                                  "children": [
+                                    {
+                                      "node": "text",
+                                      "text": "Contacts"
+                                    }
+                                  ]
+                                },
+                                {
+                                  "node": "element",
+                                  "id": "wegiwz36",
+                                  "tag": "p",
+                                  "attrs": [
+                                    {
+                                      "name": "class",
+                                      "value": "app-feature-copy"
+                                    }
+                                  ],
+                                  "children": [
+                                    {
+                                      "node": "text",
+                                      "text": "Contact types with their own fields, labels, birthdays, duplicates merged, and imports from Outlook, Google, Thunderbird or LinkedIn."
+                                    }
+                                  ]
+                                }
+                              ]
                             }
                           ]
                         },
                         {
                           "node": "element",
-                          "id": "ksguhmte",
-                          "tag": "div",
+                          "id": "8rjfsvct",
+                          "tag": "article",
                           "attrs": [
                             {
                               "name": "class",
-                              "value": "gallery-item"
+                              "value": "app-feature"
                             },
                             {
                               "name": "data-revel-appear",
@@ -3817,22 +4325,69 @@
                           "children": [
                             {
                               "node": "image",
-                              "id": "sklc50to",
-                              "src": "\"/media/cleis/cleis-health-change.png\"",
-                              "alt": "\"Cleis health report: weak, reused and old passwords, changed in place\"",
-                              "sizes": "\"(max-width: 809px) 100vw, 33vw\"",
-                              "class": "\"gallery-image-3\""
+                              "id": "jvtecnt4",
+                              "src": "\"/media/cleis/cleis-health.png\"",
+                              "alt": "\"Cleis — Health\"",
+                              "sizes": "\"(max-width: 809px) 100vw, (max-width: 1199px) 50vw, 33vw\"",
+                              "class": "\"app-feature-image\""
+                            },
+                            {
+                              "node": "element",
+                              "id": "s2xhvf4n",
+                              "tag": "div",
+                              "attrs": [
+                                {
+                                  "name": "class",
+                                  "value": "app-feature-text"
+                                }
+                              ],
+                              "children": [
+                                {
+                                  "node": "element",
+                                  "id": "ikej98qj",
+                                  "tag": "h3",
+                                  "attrs": [
+                                    {
+                                      "name": "class",
+                                      "value": "ts-heading-3-1"
+                                    }
+                                  ],
+                                  "children": [
+                                    {
+                                      "node": "text",
+                                      "text": "Health"
+                                    }
+                                  ]
+                                },
+                                {
+                                  "node": "element",
+                                  "id": "6iwkttp0",
+                                  "tag": "p",
+                                  "attrs": [
+                                    {
+                                      "name": "class",
+                                      "value": "app-feature-copy"
+                                    }
+                                  ],
+                                  "children": [
+                                    {
+                                      "node": "text",
+                                      "text": "Weak, reused and old passwords and accounts without two-factor codes, vault by vault, in one place."
+                                    }
+                                  ]
+                                }
+                              ]
                             }
                           ]
                         },
                         {
                           "node": "element",
-                          "id": "sue2ighe",
-                          "tag": "div",
+                          "id": "yu2kpads",
+                          "tag": "article",
                           "attrs": [
                             {
                               "name": "class",
-                              "value": "gallery-item"
+                              "value": "app-feature"
                             },
                             {
                               "name": "data-revel-appear",
@@ -3842,22 +4397,69 @@
                           "children": [
                             {
                               "node": "image",
-                              "id": "wdlji6lh",
-                              "src": "\"/media/cleis/cleis-space-members.png\"",
-                              "alt": "\"Cleis organization: shared folders with access, edit and show-password rights per member\"",
-                              "sizes": "\"(max-width: 809px) 100vw, 33vw\"",
-                              "class": "\"gallery-image-4\""
+                              "id": "v3763slx",
+                              "src": "\"/media/cleis/cleis-sync.png\"",
+                              "alt": "\"Cleis — Sync and backups\"",
+                              "sizes": "\"(max-width: 809px) 100vw, (max-width: 1199px) 50vw, 33vw\"",
+                              "class": "\"app-feature-image\""
+                            },
+                            {
+                              "node": "element",
+                              "id": "0iuk5npz",
+                              "tag": "div",
+                              "attrs": [
+                                {
+                                  "name": "class",
+                                  "value": "app-feature-text"
+                                }
+                              ],
+                              "children": [
+                                {
+                                  "node": "element",
+                                  "id": "q8z94c1d",
+                                  "tag": "h3",
+                                  "attrs": [
+                                    {
+                                      "name": "class",
+                                      "value": "ts-heading-3-1"
+                                    }
+                                  ],
+                                  "children": [
+                                    {
+                                      "node": "text",
+                                      "text": "Sync and backups"
+                                    }
+                                  ]
+                                },
+                                {
+                                  "node": "element",
+                                  "id": "twa4jjab",
+                                  "tag": "p",
+                                  "attrs": [
+                                    {
+                                      "name": "class",
+                                      "value": "app-feature-copy"
+                                    }
+                                  ],
+                                  "children": [
+                                    {
+                                      "node": "text",
+                                      "text": "Choose where your vault is kept in step, see every computer that opens it, and restore a dated backup in one click."
+                                    }
+                                  ]
+                                }
+                              ]
                             }
                           ]
                         },
                         {
                           "node": "element",
-                          "id": "r0488osa",
-                          "tag": "div",
+                          "id": "2m9n61m5",
+                          "tag": "article",
                           "attrs": [
                             {
                               "name": "class",
-                              "value": "gallery-item"
+                              "value": "app-feature app-feature--wide"
                             },
                             {
                               "name": "data-revel-appear",
@@ -3867,36 +4469,58 @@
                           "children": [
                             {
                               "node": "image",
-                              "id": "mvsm4v1i",
-                              "src": "\"/media/cleis/cleis-shortcuts.png\"",
-                              "alt": "\"Cleis shortcuts: fill and copy from the keyboard\"",
-                              "sizes": "\"(max-width: 809px) 100vw, 33vw\"",
-                              "class": "\"gallery-image-5\""
-                            }
-                          ]
-                        },
-                        {
-                          "node": "element",
-                          "id": "9rw1bx4u",
-                          "tag": "div",
-                          "attrs": [
-                            {
-                              "name": "class",
-                              "value": "gallery-item"
+                              "id": "cax1yv5a",
+                              "src": "\"/media/cleis/cleis-settings.png\"",
+                              "alt": "\"Cleis — Security\"",
+                              "sizes": "\"(max-width: 809px) 100vw, (max-width: 1199px) 50vw, 66vw\"",
+                              "class": "\"app-feature-image\""
                             },
                             {
-                              "name": "data-revel-appear",
-                              "value": "fade dur=1.5 delay=0"
-                            }
-                          ],
-                          "children": [
-                            {
-                              "node": "image",
-                              "id": "6vknepep",
-                              "src": "\"/media/cleis/cleis-unlock-pin.png\"",
-                              "alt": "\"Cleis unlock screen with a PIN\"",
-                              "sizes": "\"(max-width: 809px) 100vw, 33vw\"",
-                              "class": "\"gallery-image-6\""
+                              "node": "element",
+                              "id": "xullknyy",
+                              "tag": "div",
+                              "attrs": [
+                                {
+                                  "name": "class",
+                                  "value": "app-feature-text"
+                                }
+                              ],
+                              "children": [
+                                {
+                                  "node": "element",
+                                  "id": "eqytsfdl",
+                                  "tag": "h3",
+                                  "attrs": [
+                                    {
+                                      "name": "class",
+                                      "value": "ts-heading-3-1"
+                                    }
+                                  ],
+                                  "children": [
+                                    {
+                                      "node": "text",
+                                      "text": "Security"
+                                    }
+                                  ]
+                                },
+                                {
+                                  "node": "element",
+                                  "id": "olgz5xob",
+                                  "tag": "p",
+                                  "attrs": [
+                                    {
+                                      "name": "class",
+                                      "value": "app-feature-copy"
+                                    }
+                                  ],
+                                  "children": [
+                                    {
+                                      "node": "text",
+                                      "text": "End-to-end encryption by default, audited Rust cryptography only, and Cleis opened with your password, a PIN, Windows Hello or Touch ID, with an optional authenticator code and an offline recovery key."
+                                    }
+                                  ]
+                                }
+                              ]
                             }
                           ]
                         }
@@ -3904,7 +4528,7 @@
                     },
                     {
                       "node": "element",
-                      "id": "ycyxpiyl",
+                      "id": "wk83elcn",
                       "tag": "div",
                       "attrs": [
                         {
@@ -3915,16 +4539,17 @@
                       "children": [
                         {
                           "node": "use",
-                          "id": "je8j7v7e",
+                          "id": "r5we5blk",
                           "component": "button",
                           "args": {
-                            "label": "\"Privacy policy\"",
-                            "link": "\"/cleis/privacy/\""
-                          }
+                            "label": "\"Download\"",
+                            "link": "\"https://github.com/matv-studio/Cleis/releases/latest\""
+                          },
+                          "attrs": []
                         },
                         {
                           "node": "element",
-                          "id": "oqljghx6",
+                          "id": "3ii0lw6n",
                           "tag": "a",
                           "attrs": [
                             {
@@ -3943,7 +4568,7 @@
                           "children": [
                             {
                               "node": "element",
-                              "id": "fe63j1ia",
+                              "id": "nnzvixt4",
                               "tag": "svg",
                               "attrs": [
                                 {
@@ -5589,6 +6214,2542 @@
         }
       ],
       "name": "Cleis — Privacy policy"
+    },
+    {
+      "id": "revel",
+      "path": "/revel/",
+      "layout": "base",
+      "props": {
+        "seo": {
+          "title": "Revel — Design, animate and publish real websites",
+          "description": "Revel is a visual website editor for Windows, macOS and Linux: layers, styles, a CMS and animations without code, and a site in plain files that you own and host anywhere."
+        }
+      },
+      "body": [
+        {
+          "node": "element",
+          "id": "a4sgkk6r",
+          "tag": "nav",
+          "attrs": [
+            {
+              "name": "class",
+              "value": "phone-nav-2"
+            },
+            {
+              "name": "data-revel-spy",
+              "value": "section"
+            },
+            {
+              "name": "aria-label",
+              "value": "Sections"
+            }
+          ],
+          "children": [
+            {
+              "node": "element",
+              "id": "z118j5oi",
+              "tag": "a",
+              "attrs": [
+                {
+                  "name": "class",
+                  "value": "phone-nav-link phone-nav-link-3 ts-body-1"
+                },
+                {
+                  "name": "href",
+                  "value": "#info"
+                }
+              ],
+              "children": [
+                {
+                  "node": "text",
+                  "text": "Info"
+                }
+              ]
+            },
+            {
+              "node": "element",
+              "id": "3bpspdma",
+              "tag": "a",
+              "attrs": [
+                {
+                  "name": "class",
+                  "value": "phone-nav-link phone-nav-link-4 ts-body-1"
+                },
+                {
+                  "name": "href",
+                  "value": "#gallery"
+                }
+              ],
+              "children": [
+                {
+                  "node": "text",
+                  "text": "Gallery"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "node": "element",
+          "id": "ap2bo9cz",
+          "tag": "div",
+          "attrs": [
+            {
+              "name": "class",
+              "value": "layout-2"
+            }
+          ],
+          "children": [
+            {
+              "node": "element",
+              "id": "5iq5dzki",
+              "tag": "aside",
+              "attrs": [
+                {
+                  "name": "class",
+                  "value": "sidebar-3"
+                },
+                {
+                  "name": "id",
+                  "value": "info"
+                }
+              ],
+              "children": [
+                {
+                  "node": "element",
+                  "id": "9ltn2bzm",
+                  "tag": "div",
+                  "attrs": [
+                    {
+                      "name": "class",
+                      "value": "scroll-progress-3"
+                    },
+                    {
+                      "name": "data-revel-progress",
+                      "value": "parent"
+                    },
+                    {
+                      "name": "aria-hidden",
+                      "value": "true"
+                    }
+                  ],
+                  "children": [
+                    {
+                      "node": "element",
+                      "id": "tm99ses1",
+                      "tag": "div",
+                      "attrs": [
+                        {
+                          "name": "class",
+                          "value": "scroll-progress-fill-3"
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "node": "element",
+                  "id": "w9xnf5t8",
+                  "tag": "div",
+                  "attrs": [
+                    {
+                      "name": "class",
+                      "value": "sidebar-content-2"
+                    }
+                  ],
+                  "children": [
+                    {
+                      "node": "element",
+                      "id": "o9ebu823",
+                      "tag": "header",
+                      "attrs": [
+                        {
+                          "name": "class",
+                          "value": "project-intro-1"
+                        },
+                        {
+                          "name": "id",
+                          "value": "top"
+                        },
+                        {
+                          "name": "data-revel-appear",
+                          "value": "fade dur=1.2 delay=0"
+                        }
+                      ],
+                      "children": [
+                        {
+                          "node": "element",
+                          "id": "puhpbhms",
+                          "tag": "a",
+                          "attrs": [
+                            {
+                              "name": "class",
+                              "value": "back-link-1 ts-body-1"
+                            },
+                            {
+                              "name": "href",
+                              "value": "/"
+                            }
+                          ],
+                          "children": [
+                            {
+                              "node": "element",
+                              "id": "jeablkqo",
+                              "tag": "svg",
+                              "attrs": [
+                                {
+                                  "name": "class",
+                                  "value": "icone-1"
+                                },
+                                {
+                                  "name": "data-icon",
+                                  "value": "fleche-gauche"
+                                },
+                                {
+                                  "name": "viewBox",
+                                  "value": "0 0 24 24"
+                                },
+                                {
+                                  "name": "width",
+                                  "value": "24"
+                                },
+                                {
+                                  "name": "height",
+                                  "value": "24"
+                                },
+                                {
+                                  "name": "fill",
+                                  "value": "none"
+                                },
+                                {
+                                  "name": "stroke",
+                                  "value": "currentColor"
+                                },
+                                {
+                                  "name": "stroke-width",
+                                  "value": "2"
+                                },
+                                {
+                                  "name": "stroke-linecap",
+                                  "value": "round"
+                                },
+                                {
+                                  "name": "stroke-linejoin",
+                                  "value": "round"
+                                },
+                                {
+                                  "name": "aria-hidden",
+                                  "value": "true"
+                                }
+                              ],
+                              "children": [
+                                {
+                                  "node": "html",
+                                  "html": "<path d=\"M19 12H5M11 6l-6 6 6 6\"/>"
+                                }
+                              ]
+                            },
+                            {
+                              "node": "element",
+                              "id": "poxbx0ae",
+                              "tag": "span",
+                              "children": [
+                                {
+                                  "node": "text",
+                                  "text": "Back"
+                                }
+                              ]
+                            }
+                          ]
+                        },
+                        {
+                          "node": "element",
+                          "id": "gifmlcf6",
+                          "tag": "h1",
+                          "attrs": [
+                            {
+                              "name": "class",
+                              "value": "project-title-1 ts-heading-1-1"
+                            }
+                          ],
+                          "children": [
+                            {
+                              "node": "text",
+                              "text": "Revel"
+                            }
+                          ]
+                        },
+                        {
+                          "node": "element",
+                          "id": "8xuhsxzo",
+                          "tag": "p",
+                          "attrs": [
+                            {
+                              "name": "class",
+                              "value": "project-overview-1 ts-text-lead-1"
+                            }
+                          ],
+                          "children": [
+                            {
+                              "node": "text",
+                              "text": "Design, animate and publish real websites. No code, no account, no subscription."
+                            }
+                          ]
+                        },
+                        {
+                          "node": "use",
+                          "id": "vwi3k64s",
+                          "component": "button",
+                          "args": {
+                            "label": "\"Download\"",
+                            "link": "\"https://github.com/matv-studio/Revel/releases/latest\""
+                          },
+                          "attrs": [
+                            {
+                              "name": "class",
+                              "value": "button--project-intro"
+                            }
+                          ]
+                        }
+                      ]
+                    },
+                    {
+                      "node": "element",
+                      "id": "lfgzts0y",
+                      "tag": "section",
+                      "attrs": [
+                        {
+                          "name": "class",
+                          "value": "section-1"
+                        },
+                        {
+                          "name": "aria-label",
+                          "value": "Details"
+                        },
+                        {
+                          "name": "data-revel-appear",
+                          "value": "fade dur=1.5 delay=0.1"
+                        }
+                      ],
+                      "children": [
+                        {
+                          "node": "element",
+                          "id": "2rph3y7e",
+                          "tag": "div",
+                          "attrs": [
+                            {
+                              "name": "class",
+                              "value": "experience-3"
+                            }
+                          ],
+                          "children": [
+                            {
+                              "node": "use",
+                              "id": "z30gs3ts",
+                              "component": "fact",
+                              "args": {
+                                "label": "\"Year\"",
+                                "value": "\"2026\""
+                              },
+                              "attrs": []
+                            },
+                            {
+                              "node": "use",
+                              "id": "5grcwv38",
+                              "component": "fact",
+                              "args": {
+                                "label": "\"Platforms\"",
+                                "value": "\"Windows — macOS — Linux\""
+                              },
+                              "attrs": []
+                            },
+                            {
+                              "node": "use",
+                              "id": "jw0j4jwc",
+                              "component": "fact",
+                              "args": {
+                                "label": "\"Scope\"",
+                                "value": "\"Design — Motion — CMS — Publishing\""
+                              },
+                              "attrs": []
+                            },
+                            {
+                              "node": "use",
+                              "id": "nozbsqvy",
+                              "component": "fact",
+                              "args": {
+                                "label": "\"License\"",
+                                "value": "\"MIT\""
+                              },
+                              "attrs": []
+                            }
+                          ]
+                        }
+                      ]
+                    },
+                    {
+                      "node": "element",
+                      "id": "92xtrww6",
+                      "tag": "section",
+                      "attrs": [
+                        {
+                          "name": "class",
+                          "value": "section-2"
+                        },
+                        {
+                          "name": "aria-label",
+                          "value": "Story"
+                        },
+                        {
+                          "name": "data-revel-appear",
+                          "value": "fade dur=1.5 delay=0.1"
+                        }
+                      ],
+                      "children": [
+                        {
+                          "node": "element",
+                          "id": "7a8310j6",
+                          "tag": "div",
+                          "attrs": [
+                            {
+                              "name": "class",
+                              "value": "rich-text rich-text-1"
+                            }
+                          ],
+                          "children": [
+                            {
+                              "node": "element",
+                              "id": "r86ziv1w",
+                              "tag": "p",
+                              "attrs": [],
+                              "children": [
+                                {
+                                  "node": "text",
+                                  "text": "Revel edits a website on the page itself: layers, styles, breakpoints, components and a CMS, the way Webflow, Framer or Figma work. Everything runs on your computer, and the site is standard files that keep working without Revel."
+                                }
+                              ]
+                            },
+                            {
+                              "node": "element",
+                              "id": "ab78xukh",
+                              "tag": "h3",
+                              "attrs": [
+                                {
+                                  "name": "class",
+                                  "value": "ts-heading-3-1 rich-text-h3-1-1 ts-heading-3-1"
+                                }
+                              ],
+                              "children": [
+                                {
+                                  "node": "text",
+                                  "text": "Motion without code"
+                                }
+                              ]
+                            },
+                            {
+                              "node": "element",
+                              "id": "39psmh00",
+                              "tag": "p",
+                              "attrs": [],
+                              "children": [
+                                {
+                                  "node": "text",
+                                  "text": "Appear, text, hover, press, loop and scroll animations, springs, drag, overlays, 3D objects and page transitions, set on any layer and played by a few kilobytes of script."
+                                }
+                              ]
+                            },
+                            {
+                              "node": "element",
+                              "id": "0p65p28q",
+                              "tag": "h3",
+                              "attrs": [
+                                {
+                                  "name": "class",
+                                  "value": "ts-heading-3-1 rich-text-h3-1-1 ts-heading-3-1"
+                                }
+                              ],
+                              "children": [
+                                {
+                                  "node": "text",
+                                  "text": "Yours, everywhere"
+                                }
+                              ]
+                            },
+                            {
+                              "node": "element",
+                              "id": "26eitl3s",
+                              "tag": "p",
+                              "attrs": [],
+                              "children": [
+                                {
+                                  "node": "text",
+                                  "text": "Publish to any SFTP host or to GitHub Pages, or copy the folder wherever you like. This site is made and published with Revel."
+                                }
+                              ]
+                            }
+                          ]
+                        }
+                      ]
+                    },
+                    {
+                      "node": "use",
+                      "id": "07zxhatk",
+                      "component": "contact"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "node": "element",
+              "id": "ak7nthva",
+              "tag": "main",
+              "attrs": [
+                {
+                  "name": "class",
+                  "value": "sidebar-4"
+                },
+                {
+                  "name": "id",
+                  "value": "gallery"
+                }
+              ],
+              "children": [
+                {
+                  "node": "element",
+                  "id": "bvao2c9c",
+                  "tag": "div",
+                  "attrs": [
+                    {
+                      "name": "class",
+                      "value": "scroll-progress-4"
+                    },
+                    {
+                      "name": "data-revel-progress",
+                      "value": "parent"
+                    },
+                    {
+                      "name": "aria-hidden",
+                      "value": "true"
+                    }
+                  ],
+                  "children": [
+                    {
+                      "node": "element",
+                      "id": "a753b1jm",
+                      "tag": "div",
+                      "attrs": [
+                        {
+                          "name": "class",
+                          "value": "scroll-progress-fill-4"
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "node": "element",
+                  "id": "fuw3i0hm",
+                  "tag": "div",
+                  "attrs": [
+                    {
+                      "name": "class",
+                      "value": "project-media-1"
+                    }
+                  ],
+                  "children": [
+                    {
+                      "node": "element",
+                      "id": "kt7cg0gs",
+                      "tag": "img",
+                      "attrs": [
+                        {
+                          "name": "class",
+                          "value": "app-hero"
+                        },
+                        {
+                          "name": "src",
+                          "value": "/media/revel/revel-eyecandy.webp"
+                        },
+                        {
+                          "name": "alt",
+                          "value": "Eyecandy Demo, the site Revel installs on first launch: a split-letter headline over a liquid chrome drop, then a pinned horizontal gallery"
+                        },
+                        {
+                          "name": "width",
+                          "value": "960"
+                        },
+                        {
+                          "name": "height",
+                          "value": "540"
+                        },
+                        {
+                          "name": "loading",
+                          "value": "eager"
+                        },
+                        {
+                          "name": "decoding",
+                          "value": "async"
+                        }
+                      ],
+                      "children": []
+                    },
+                    {
+                      "node": "element",
+                      "id": "skpodtjp",
+                      "tag": "div",
+                      "attrs": [
+                        {
+                          "name": "class",
+                          "value": "app-features"
+                        },
+                        {
+                          "name": "aria-label",
+                          "value": "Features"
+                        }
+                      ],
+                      "children": [
+                        {
+                          "node": "element",
+                          "id": "iuarz8ex",
+                          "tag": "article",
+                          "attrs": [
+                            {
+                              "name": "class",
+                              "value": "app-feature app-feature--wide"
+                            },
+                            {
+                              "name": "data-revel-appear",
+                              "value": "fade dur=1.5 delay=0"
+                            }
+                          ],
+                          "children": [
+                            {
+                              "node": "image",
+                              "id": "q3044gb8",
+                              "src": "\"/media/revel/revel-editor.webp\"",
+                              "alt": "\"Revel — Build on the page\"",
+                              "sizes": "\"(max-width: 809px) 100vw, (max-width: 1199px) 50vw, 66vw\"",
+                              "class": "\"app-feature-image\""
+                            },
+                            {
+                              "node": "element",
+                              "id": "kqs7voef",
+                              "tag": "div",
+                              "attrs": [
+                                {
+                                  "name": "class",
+                                  "value": "app-feature-text"
+                                }
+                              ],
+                              "children": [
+                                {
+                                  "node": "element",
+                                  "id": "8z41nton",
+                                  "tag": "h3",
+                                  "attrs": [
+                                    {
+                                      "name": "class",
+                                      "value": "ts-heading-3-1"
+                                    }
+                                  ],
+                                  "children": [
+                                    {
+                                      "node": "text",
+                                      "text": "Build on the page"
+                                    }
+                                  ]
+                                },
+                                {
+                                  "node": "element",
+                                  "id": "t1qus1xs",
+                                  "tag": "p",
+                                  "attrs": [
+                                    {
+                                      "name": "class",
+                                      "value": "app-feature-copy"
+                                    }
+                                  ],
+                                  "children": [
+                                    {
+                                      "node": "text",
+                                      "text": "Sections, text, images, buttons and ready-made blocks, written directly in the page. Each layer carries its own styles, and every screen size is set separately."
+                                    }
+                                  ]
+                                }
+                              ]
+                            }
+                          ]
+                        },
+                        {
+                          "node": "element",
+                          "id": "d1hq6598",
+                          "tag": "article",
+                          "attrs": [
+                            {
+                              "name": "class",
+                              "value": "app-feature"
+                            },
+                            {
+                              "name": "data-revel-appear",
+                              "value": "fade dur=1.5 delay=0"
+                            }
+                          ],
+                          "children": [
+                            {
+                              "node": "image",
+                              "id": "uw6a7f6p",
+                              "src": "\"/media/revel/revel-motion.webp\"",
+                              "alt": "\"Revel — Animate everything\"",
+                              "sizes": "\"(max-width: 809px) 100vw, (max-width: 1199px) 50vw, 33vw\"",
+                              "class": "\"app-feature-image\""
+                            },
+                            {
+                              "node": "element",
+                              "id": "q2c9ju0y",
+                              "tag": "div",
+                              "attrs": [
+                                {
+                                  "name": "class",
+                                  "value": "app-feature-text"
+                                }
+                              ],
+                              "children": [
+                                {
+                                  "node": "element",
+                                  "id": "x9hcrk1c",
+                                  "tag": "h3",
+                                  "attrs": [
+                                    {
+                                      "name": "class",
+                                      "value": "ts-heading-3-1"
+                                    }
+                                  ],
+                                  "children": [
+                                    {
+                                      "node": "text",
+                                      "text": "Animate everything"
+                                    }
+                                  ]
+                                },
+                                {
+                                  "node": "element",
+                                  "id": "2hle2xae",
+                                  "tag": "p",
+                                  "attrs": [
+                                    {
+                                      "name": "class",
+                                      "value": "app-feature-copy"
+                                    }
+                                  ],
+                                  "children": [
+                                    {
+                                      "node": "text",
+                                      "text": "Four moments on any layer, plus loops and text effects, ready-made curves and springs, and custom scroll animations that follow an element, its section or the page."
+                                    }
+                                  ]
+                                }
+                              ]
+                            }
+                          ]
+                        },
+                        {
+                          "node": "element",
+                          "id": "ckcxxnmm",
+                          "tag": "article",
+                          "attrs": [
+                            {
+                              "name": "class",
+                              "value": "app-feature"
+                            },
+                            {
+                              "name": "data-revel-appear",
+                              "value": "fade dur=1.5 delay=0"
+                            }
+                          ],
+                          "children": [
+                            {
+                              "node": "image",
+                              "id": "ffawwqu6",
+                              "src": "\"/media/revel/revel-templates.webp\"",
+                              "alt": "\"Revel — 28 templates\"",
+                              "sizes": "\"(max-width: 809px) 100vw, (max-width: 1199px) 50vw, 33vw\"",
+                              "class": "\"app-feature-image\""
+                            },
+                            {
+                              "node": "element",
+                              "id": "4lji9ld9",
+                              "tag": "div",
+                              "attrs": [
+                                {
+                                  "name": "class",
+                                  "value": "app-feature-text"
+                                }
+                              ],
+                              "children": [
+                                {
+                                  "node": "element",
+                                  "id": "f853pd7p",
+                                  "tag": "h3",
+                                  "attrs": [
+                                    {
+                                      "name": "class",
+                                      "value": "ts-heading-3-1"
+                                    }
+                                  ],
+                                  "children": [
+                                    {
+                                      "node": "text",
+                                      "text": "28 templates"
+                                    }
+                                  ]
+                                },
+                                {
+                                  "node": "element",
+                                  "id": "9vjznkqx",
+                                  "tag": "p",
+                                  "attrs": [
+                                    {
+                                      "name": "class",
+                                      "value": "app-feature-copy"
+                                    }
+                                  ],
+                                  "children": [
+                                    {
+                                      "node": "text",
+                                      "text": "Agency, restaurant, shop, clinic, event, portfolio, 3D gallery and more, in light and dark, in English and French."
+                                    }
+                                  ]
+                                }
+                              ]
+                            }
+                          ]
+                        },
+                        {
+                          "node": "element",
+                          "id": "pwuwnone",
+                          "tag": "article",
+                          "attrs": [
+                            {
+                              "name": "class",
+                              "value": "app-feature"
+                            },
+                            {
+                              "name": "data-revel-appear",
+                              "value": "fade dur=1.5 delay=0"
+                            }
+                          ],
+                          "children": [
+                            {
+                              "node": "image",
+                              "id": "9pzvj1do",
+                              "src": "\"/media/revel/revel-cms.webp\"",
+                              "alt": "\"Revel — Content, languages, shop\"",
+                              "sizes": "\"(max-width: 809px) 100vw, (max-width: 1199px) 50vw, 33vw\"",
+                              "class": "\"app-feature-image\""
+                            },
+                            {
+                              "node": "element",
+                              "id": "bgn47dqp",
+                              "tag": "div",
+                              "attrs": [
+                                {
+                                  "name": "class",
+                                  "value": "app-feature-text"
+                                }
+                              ],
+                              "children": [
+                                {
+                                  "node": "element",
+                                  "id": "fevmd18d",
+                                  "tag": "h3",
+                                  "attrs": [
+                                    {
+                                      "name": "class",
+                                      "value": "ts-heading-3-1"
+                                    }
+                                  ],
+                                  "children": [
+                                    {
+                                      "node": "text",
+                                      "text": "Content, languages, shop"
+                                    }
+                                  ]
+                                },
+                                {
+                                  "node": "element",
+                                  "id": "8z1n9lby",
+                                  "tag": "p",
+                                  "attrs": [
+                                    {
+                                      "name": "class",
+                                      "value": "app-feature-copy"
+                                    }
+                                  ],
+                                  "children": [
+                                    {
+                                      "node": "text",
+                                      "text": "A CMS compatible with Pages CMS, a site map with broken-link checks, multilingual sites, a cart with Stripe or PayPal links and forms received by email."
+                                    }
+                                  ]
+                                }
+                              ]
+                            }
+                          ]
+                        },
+                        {
+                          "node": "element",
+                          "id": "bqpud58o",
+                          "tag": "article",
+                          "attrs": [
+                            {
+                              "name": "class",
+                              "value": "app-feature"
+                            },
+                            {
+                              "name": "data-revel-appear",
+                              "value": "fade dur=1.5 delay=0"
+                            }
+                          ],
+                          "children": [
+                            {
+                              "node": "image",
+                              "id": "3upc3mw4",
+                              "src": "\"/media/revel/revel-eyecandy-hero.webp\"",
+                              "alt": "\"Revel — Eyecandy Demo\"",
+                              "sizes": "\"(max-width: 809px) 100vw, (max-width: 1199px) 50vw, 33vw\"",
+                              "class": "\"app-feature-image\""
+                            },
+                            {
+                              "node": "element",
+                              "id": "tkdyzrvs",
+                              "tag": "div",
+                              "attrs": [
+                                {
+                                  "name": "class",
+                                  "value": "app-feature-text"
+                                }
+                              ],
+                              "children": [
+                                {
+                                  "node": "element",
+                                  "id": "ty3nly6e",
+                                  "tag": "h3",
+                                  "attrs": [
+                                    {
+                                      "name": "class",
+                                      "value": "ts-heading-3-1"
+                                    }
+                                  ],
+                                  "children": [
+                                    {
+                                      "node": "text",
+                                      "text": "Eyecandy Demo"
+                                    }
+                                  ]
+                                },
+                                {
+                                  "node": "element",
+                                  "id": "9mrzltdh",
+                                  "tag": "p",
+                                  "attrs": [
+                                    {
+                                      "name": "class",
+                                      "value": "app-feature-copy"
+                                    }
+                                  ],
+                                  "children": [
+                                    {
+                                      "node": "text",
+                                      "text": "An exhibition in seven rooms about motion, made only with Revel's tools and installed on first launch: open it, take it apart, reuse anything."
+                                    }
+                                  ]
+                                }
+                              ]
+                            }
+                          ]
+                        },
+                        {
+                          "node": "element",
+                          "id": "ljc8fhoz",
+                          "tag": "article",
+                          "attrs": [
+                            {
+                              "name": "class",
+                              "value": "app-feature"
+                            },
+                            {
+                              "name": "data-revel-appear",
+                              "value": "fade dur=1.5 delay=0"
+                            }
+                          ],
+                          "children": [
+                            {
+                              "node": "image",
+                              "id": "c5hwt0ho",
+                              "src": "\"/media/revel/revel-eyecandy-gallery.webp\"",
+                              "alt": "\"Revel — A gallery fed by the CMS\"",
+                              "sizes": "\"(max-width: 809px) 100vw, (max-width: 1199px) 50vw, 33vw\"",
+                              "class": "\"app-feature-image\""
+                            },
+                            {
+                              "node": "element",
+                              "id": "3bvtqwy5",
+                              "tag": "div",
+                              "attrs": [
+                                {
+                                  "name": "class",
+                                  "value": "app-feature-text"
+                                }
+                              ],
+                              "children": [
+                                {
+                                  "node": "element",
+                                  "id": "va5g3kgx",
+                                  "tag": "h3",
+                                  "attrs": [
+                                    {
+                                      "name": "class",
+                                      "value": "ts-heading-3-1"
+                                    }
+                                  ],
+                                  "children": [
+                                    {
+                                      "node": "text",
+                                      "text": "A gallery fed by the CMS"
+                                    }
+                                  ]
+                                },
+                                {
+                                  "node": "element",
+                                  "id": "3156vbnh",
+                                  "tag": "p",
+                                  "attrs": [
+                                    {
+                                      "name": "class",
+                                      "value": "app-feature-copy"
+                                    }
+                                  ],
+                                  "children": [
+                                    {
+                                      "node": "text",
+                                      "text": "A pinned horizontal gallery driven by the page scroll: add a piece in the CMS and it joins the line."
+                                    }
+                                  ]
+                                }
+                              ]
+                            }
+                          ]
+                        },
+                        {
+                          "node": "element",
+                          "id": "bs4cbw0q",
+                          "tag": "article",
+                          "attrs": [
+                            {
+                              "name": "class",
+                              "value": "app-feature"
+                            },
+                            {
+                              "name": "data-revel-appear",
+                              "value": "fade dur=1.5 delay=0"
+                            }
+                          ],
+                          "children": [
+                            {
+                              "node": "image",
+                              "id": "v5qj5xpc",
+                              "src": "\"/media/revel/revel-eyecandy-touch.webp\"",
+                              "alt": "\"Revel — Touch\"",
+                              "sizes": "\"(max-width: 809px) 100vw, (max-width: 1199px) 50vw, 33vw\"",
+                              "class": "\"app-feature-image\""
+                            },
+                            {
+                              "node": "element",
+                              "id": "vyjni5hf",
+                              "tag": "div",
+                              "attrs": [
+                                {
+                                  "name": "class",
+                                  "value": "app-feature-text"
+                                }
+                              ],
+                              "children": [
+                                {
+                                  "node": "element",
+                                  "id": "ovhxr6ks",
+                                  "tag": "h3",
+                                  "attrs": [
+                                    {
+                                      "name": "class",
+                                      "value": "ts-heading-3-1"
+                                    }
+                                  ],
+                                  "children": [
+                                    {
+                                      "node": "text",
+                                      "text": "Touch"
+                                    }
+                                  ]
+                                },
+                                {
+                                  "node": "element",
+                                  "id": "80d9j3e4",
+                                  "tag": "p",
+                                  "attrs": [
+                                    {
+                                      "name": "class",
+                                      "value": "app-feature-copy"
+                                    }
+                                  ],
+                                  "children": [
+                                    {
+                                      "node": "text",
+                                      "text": "Stickers to throw with momentum, collisions and elastic edges, and an image that reveals another one under the pointer."
+                                    }
+                                  ]
+                                }
+                              ]
+                            }
+                          ]
+                        },
+                        {
+                          "node": "element",
+                          "id": "6e4solye",
+                          "tag": "article",
+                          "attrs": [
+                            {
+                              "name": "class",
+                              "value": "app-feature"
+                            },
+                            {
+                              "name": "data-revel-appear",
+                              "value": "fade dur=1.5 delay=0"
+                            }
+                          ],
+                          "children": [
+                            {
+                              "node": "image",
+                              "id": "h4ayv3es",
+                              "src": "\"/media/revel/revel-eyecandy-light.webp\"",
+                              "alt": "\"Revel — Light and dark\"",
+                              "sizes": "\"(max-width: 809px) 100vw, (max-width: 1199px) 50vw, 33vw\"",
+                              "class": "\"app-feature-image\""
+                            },
+                            {
+                              "node": "element",
+                              "id": "0ibbg2zp",
+                              "tag": "div",
+                              "attrs": [
+                                {
+                                  "name": "class",
+                                  "value": "app-feature-text"
+                                }
+                              ],
+                              "children": [
+                                {
+                                  "node": "element",
+                                  "id": "i4wr8jzf",
+                                  "tag": "h3",
+                                  "attrs": [
+                                    {
+                                      "name": "class",
+                                      "value": "ts-heading-3-1"
+                                    }
+                                  ],
+                                  "children": [
+                                    {
+                                      "node": "text",
+                                      "text": "Light and dark"
+                                    }
+                                  ]
+                                },
+                                {
+                                  "node": "element",
+                                  "id": "ewzng32z",
+                                  "tag": "p",
+                                  "attrs": [
+                                    {
+                                      "name": "class",
+                                      "value": "app-feature-copy"
+                                    }
+                                  ],
+                                  "children": [
+                                    {
+                                      "node": "text",
+                                      "text": "Every color follows the theme, and visitors switch with one tap."
+                                    }
+                                  ]
+                                }
+                              ]
+                            }
+                          ]
+                        }
+                      ]
+                    },
+                    {
+                      "node": "element",
+                      "id": "1anv2zz8",
+                      "tag": "div",
+                      "attrs": [
+                        {
+                          "name": "class",
+                          "value": "project-end-1"
+                        }
+                      ],
+                      "children": [
+                        {
+                          "node": "use",
+                          "id": "tx3fxiy7",
+                          "component": "button",
+                          "args": {
+                            "label": "\"Download\"",
+                            "link": "\"https://github.com/matv-studio/Revel/releases/latest\""
+                          },
+                          "attrs": []
+                        },
+                        {
+                          "node": "element",
+                          "id": "wibc5ymm",
+                          "tag": "a",
+                          "attrs": [
+                            {
+                              "name": "class",
+                              "value": "back-to-top-1"
+                            },
+                            {
+                              "name": "href",
+                              "value": "#top"
+                            },
+                            {
+                              "name": "aria-label",
+                              "value": "Back to top"
+                            }
+                          ],
+                          "children": [
+                            {
+                              "node": "element",
+                              "id": "nr2acp2x",
+                              "tag": "svg",
+                              "attrs": [
+                                {
+                                  "name": "class",
+                                  "value": "icone-2"
+                                },
+                                {
+                                  "name": "data-icon",
+                                  "value": "fleche-droite"
+                                },
+                                {
+                                  "name": "viewBox",
+                                  "value": "0 0 24 24"
+                                },
+                                {
+                                  "name": "width",
+                                  "value": "24"
+                                },
+                                {
+                                  "name": "height",
+                                  "value": "24"
+                                },
+                                {
+                                  "name": "fill",
+                                  "value": "none"
+                                },
+                                {
+                                  "name": "stroke",
+                                  "value": "currentColor"
+                                },
+                                {
+                                  "name": "stroke-width",
+                                  "value": "2"
+                                },
+                                {
+                                  "name": "stroke-linecap",
+                                  "value": "round"
+                                },
+                                {
+                                  "name": "stroke-linejoin",
+                                  "value": "round"
+                                },
+                                {
+                                  "name": "aria-hidden",
+                                  "value": "true"
+                                }
+                              ],
+                              "children": [
+                                {
+                                  "node": "html",
+                                  "html": "<path d=\"M5 12h14M13 6l6 6-6 6\"/>"
+                                }
+                              ]
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "name": "Revel"
+    },
+    {
+      "id": "obview",
+      "path": "/obview/",
+      "layout": "base",
+      "props": {
+        "seo": {
+          "title": "Obview 3D — A fast 3D viewer for CAD files and meshes",
+          "description": "Obview 3D opens STEP, IGES, STL, OBJ, glTF and FBX files of hundreds of megabytes in a moment, and converts them to optimized meshes."
+        }
+      },
+      "body": [
+        {
+          "node": "element",
+          "id": "qcfkzlpb",
+          "tag": "nav",
+          "attrs": [
+            {
+              "name": "class",
+              "value": "phone-nav-2"
+            },
+            {
+              "name": "data-revel-spy",
+              "value": "section"
+            },
+            {
+              "name": "aria-label",
+              "value": "Sections"
+            }
+          ],
+          "children": [
+            {
+              "node": "element",
+              "id": "s4yhwrts",
+              "tag": "a",
+              "attrs": [
+                {
+                  "name": "class",
+                  "value": "phone-nav-link phone-nav-link-3 ts-body-1"
+                },
+                {
+                  "name": "href",
+                  "value": "#info"
+                }
+              ],
+              "children": [
+                {
+                  "node": "text",
+                  "text": "Info"
+                }
+              ]
+            },
+            {
+              "node": "element",
+              "id": "uu1cuwyn",
+              "tag": "a",
+              "attrs": [
+                {
+                  "name": "class",
+                  "value": "phone-nav-link phone-nav-link-4 ts-body-1"
+                },
+                {
+                  "name": "href",
+                  "value": "#gallery"
+                }
+              ],
+              "children": [
+                {
+                  "node": "text",
+                  "text": "Gallery"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "node": "element",
+          "id": "oq3tevzb",
+          "tag": "div",
+          "attrs": [
+            {
+              "name": "class",
+              "value": "layout-2"
+            }
+          ],
+          "children": [
+            {
+              "node": "element",
+              "id": "o5ty08w6",
+              "tag": "aside",
+              "attrs": [
+                {
+                  "name": "class",
+                  "value": "sidebar-3"
+                },
+                {
+                  "name": "id",
+                  "value": "info"
+                }
+              ],
+              "children": [
+                {
+                  "node": "element",
+                  "id": "y81opkaq",
+                  "tag": "div",
+                  "attrs": [
+                    {
+                      "name": "class",
+                      "value": "scroll-progress-3"
+                    },
+                    {
+                      "name": "data-revel-progress",
+                      "value": "parent"
+                    },
+                    {
+                      "name": "aria-hidden",
+                      "value": "true"
+                    }
+                  ],
+                  "children": [
+                    {
+                      "node": "element",
+                      "id": "3s5lsz8j",
+                      "tag": "div",
+                      "attrs": [
+                        {
+                          "name": "class",
+                          "value": "scroll-progress-fill-3"
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "node": "element",
+                  "id": "dmafzev3",
+                  "tag": "div",
+                  "attrs": [
+                    {
+                      "name": "class",
+                      "value": "sidebar-content-2"
+                    }
+                  ],
+                  "children": [
+                    {
+                      "node": "element",
+                      "id": "z0dw5x5y",
+                      "tag": "header",
+                      "attrs": [
+                        {
+                          "name": "class",
+                          "value": "project-intro-1"
+                        },
+                        {
+                          "name": "id",
+                          "value": "top"
+                        },
+                        {
+                          "name": "data-revel-appear",
+                          "value": "fade dur=1.2 delay=0"
+                        }
+                      ],
+                      "children": [
+                        {
+                          "node": "element",
+                          "id": "hj3jiuzh",
+                          "tag": "a",
+                          "attrs": [
+                            {
+                              "name": "class",
+                              "value": "back-link-1 ts-body-1"
+                            },
+                            {
+                              "name": "href",
+                              "value": "/"
+                            }
+                          ],
+                          "children": [
+                            {
+                              "node": "element",
+                              "id": "97cc59um",
+                              "tag": "svg",
+                              "attrs": [
+                                {
+                                  "name": "class",
+                                  "value": "icone-1"
+                                },
+                                {
+                                  "name": "data-icon",
+                                  "value": "fleche-gauche"
+                                },
+                                {
+                                  "name": "viewBox",
+                                  "value": "0 0 24 24"
+                                },
+                                {
+                                  "name": "width",
+                                  "value": "24"
+                                },
+                                {
+                                  "name": "height",
+                                  "value": "24"
+                                },
+                                {
+                                  "name": "fill",
+                                  "value": "none"
+                                },
+                                {
+                                  "name": "stroke",
+                                  "value": "currentColor"
+                                },
+                                {
+                                  "name": "stroke-width",
+                                  "value": "2"
+                                },
+                                {
+                                  "name": "stroke-linecap",
+                                  "value": "round"
+                                },
+                                {
+                                  "name": "stroke-linejoin",
+                                  "value": "round"
+                                },
+                                {
+                                  "name": "aria-hidden",
+                                  "value": "true"
+                                }
+                              ],
+                              "children": [
+                                {
+                                  "node": "html",
+                                  "html": "<path d=\"M19 12H5M11 6l-6 6 6 6\"/>"
+                                }
+                              ]
+                            },
+                            {
+                              "node": "element",
+                              "id": "ro0ml8gv",
+                              "tag": "span",
+                              "children": [
+                                {
+                                  "node": "text",
+                                  "text": "Back"
+                                }
+                              ]
+                            }
+                          ]
+                        },
+                        {
+                          "node": "element",
+                          "id": "mwtryh5p",
+                          "tag": "h1",
+                          "attrs": [
+                            {
+                              "name": "class",
+                              "value": "project-title-1 ts-heading-1-1"
+                            }
+                          ],
+                          "children": [
+                            {
+                              "node": "text",
+                              "text": "Obview 3D"
+                            }
+                          ]
+                        },
+                        {
+                          "node": "element",
+                          "id": "aignc7va",
+                          "tag": "p",
+                          "attrs": [
+                            {
+                              "name": "class",
+                              "value": "project-overview-1 ts-text-lead-1"
+                            }
+                          ],
+                          "children": [
+                            {
+                              "node": "text",
+                              "text": "A desktop 3D viewer for CAD files and meshes, fast with models of hundreds of megabytes."
+                            }
+                          ]
+                        },
+                        {
+                          "node": "use",
+                          "id": "cd01hh4z",
+                          "component": "button",
+                          "args": {
+                            "label": "\"Download\"",
+                            "link": "\"https://github.com/matv-studio/Obview-3D/releases\""
+                          },
+                          "attrs": [
+                            {
+                              "name": "class",
+                              "value": "button--project-intro"
+                            }
+                          ]
+                        }
+                      ]
+                    },
+                    {
+                      "node": "element",
+                      "id": "4dy16py0",
+                      "tag": "section",
+                      "attrs": [
+                        {
+                          "name": "class",
+                          "value": "section-1"
+                        },
+                        {
+                          "name": "aria-label",
+                          "value": "Details"
+                        },
+                        {
+                          "name": "data-revel-appear",
+                          "value": "fade dur=1.5 delay=0.1"
+                        }
+                      ],
+                      "children": [
+                        {
+                          "node": "element",
+                          "id": "pbho22op",
+                          "tag": "div",
+                          "attrs": [
+                            {
+                              "name": "class",
+                              "value": "experience-3"
+                            }
+                          ],
+                          "children": [
+                            {
+                              "node": "use",
+                              "id": "2n7xstgs",
+                              "component": "fact",
+                              "args": {
+                                "label": "\"Year\"",
+                                "value": "\"2026\""
+                              },
+                              "attrs": []
+                            },
+                            {
+                              "node": "use",
+                              "id": "6bm6cvlb",
+                              "component": "fact",
+                              "args": {
+                                "label": "\"Platforms\"",
+                                "value": "\"Windows — macOS — Linux\""
+                              },
+                              "attrs": []
+                            },
+                            {
+                              "node": "use",
+                              "id": "sr5gh1nr",
+                              "component": "fact",
+                              "args": {
+                                "label": "\"Formats\"",
+                                "value": "\"STEP — IGES — STL — OBJ — glTF — FBX\""
+                              },
+                              "attrs": []
+                            },
+                            {
+                              "node": "use",
+                              "id": "kidcc56q",
+                              "component": "fact",
+                              "args": {
+                                "label": "\"Renderer\"",
+                                "value": "\"Vulkan — OpenGL\""
+                              },
+                              "attrs": []
+                            }
+                          ]
+                        }
+                      ]
+                    },
+                    {
+                      "node": "element",
+                      "id": "c8t0wnac",
+                      "tag": "section",
+                      "attrs": [
+                        {
+                          "name": "class",
+                          "value": "section-2"
+                        },
+                        {
+                          "name": "aria-label",
+                          "value": "Story"
+                        },
+                        {
+                          "name": "data-revel-appear",
+                          "value": "fade dur=1.5 delay=0.1"
+                        }
+                      ],
+                      "children": [
+                        {
+                          "node": "element",
+                          "id": "r3z5kcc9",
+                          "tag": "div",
+                          "attrs": [
+                            {
+                              "name": "class",
+                              "value": "rich-text rich-text-1"
+                            }
+                          ],
+                          "children": [
+                            {
+                              "node": "element",
+                              "id": "wbdd2jeh",
+                              "tag": "p",
+                              "attrs": [],
+                              "children": [
+                                {
+                                  "node": "text",
+                                  "text": "Obview opens CAD files with their exact surfaces (OpenCASCADE) and meshes of hundreds of megabytes, drawn by Vulkan with mesh shaders and clustered geometry that keeps its detail where you look."
+                                }
+                              ]
+                            },
+                            {
+                              "node": "element",
+                              "id": "zo842c7d",
+                              "tag": "h3",
+                              "attrs": [
+                                {
+                                  "name": "class",
+                                  "value": "ts-heading-3-1 rich-text-h3-1-1 ts-heading-3-1"
+                                }
+                              ],
+                              "children": [
+                                {
+                                  "node": "text",
+                                  "text": "Convert in one click"
+                                }
+                              ]
+                            },
+                            {
+                              "node": "element",
+                              "id": "a1by3nq1",
+                              "tag": "p",
+                              "attrs": [],
+                              "children": [
+                                {
+                                  "node": "text",
+                                  "text": "Turn a CAD file into an optimized GLB, OBJ or FBX mesh: density, structure, parts and Draco compression, with the result shown before saving."
+                                }
+                              ]
+                            },
+                            {
+                              "node": "element",
+                              "id": "j5msox6i",
+                              "tag": "h3",
+                              "attrs": [
+                                {
+                                  "name": "class",
+                                  "value": "ts-heading-3-1 rich-text-h3-1-1 ts-heading-3-1"
+                                }
+                              ],
+                              "children": [
+                                {
+                                  "node": "text",
+                                  "text": "Made to be handled"
+                                }
+                              ]
+                            },
+                            {
+                              "node": "element",
+                              "id": "vw1tnq8z",
+                              "tag": "p",
+                              "attrs": [],
+                              "children": [
+                                {
+                                  "node": "text",
+                                  "text": "Navigation schemes of the usual 3D software, section, measure and exploded view, tabs and several views side by side, in a light or dark theme."
+                                }
+                              ]
+                            }
+                          ]
+                        }
+                      ]
+                    },
+                    {
+                      "node": "use",
+                      "id": "3ox7rk0x",
+                      "component": "contact"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "node": "element",
+              "id": "o3nzdl58",
+              "tag": "main",
+              "attrs": [
+                {
+                  "name": "class",
+                  "value": "sidebar-4"
+                },
+                {
+                  "name": "id",
+                  "value": "gallery"
+                }
+              ],
+              "children": [
+                {
+                  "node": "element",
+                  "id": "nfn6r5o6",
+                  "tag": "div",
+                  "attrs": [
+                    {
+                      "name": "class",
+                      "value": "scroll-progress-4"
+                    },
+                    {
+                      "name": "data-revel-progress",
+                      "value": "parent"
+                    },
+                    {
+                      "name": "aria-hidden",
+                      "value": "true"
+                    }
+                  ],
+                  "children": [
+                    {
+                      "node": "element",
+                      "id": "fbm9pyvm",
+                      "tag": "div",
+                      "attrs": [
+                        {
+                          "name": "class",
+                          "value": "scroll-progress-fill-4"
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "node": "element",
+                  "id": "al998cax",
+                  "tag": "div",
+                  "attrs": [
+                    {
+                      "name": "class",
+                      "value": "project-media-1"
+                    }
+                  ],
+                  "children": [
+                    {
+                      "node": "image",
+                      "id": "7d01ih8c",
+                      "src": "\"/media/obview/obview-viewer.png\"",
+                      "alt": "\"Obview 3D showing a machined part, with the view cube in the corner\"",
+                      "sizes": "\"(max-width: 809px) 100vw, (max-width: 1199px) 50vw, 66vw\"",
+                      "class": "\"app-hero\""
+                    },
+                    {
+                      "node": "element",
+                      "id": "1q537vwf",
+                      "tag": "div",
+                      "attrs": [
+                        {
+                          "name": "class",
+                          "value": "app-features"
+                        },
+                        {
+                          "name": "aria-label",
+                          "value": "Features"
+                        }
+                      ],
+                      "children": [
+                        {
+                          "node": "element",
+                          "id": "o141c4e6",
+                          "tag": "article",
+                          "attrs": [
+                            {
+                              "name": "class",
+                              "value": "app-feature"
+                            },
+                            {
+                              "name": "data-revel-appear",
+                              "value": "fade dur=1.5 delay=0"
+                            }
+                          ],
+                          "children": [
+                            {
+                              "node": "image",
+                              "id": "ufi7f56g",
+                              "src": "\"/media/obview/obview-lighting.png\"",
+                              "alt": "\"Obview 3D — Lighting\"",
+                              "sizes": "\"(max-width: 809px) 100vw, (max-width: 1199px) 50vw, 33vw\"",
+                              "class": "\"app-feature-image\""
+                            },
+                            {
+                              "node": "element",
+                              "id": "yb9q38ua",
+                              "tag": "div",
+                              "attrs": [
+                                {
+                                  "name": "class",
+                                  "value": "app-feature-text"
+                                }
+                              ],
+                              "children": [
+                                {
+                                  "node": "element",
+                                  "id": "hz1m8f8z",
+                                  "tag": "h3",
+                                  "attrs": [
+                                    {
+                                      "name": "class",
+                                      "value": "ts-heading-3-1"
+                                    }
+                                  ],
+                                  "children": [
+                                    {
+                                      "node": "text",
+                                      "text": "Lighting"
+                                    }
+                                  ]
+                                },
+                                {
+                                  "node": "element",
+                                  "id": "pln5he10",
+                                  "tag": "p",
+                                  "attrs": [
+                                    {
+                                      "name": "class",
+                                      "value": "app-feature-copy"
+                                    }
+                                  ],
+                                  "children": [
+                                    {
+                                      "node": "text",
+                                      "text": "Studio, interior, outdoor and neon lighting from HDR images, with the environment as background if you want it."
+                                    }
+                                  ]
+                                }
+                              ]
+                            }
+                          ]
+                        },
+                        {
+                          "node": "element",
+                          "id": "f3vaq10c",
+                          "tag": "article",
+                          "attrs": [
+                            {
+                              "name": "class",
+                              "value": "app-feature"
+                            },
+                            {
+                              "name": "data-revel-appear",
+                              "value": "fade dur=1.5 delay=0"
+                            }
+                          ],
+                          "children": [
+                            {
+                              "node": "image",
+                              "id": "y3ovan5y",
+                              "src": "\"/media/obview/obview-inspector.png\"",
+                              "alt": "\"Obview 3D — Render views\"",
+                              "sizes": "\"(max-width: 809px) 100vw, (max-width: 1199px) 50vw, 33vw\"",
+                              "class": "\"app-feature-image\""
+                            },
+                            {
+                              "node": "element",
+                              "id": "sx3pindg",
+                              "tag": "div",
+                              "attrs": [
+                                {
+                                  "name": "class",
+                                  "value": "app-feature-text"
+                                }
+                              ],
+                              "children": [
+                                {
+                                  "node": "element",
+                                  "id": "mf9zksf2",
+                                  "tag": "h3",
+                                  "attrs": [
+                                    {
+                                      "name": "class",
+                                      "value": "ts-heading-3-1"
+                                    }
+                                  ],
+                                  "children": [
+                                    {
+                                      "node": "text",
+                                      "text": "Render views"
+                                    }
+                                  ]
+                                },
+                                {
+                                  "node": "element",
+                                  "id": "acplcpdp",
+                                  "tag": "p",
+                                  "attrs": [
+                                    {
+                                      "name": "class",
+                                      "value": "app-feature-copy"
+                                    }
+                                  ],
+                                  "children": [
+                                    {
+                                      "node": "text",
+                                      "text": "Edges, topology, gloss and the other render channels, shown one by one like a material viewer."
+                                    }
+                                  ]
+                                }
+                              ]
+                            }
+                          ]
+                        },
+                        {
+                          "node": "element",
+                          "id": "5om749pl",
+                          "tag": "article",
+                          "attrs": [
+                            {
+                              "name": "class",
+                              "value": "app-feature"
+                            },
+                            {
+                              "name": "data-revel-appear",
+                              "value": "fade dur=1.5 delay=0"
+                            }
+                          ],
+                          "children": [
+                            {
+                              "node": "image",
+                              "id": "3tw28w3p",
+                              "src": "\"/media/obview/obview-convert.png\"",
+                              "alt": "\"Obview 3D — Conversion\"",
+                              "sizes": "\"(max-width: 809px) 100vw, (max-width: 1199px) 50vw, 33vw\"",
+                              "class": "\"app-feature-image\""
+                            },
+                            {
+                              "node": "element",
+                              "id": "rc361ytu",
+                              "tag": "div",
+                              "attrs": [
+                                {
+                                  "name": "class",
+                                  "value": "app-feature-text"
+                                }
+                              ],
+                              "children": [
+                                {
+                                  "node": "element",
+                                  "id": "fbvrnt5v",
+                                  "tag": "h3",
+                                  "attrs": [
+                                    {
+                                      "name": "class",
+                                      "value": "ts-heading-3-1"
+                                    }
+                                  ],
+                                  "children": [
+                                    {
+                                      "node": "text",
+                                      "text": "Conversion"
+                                    }
+                                  ]
+                                },
+                                {
+                                  "node": "element",
+                                  "id": "ut8zf2ut",
+                                  "tag": "p",
+                                  "attrs": [
+                                    {
+                                      "name": "class",
+                                      "value": "app-feature-copy"
+                                    }
+                                  ],
+                                  "children": [
+                                    {
+                                      "node": "text",
+                                      "text": "Formats, density, parts and compression, with the number of triangles and the deviation from the exact surface before you save."
+                                    }
+                                  ]
+                                }
+                              ]
+                            }
+                          ]
+                        },
+                        {
+                          "node": "element",
+                          "id": "qb9a4i7b",
+                          "tag": "article",
+                          "attrs": [
+                            {
+                              "name": "class",
+                              "value": "app-feature"
+                            },
+                            {
+                              "name": "data-revel-appear",
+                              "value": "fade dur=1.5 delay=0"
+                            }
+                          ],
+                          "children": [
+                            {
+                              "node": "image",
+                              "id": "fipjbhb9",
+                              "src": "\"/media/obview/obview-multiview.png\"",
+                              "alt": "\"Obview 3D — Several views\"",
+                              "sizes": "\"(max-width: 809px) 100vw, (max-width: 1199px) 50vw, 33vw\"",
+                              "class": "\"app-feature-image\""
+                            },
+                            {
+                              "node": "element",
+                              "id": "9ixzk6mf",
+                              "tag": "div",
+                              "attrs": [
+                                {
+                                  "name": "class",
+                                  "value": "app-feature-text"
+                                }
+                              ],
+                              "children": [
+                                {
+                                  "node": "element",
+                                  "id": "p01rcetr",
+                                  "tag": "h3",
+                                  "attrs": [
+                                    {
+                                      "name": "class",
+                                      "value": "ts-heading-3-1"
+                                    }
+                                  ],
+                                  "children": [
+                                    {
+                                      "node": "text",
+                                      "text": "Several views"
+                                    }
+                                  ]
+                                },
+                                {
+                                  "node": "element",
+                                  "id": "lvlfo83a",
+                                  "tag": "p",
+                                  "attrs": [
+                                    {
+                                      "name": "class",
+                                      "value": "app-feature-copy"
+                                    }
+                                  ],
+                                  "children": [
+                                    {
+                                      "node": "text",
+                                      "text": "Files side by side, with linked cameras and a linked selection."
+                                    }
+                                  ]
+                                }
+                              ]
+                            }
+                          ]
+                        },
+                        {
+                          "node": "element",
+                          "id": "hdikj9la",
+                          "tag": "article",
+                          "attrs": [
+                            {
+                              "name": "class",
+                              "value": "app-feature"
+                            },
+                            {
+                              "name": "data-revel-appear",
+                              "value": "fade dur=1.5 delay=0"
+                            }
+                          ],
+                          "children": [
+                            {
+                              "node": "image",
+                              "id": "yefd3mfy",
+                              "src": "\"/media/obview/obview-section.png\"",
+                              "alt": "\"Obview 3D — Section\"",
+                              "sizes": "\"(max-width: 809px) 100vw, (max-width: 1199px) 50vw, 33vw\"",
+                              "class": "\"app-feature-image\""
+                            },
+                            {
+                              "node": "element",
+                              "id": "a8k7n6rp",
+                              "tag": "div",
+                              "attrs": [
+                                {
+                                  "name": "class",
+                                  "value": "app-feature-text"
+                                }
+                              ],
+                              "children": [
+                                {
+                                  "node": "element",
+                                  "id": "gqo2th5r",
+                                  "tag": "h3",
+                                  "attrs": [
+                                    {
+                                      "name": "class",
+                                      "value": "ts-heading-3-1"
+                                    }
+                                  ],
+                                  "children": [
+                                    {
+                                      "node": "text",
+                                      "text": "Section"
+                                    }
+                                  ]
+                                },
+                                {
+                                  "node": "element",
+                                  "id": "xdmgcfc1",
+                                  "tag": "p",
+                                  "attrs": [
+                                    {
+                                      "name": "class",
+                                      "value": "app-feature-copy"
+                                    }
+                                  ],
+                                  "children": [
+                                    {
+                                      "node": "text",
+                                      "text": "A cutting plane you drag through the model to look inside."
+                                    }
+                                  ]
+                                }
+                              ]
+                            }
+                          ]
+                        },
+                        {
+                          "node": "element",
+                          "id": "ejknlozq",
+                          "tag": "article",
+                          "attrs": [
+                            {
+                              "name": "class",
+                              "value": "app-feature"
+                            },
+                            {
+                              "name": "data-revel-appear",
+                              "value": "fade dur=1.5 delay=0"
+                            }
+                          ],
+                          "children": [
+                            {
+                              "node": "image",
+                              "id": "t9b4roah",
+                              "src": "\"/media/obview/obview-measure.png\"",
+                              "alt": "\"Obview 3D — Measure\"",
+                              "sizes": "\"(max-width: 809px) 100vw, (max-width: 1199px) 50vw, 33vw\"",
+                              "class": "\"app-feature-image\""
+                            },
+                            {
+                              "node": "element",
+                              "id": "0n5aa2hs",
+                              "tag": "div",
+                              "attrs": [
+                                {
+                                  "name": "class",
+                                  "value": "app-feature-text"
+                                }
+                              ],
+                              "children": [
+                                {
+                                  "node": "element",
+                                  "id": "awpb9yo5",
+                                  "tag": "h3",
+                                  "attrs": [
+                                    {
+                                      "name": "class",
+                                      "value": "ts-heading-3-1"
+                                    }
+                                  ],
+                                  "children": [
+                                    {
+                                      "node": "text",
+                                      "text": "Measure"
+                                    }
+                                  ]
+                                },
+                                {
+                                  "node": "element",
+                                  "id": "8jrv4x3g",
+                                  "tag": "p",
+                                  "attrs": [
+                                    {
+                                      "name": "class",
+                                      "value": "app-feature-copy"
+                                    }
+                                  ],
+                                  "children": [
+                                    {
+                                      "node": "text",
+                                      "text": "Distances between points, edges and faces, with their components along each axis."
+                                    }
+                                  ]
+                                }
+                              ]
+                            }
+                          ]
+                        },
+                        {
+                          "node": "element",
+                          "id": "pv4fn8f2",
+                          "tag": "article",
+                          "attrs": [
+                            {
+                              "name": "class",
+                              "value": "app-feature"
+                            },
+                            {
+                              "name": "data-revel-appear",
+                              "value": "fade dur=1.5 delay=0"
+                            }
+                          ],
+                          "children": [
+                            {
+                              "node": "image",
+                              "id": "h9qr9d0n",
+                              "src": "\"/media/obview/obview-exploded.png\"",
+                              "alt": "\"Obview 3D — Exploded view\"",
+                              "sizes": "\"(max-width: 809px) 100vw, (max-width: 1199px) 50vw, 33vw\"",
+                              "class": "\"app-feature-image\""
+                            },
+                            {
+                              "node": "element",
+                              "id": "75y85tox",
+                              "tag": "div",
+                              "attrs": [
+                                {
+                                  "name": "class",
+                                  "value": "app-feature-text"
+                                }
+                              ],
+                              "children": [
+                                {
+                                  "node": "element",
+                                  "id": "9875by41",
+                                  "tag": "h3",
+                                  "attrs": [
+                                    {
+                                      "name": "class",
+                                      "value": "ts-heading-3-1"
+                                    }
+                                  ],
+                                  "children": [
+                                    {
+                                      "node": "text",
+                                      "text": "Exploded view"
+                                    }
+                                  ]
+                                },
+                                {
+                                  "node": "element",
+                                  "id": "m0fvve7c",
+                                  "tag": "p",
+                                  "attrs": [
+                                    {
+                                      "name": "class",
+                                      "value": "app-feature-copy"
+                                    }
+                                  ],
+                                  "children": [
+                                    {
+                                      "node": "text",
+                                      "text": "The parts of an assembly moved apart with a single slider."
+                                    }
+                                  ]
+                                }
+                              ]
+                            }
+                          ]
+                        },
+                        {
+                          "node": "element",
+                          "id": "2slv987j",
+                          "tag": "article",
+                          "attrs": [
+                            {
+                              "name": "class",
+                              "value": "app-feature"
+                            },
+                            {
+                              "name": "data-revel-appear",
+                              "value": "fade dur=1.5 delay=0"
+                            }
+                          ],
+                          "children": [
+                            {
+                              "node": "image",
+                              "id": "c7g4tyst",
+                              "src": "\"/media/obview/obview-recent.png\"",
+                              "alt": "\"Obview 3D — Recent files\"",
+                              "sizes": "\"(max-width: 809px) 100vw, (max-width: 1199px) 50vw, 33vw\"",
+                              "class": "\"app-feature-image\""
+                            },
+                            {
+                              "node": "element",
+                              "id": "yaegzq2w",
+                              "tag": "div",
+                              "attrs": [
+                                {
+                                  "name": "class",
+                                  "value": "app-feature-text"
+                                }
+                              ],
+                              "children": [
+                                {
+                                  "node": "element",
+                                  "id": "6pirptof",
+                                  "tag": "h3",
+                                  "attrs": [
+                                    {
+                                      "name": "class",
+                                      "value": "ts-heading-3-1"
+                                    }
+                                  ],
+                                  "children": [
+                                    {
+                                      "node": "text",
+                                      "text": "Recent files"
+                                    }
+                                  ]
+                                },
+                                {
+                                  "node": "element",
+                                  "id": "65528sz3",
+                                  "tag": "p",
+                                  "attrs": [
+                                    {
+                                      "name": "class",
+                                      "value": "app-feature-copy"
+                                    }
+                                  ],
+                                  "children": [
+                                    {
+                                      "node": "text",
+                                      "text": "A home with thumbnails of the files you opened, ready to open again."
+                                    }
+                                  ]
+                                }
+                              ]
+                            }
+                          ]
+                        }
+                      ]
+                    },
+                    {
+                      "node": "element",
+                      "id": "jhbfs4bv",
+                      "tag": "div",
+                      "attrs": [
+                        {
+                          "name": "class",
+                          "value": "project-end-1"
+                        }
+                      ],
+                      "children": [
+                        {
+                          "node": "use",
+                          "id": "00vctwoa",
+                          "component": "button",
+                          "args": {
+                            "label": "\"Download\"",
+                            "link": "\"https://github.com/matv-studio/Obview-3D/releases\""
+                          },
+                          "attrs": []
+                        },
+                        {
+                          "node": "element",
+                          "id": "x78qmxlz",
+                          "tag": "a",
+                          "attrs": [
+                            {
+                              "name": "class",
+                              "value": "back-to-top-1"
+                            },
+                            {
+                              "name": "href",
+                              "value": "#top"
+                            },
+                            {
+                              "name": "aria-label",
+                              "value": "Back to top"
+                            }
+                          ],
+                          "children": [
+                            {
+                              "node": "element",
+                              "id": "w7ksqiiv",
+                              "tag": "svg",
+                              "attrs": [
+                                {
+                                  "name": "class",
+                                  "value": "icone-2"
+                                },
+                                {
+                                  "name": "data-icon",
+                                  "value": "fleche-droite"
+                                },
+                                {
+                                  "name": "viewBox",
+                                  "value": "0 0 24 24"
+                                },
+                                {
+                                  "name": "width",
+                                  "value": "24"
+                                },
+                                {
+                                  "name": "height",
+                                  "value": "24"
+                                },
+                                {
+                                  "name": "fill",
+                                  "value": "none"
+                                },
+                                {
+                                  "name": "stroke",
+                                  "value": "currentColor"
+                                },
+                                {
+                                  "name": "stroke-width",
+                                  "value": "2"
+                                },
+                                {
+                                  "name": "stroke-linecap",
+                                  "value": "round"
+                                },
+                                {
+                                  "name": "stroke-linejoin",
+                                  "value": "round"
+                                },
+                                {
+                                  "name": "aria-hidden",
+                                  "value": "true"
+                                }
+                              ],
+                              "children": [
+                                {
+                                  "node": "html",
+                                  "html": "<path d=\"M5 12h14M13 6l6 6-6 6\"/>"
+                                }
+                              ]
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "name": "Obview 3D"
     },
     {
       "id": "qdfwvvs",
@@ -9002,7 +12163,15 @@
           },
           {
             "prop": "padding",
-            "value": "24px 20px 20px 0"
+            "value": "24px 20px 20px"
+          },
+          {
+            "prop": "margin-left",
+            "value": "auto"
+          },
+          {
+            "prop": "margin-right",
+            "value": "auto"
           }
         ]
       },
@@ -17294,6 +20463,223 @@
             "value": "visible"
           }
         ]
+      },
+      {
+        "item": "rule",
+        "id": "fgh8l0ug",
+        "selector": ".app-hero",
+        "decls": [
+          {
+            "prop": "display",
+            "value": "block"
+          },
+          {
+            "prop": "width",
+            "value": "100%"
+          },
+          {
+            "prop": "height",
+            "value": "auto"
+          },
+          {
+            "prop": "border-radius",
+            "value": "12px"
+          },
+          {
+            "prop": "margin-top",
+            "value": "20px"
+          }
+        ]
+      },
+      {
+        "item": "rule",
+        "id": "5fhe5g2e",
+        "selector": ".app-hero",
+        "decls": [
+          {
+            "prop": "margin-top",
+            "value": "0"
+          }
+        ],
+        "media": "(max-width: 809px)"
+      },
+      {
+        "item": "rule",
+        "id": "z05p65wb",
+        "selector": ".app-features",
+        "decls": [
+          {
+            "prop": "display",
+            "value": "grid"
+          },
+          {
+            "prop": "grid-template-columns",
+            "value": "repeat(2, minmax(0, 1fr))"
+          },
+          {
+            "prop": "gap",
+            "value": "56px 8px"
+          },
+          {
+            "prop": "margin-top",
+            "value": "56px"
+          }
+        ]
+      },
+      {
+        "item": "rule",
+        "id": "neuhwz2g",
+        "selector": ".app-features",
+        "decls": [
+          {
+            "prop": "grid-template-columns",
+            "value": "minmax(0, 1fr)"
+          },
+          {
+            "prop": "gap",
+            "value": "48px"
+          },
+          {
+            "prop": "margin-top",
+            "value": "40px"
+          }
+        ],
+        "media": "(max-width: 1199px)"
+      },
+      {
+        "item": "rule",
+        "id": "kjmdyv3z",
+        "selector": ".app-feature",
+        "decls": [
+          {
+            "prop": "display",
+            "value": "flex"
+          },
+          {
+            "prop": "flex-direction",
+            "value": "column"
+          },
+          {
+            "prop": "gap",
+            "value": "16px"
+          },
+          {
+            "prop": "margin",
+            "value": "0"
+          }
+        ]
+      },
+      {
+        "item": "rule",
+        "id": "1a1k1cbj",
+        "selector": ".app-feature--wide",
+        "decls": [
+          {
+            "prop": "grid-column",
+            "value": "1 / -1"
+          }
+        ]
+      },
+      {
+        "item": "rule",
+        "id": "fb60uimp",
+        "selector": ".app-feature-image",
+        "decls": [
+          {
+            "prop": "display",
+            "value": "block"
+          },
+          {
+            "prop": "width",
+            "value": "100%"
+          },
+          {
+            "prop": "height",
+            "value": "auto"
+          },
+          {
+            "prop": "border-radius",
+            "value": "12px"
+          }
+        ]
+      },
+      {
+        "item": "rule",
+        "id": "732xzfdd",
+        "selector": ".app-feature-text",
+        "decls": [
+          {
+            "prop": "display",
+            "value": "flex"
+          },
+          {
+            "prop": "flex-direction",
+            "value": "column"
+          },
+          {
+            "prop": "gap",
+            "value": "8px"
+          },
+          {
+            "prop": "max-width",
+            "value": "560px"
+          },
+          {
+            "prop": "padding-right",
+            "value": "20px"
+          }
+        ]
+      },
+      {
+        "item": "rule",
+        "id": "3bniefkl",
+        "selector": ".app-feature-text",
+        "decls": [
+          {
+            "prop": "padding-right",
+            "value": "0"
+          }
+        ],
+        "media": "(max-width: 809px)"
+      },
+      {
+        "item": "rule",
+        "id": "yq36jqq5",
+        "selector": ".app-feature-copy",
+        "decls": [
+          {
+            "prop": "font-size",
+            "value": "var(--text-16)"
+          },
+          {
+            "prop": "line-height",
+            "value": "1.4"
+          },
+          {
+            "prop": "letter-spacing",
+            "value": "-0.03em"
+          },
+          {
+            "prop": "color",
+            "value": "var(--muted)"
+          },
+          {
+            "prop": "text-wrap",
+            "value": "pretty"
+          }
+        ]
+      },
+      {
+        "item": "rule",
+        "id": "h4zu9tr6",
+        "selector": ".app-feature-copy",
+        "decls": [
+          {
+            "prop": "font-size",
+            "value": "15px"
+          }
+        ],
+        "media": "(max-width: 809px)"
       }
     ]
   },
