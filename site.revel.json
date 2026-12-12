@@ -428,7 +428,13 @@
                               "alt": "\"Portrait of Matthis Verniory\"",
                               "class": "\"profile-avatar\"",
                               "loading": "\"eager\"",
-                              "widths": "\"112\""
+                              "widths": "\"112\"",
+                              "attrs": [
+                                {
+                                  "name": "data-revel-on",
+                                  "value": "click zoom:zoom:one:caption+count:0b0b0c@92 self"
+                                }
+                              ]
                             },
                             {
                               "node": "element",
@@ -5583,6 +5589,73 @@
         }
       ],
       "name": "Cleis — Privacy policy"
+    },
+    {
+      "id": "qdfwvvs",
+      "path": "/qdfwvvs/",
+      "layout": "base",
+      "props": {
+        "seo": {
+          "title": "qdfwvvs"
+        }
+      },
+      "body": [
+        {
+          "node": "element",
+          "id": "i9zhfuk2",
+          "tag": "section",
+          "attrs": [
+            {
+              "name": "class",
+              "value": "section"
+            }
+          ],
+          "children": [
+            {
+              "node": "element",
+              "id": "fnmotyw6",
+              "tag": "h1",
+              "children": [
+                {
+                  "node": "text",
+                  "text": "qdfwvvs"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "node": "element",
+          "id": "r8t4b0nf",
+          "tag": "section",
+          "attrs": [
+            {
+              "name": "class",
+              "value": "section"
+            }
+          ]
+        },
+        {
+          "node": "element",
+          "id": "srky1rut",
+          "tag": "section",
+          "attrs": [
+            {
+              "name": "class",
+              "value": "section"
+            }
+          ],
+          "children": [
+            {
+              "node": "image",
+              "id": "zs7gt7kg",
+              "src": "\"\"",
+              "alt": "\"\""
+            }
+          ]
+        }
+      ],
+      "name": "qdfwvvs"
     }
   ],
   "layouts": [
@@ -17208,6 +17281,17 @@
           {
             "prop": "padding-left",
             "value": "18px"
+          }
+        ]
+      },
+      {
+        "item": "rule",
+        "id": "bceccprl",
+        "selector": ".image",
+        "decls": [
+          {
+            "prop": "overflow",
+            "value": "visible"
           }
         ]
       }
