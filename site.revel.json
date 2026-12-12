@@ -495,6 +495,26 @@
               "children": [
                 {
                   "node": "element",
+                  "id": "26wdzudf",
+                  "tag": "span",
+                  "attrs": [
+                    {
+                      "name": "class",
+                      "value": "column-top"
+                    },
+                    {
+                      "name": "id",
+                      "value": "top"
+                    },
+                    {
+                      "name": "aria-hidden",
+                      "value": "true"
+                    }
+                  ],
+                  "children": []
+                },
+                {
+                  "node": "element",
                   "id": "eh6lgmrh",
                   "tag": "div",
                   "attrs": [
@@ -544,10 +564,6 @@
                         {
                           "name": "class",
                           "value": "profile"
-                        },
-                        {
-                          "name": "id",
-                          "value": "top"
                         },
                         {
                           "name": "data-revel-appear",
@@ -774,7 +790,8 @@
                                   "node": "text",
                                   "text": "Available for work."
                                 }
-                              ]
+                              ],
+                              "attrs": []
                             }
                           ]
                         },
@@ -3453,6 +3470,97 @@
                       ]
                     }
                   ]
+                },
+                {
+                  "node": "element",
+                  "id": "7oz4k4cg",
+                  "tag": "div",
+                  "attrs": [
+                    {
+                      "name": "class",
+                      "value": "to-top-dock to-top-dock--gutter to-top-dock--phone"
+                    }
+                  ],
+                  "children": [
+                    {
+                      "node": "element",
+                      "id": "xjr9reg7",
+                      "tag": "a",
+                      "attrs": [
+                        {
+                          "name": "class",
+                          "value": "to-top"
+                        },
+                        {
+                          "name": "href",
+                          "value": "#top"
+                        },
+                        {
+                          "name": "aria-label",
+                          "value": "Back to top"
+                        }
+                      ],
+                      "children": [
+                        {
+                          "node": "element",
+                          "id": "7tcznqr6",
+                          "tag": "svg",
+                          "attrs": [
+                            {
+                              "name": "class",
+                              "value": "to-top-icon"
+                            },
+                            {
+                              "name": "data-icon",
+                              "value": "fleche-droite"
+                            },
+                            {
+                              "name": "viewBox",
+                              "value": "0 0 24 24"
+                            },
+                            {
+                              "name": "width",
+                              "value": "24"
+                            },
+                            {
+                              "name": "height",
+                              "value": "24"
+                            },
+                            {
+                              "name": "fill",
+                              "value": "none"
+                            },
+                            {
+                              "name": "stroke",
+                              "value": "currentColor"
+                            },
+                            {
+                              "name": "stroke-width",
+                              "value": "2"
+                            },
+                            {
+                              "name": "stroke-linecap",
+                              "value": "round"
+                            },
+                            {
+                              "name": "stroke-linejoin",
+                              "value": "round"
+                            },
+                            {
+                              "name": "aria-hidden",
+                              "value": "true"
+                            }
+                          ],
+                          "children": [
+                            {
+                              "node": "html",
+                              "html": "<path d=\"M5 12h14M13 6l6 6-6 6\"/>"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
                 }
               ]
             },
@@ -3471,6 +3579,26 @@
                 }
               ],
               "children": [
+                {
+                  "node": "element",
+                  "id": "9joqvjez",
+                  "tag": "span",
+                  "attrs": [
+                    {
+                      "name": "class",
+                      "value": "column-top"
+                    },
+                    {
+                      "name": "id",
+                      "value": "media-top"
+                    },
+                    {
+                      "name": "aria-hidden",
+                      "value": "true"
+                    }
+                  ],
+                  "children": []
+                },
                 {
                   "node": "element",
                   "id": "dl87zy3r",
@@ -3542,6 +3670,97 @@
                             {
                               "name": "data-revel-appear",
                               "value": "fade dur=1.5 delay=0"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "node": "element",
+                  "id": "v7m1rtkx",
+                  "tag": "div",
+                  "attrs": [
+                    {
+                      "name": "class",
+                      "value": "to-top-dock to-top-dock--desktop"
+                    }
+                  ],
+                  "children": [
+                    {
+                      "node": "element",
+                      "id": "kn0fig94",
+                      "tag": "a",
+                      "attrs": [
+                        {
+                          "name": "class",
+                          "value": "to-top"
+                        },
+                        {
+                          "name": "href",
+                          "value": "#media-top"
+                        },
+                        {
+                          "name": "aria-label",
+                          "value": "Back to top"
+                        }
+                      ],
+                      "children": [
+                        {
+                          "node": "element",
+                          "id": "cdgki37a",
+                          "tag": "svg",
+                          "attrs": [
+                            {
+                              "name": "class",
+                              "value": "to-top-icon"
+                            },
+                            {
+                              "name": "data-icon",
+                              "value": "fleche-droite"
+                            },
+                            {
+                              "name": "viewBox",
+                              "value": "0 0 24 24"
+                            },
+                            {
+                              "name": "width",
+                              "value": "24"
+                            },
+                            {
+                              "name": "height",
+                              "value": "24"
+                            },
+                            {
+                              "name": "fill",
+                              "value": "none"
+                            },
+                            {
+                              "name": "stroke",
+                              "value": "currentColor"
+                            },
+                            {
+                              "name": "stroke-width",
+                              "value": "2"
+                            },
+                            {
+                              "name": "stroke-linecap",
+                              "value": "round"
+                            },
+                            {
+                              "name": "stroke-linejoin",
+                              "value": "round"
+                            },
+                            {
+                              "name": "aria-hidden",
+                              "value": "true"
+                            }
+                          ],
+                          "children": [
+                            {
+                              "node": "html",
+                              "html": "<path d=\"M5 12h14M13 6l6 6-6 6\"/>"
                             }
                           ]
                         }
@@ -3830,6 +4049,26 @@
               "children": [
                 {
                   "node": "element",
+                  "id": "2gkxdifq",
+                  "tag": "span",
+                  "attrs": [
+                    {
+                      "name": "class",
+                      "value": "column-top"
+                    },
+                    {
+                      "name": "id",
+                      "value": "top"
+                    },
+                    {
+                      "name": "aria-hidden",
+                      "value": "true"
+                    }
+                  ],
+                  "children": []
+                },
+                {
+                  "node": "element",
                   "id": "np7e8rmd",
                   "tag": "div",
                   "attrs": [
@@ -3862,6 +4101,105 @@
                 },
                 {
                   "node": "element",
+                  "id": "juga2sgj",
+                  "tag": "div",
+                  "attrs": [
+                    {
+                      "name": "class",
+                      "value": "back-dock"
+                    }
+                  ],
+                  "children": [
+                    {
+                      "node": "element",
+                      "id": "q24hrj7l",
+                      "tag": "a",
+                      "attrs": [
+                        {
+                          "name": "class",
+                          "value": "back-link-3 ts-body-1"
+                        },
+                        {
+                          "name": "href",
+                          "value": "/"
+                        }
+                      ],
+                      "children": [
+                        {
+                          "node": "element",
+                          "id": "v8azs2gc",
+                          "tag": "svg",
+                          "attrs": [
+                            {
+                              "name": "class",
+                              "value": "icone-5"
+                            },
+                            {
+                              "name": "data-icon",
+                              "value": "fleche-gauche"
+                            },
+                            {
+                              "name": "viewBox",
+                              "value": "0 0 24 24"
+                            },
+                            {
+                              "name": "width",
+                              "value": "24"
+                            },
+                            {
+                              "name": "height",
+                              "value": "24"
+                            },
+                            {
+                              "name": "fill",
+                              "value": "none"
+                            },
+                            {
+                              "name": "stroke",
+                              "value": "currentColor"
+                            },
+                            {
+                              "name": "stroke-width",
+                              "value": "2"
+                            },
+                            {
+                              "name": "stroke-linecap",
+                              "value": "round"
+                            },
+                            {
+                              "name": "stroke-linejoin",
+                              "value": "round"
+                            },
+                            {
+                              "name": "aria-hidden",
+                              "value": "true"
+                            }
+                          ],
+                          "children": [
+                            {
+                              "node": "html",
+                              "html": "<path d=\"M19 12H5M11 6l-6 6 6 6\"/>"
+                            }
+                          ]
+                        },
+                        {
+                          "node": "element",
+                          "id": "ou37r11m",
+                          "tag": "span",
+                          "children": [
+                            {
+                              "node": "text",
+                              "text": "Back"
+                            }
+                          ],
+                          "attrs": []
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "node": "element",
                   "id": "m4uhzthq",
                   "tag": "div",
                   "attrs": [
@@ -3881,100 +4219,11 @@
                           "value": "project-intro-3"
                         },
                         {
-                          "name": "id",
-                          "value": "top"
-                        },
-                        {
                           "name": "data-revel-appear",
                           "value": "fade dur=1.2 delay=0"
                         }
                       ],
                       "children": [
-                        {
-                          "node": "element",
-                          "id": "q24hrj7l",
-                          "tag": "a",
-                          "attrs": [
-                            {
-                              "name": "class",
-                              "value": "back-link-3 ts-body-1"
-                            },
-                            {
-                              "name": "href",
-                              "value": "/"
-                            }
-                          ],
-                          "children": [
-                            {
-                              "node": "element",
-                              "id": "v8azs2gc",
-                              "tag": "svg",
-                              "attrs": [
-                                {
-                                  "name": "class",
-                                  "value": "icone-5"
-                                },
-                                {
-                                  "name": "data-icon",
-                                  "value": "fleche-gauche"
-                                },
-                                {
-                                  "name": "viewBox",
-                                  "value": "0 0 24 24"
-                                },
-                                {
-                                  "name": "width",
-                                  "value": "24"
-                                },
-                                {
-                                  "name": "height",
-                                  "value": "24"
-                                },
-                                {
-                                  "name": "fill",
-                                  "value": "none"
-                                },
-                                {
-                                  "name": "stroke",
-                                  "value": "currentColor"
-                                },
-                                {
-                                  "name": "stroke-width",
-                                  "value": "2"
-                                },
-                                {
-                                  "name": "stroke-linecap",
-                                  "value": "round"
-                                },
-                                {
-                                  "name": "stroke-linejoin",
-                                  "value": "round"
-                                },
-                                {
-                                  "name": "aria-hidden",
-                                  "value": "true"
-                                }
-                              ],
-                              "children": [
-                                {
-                                  "node": "html",
-                                  "html": "<path d=\"M19 12H5M11 6l-6 6 6 6\"/>"
-                                }
-                              ]
-                            },
-                            {
-                              "node": "element",
-                              "id": "ou37r11m",
-                              "tag": "span",
-                              "children": [
-                                {
-                                  "node": "text",
-                                  "text": "Back"
-                                }
-                              ]
-                            }
-                          ]
-                        },
                         {
                           "node": "element",
                           "id": "rnhd0hc8",
@@ -4146,6 +4395,97 @@
                       "component": "contact"
                     }
                   ]
+                },
+                {
+                  "node": "element",
+                  "id": "bzv99voz",
+                  "tag": "div",
+                  "attrs": [
+                    {
+                      "name": "class",
+                      "value": "to-top-dock to-top-dock--gutter to-top-dock--phone"
+                    }
+                  ],
+                  "children": [
+                    {
+                      "node": "element",
+                      "id": "cneleykd",
+                      "tag": "a",
+                      "attrs": [
+                        {
+                          "name": "class",
+                          "value": "to-top"
+                        },
+                        {
+                          "name": "href",
+                          "value": "#top"
+                        },
+                        {
+                          "name": "aria-label",
+                          "value": "Back to top"
+                        }
+                      ],
+                      "children": [
+                        {
+                          "node": "element",
+                          "id": "xk4m0p2l",
+                          "tag": "svg",
+                          "attrs": [
+                            {
+                              "name": "class",
+                              "value": "to-top-icon"
+                            },
+                            {
+                              "name": "data-icon",
+                              "value": "fleche-droite"
+                            },
+                            {
+                              "name": "viewBox",
+                              "value": "0 0 24 24"
+                            },
+                            {
+                              "name": "width",
+                              "value": "24"
+                            },
+                            {
+                              "name": "height",
+                              "value": "24"
+                            },
+                            {
+                              "name": "fill",
+                              "value": "none"
+                            },
+                            {
+                              "name": "stroke",
+                              "value": "currentColor"
+                            },
+                            {
+                              "name": "stroke-width",
+                              "value": "2"
+                            },
+                            {
+                              "name": "stroke-linecap",
+                              "value": "round"
+                            },
+                            {
+                              "name": "stroke-linejoin",
+                              "value": "round"
+                            },
+                            {
+                              "name": "aria-hidden",
+                              "value": "true"
+                            }
+                          ],
+                          "children": [
+                            {
+                              "node": "html",
+                              "html": "<path d=\"M5 12h14M13 6l6 6-6 6\"/>"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
                 }
               ]
             },
@@ -4164,6 +4504,26 @@
                 }
               ],
               "children": [
+                {
+                  "node": "element",
+                  "id": "o1ynqosf",
+                  "tag": "span",
+                  "attrs": [
+                    {
+                      "name": "class",
+                      "value": "column-top"
+                    },
+                    {
+                      "name": "id",
+                      "value": "media-top"
+                    },
+                    {
+                      "name": "aria-hidden",
+                      "value": "true"
+                    }
+                  ],
+                  "children": []
+                },
                 {
                   "node": "element",
                   "id": "whgmh9gd",
@@ -4395,82 +4755,95 @@
                             "label": "\"Start a Project\"",
                             "link": "\"/#contact\""
                           }
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "node": "element",
+                  "id": "4ztpsvub",
+                  "tag": "div",
+                  "attrs": [
+                    {
+                      "name": "class",
+                      "value": "to-top-dock to-top-dock--desktop"
+                    }
+                  ],
+                  "children": [
+                    {
+                      "node": "element",
+                      "id": "ltbjcvf7",
+                      "tag": "a",
+                      "attrs": [
+                        {
+                          "name": "class",
+                          "value": "to-top"
                         },
                         {
+                          "name": "href",
+                          "value": "#media-top"
+                        },
+                        {
+                          "name": "aria-label",
+                          "value": "Back to top"
+                        }
+                      ],
+                      "children": [
+                        {
                           "node": "element",
-                          "id": "d5xlaj3x",
-                          "tag": "a",
+                          "id": "p6fwftp8",
+                          "tag": "svg",
                           "attrs": [
                             {
                               "name": "class",
-                              "value": "back-to-top-3"
+                              "value": "to-top-icon"
                             },
                             {
-                              "name": "href",
-                              "value": "#top"
+                              "name": "data-icon",
+                              "value": "fleche-droite"
                             },
                             {
-                              "name": "aria-label",
-                              "value": "Back to top"
+                              "name": "viewBox",
+                              "value": "0 0 24 24"
+                            },
+                            {
+                              "name": "width",
+                              "value": "24"
+                            },
+                            {
+                              "name": "height",
+                              "value": "24"
+                            },
+                            {
+                              "name": "fill",
+                              "value": "none"
+                            },
+                            {
+                              "name": "stroke",
+                              "value": "currentColor"
+                            },
+                            {
+                              "name": "stroke-width",
+                              "value": "2"
+                            },
+                            {
+                              "name": "stroke-linecap",
+                              "value": "round"
+                            },
+                            {
+                              "name": "stroke-linejoin",
+                              "value": "round"
+                            },
+                            {
+                              "name": "aria-hidden",
+                              "value": "true"
                             }
                           ],
                           "children": [
                             {
-                              "node": "element",
-                              "id": "ecwdir1o",
-                              "tag": "svg",
-                              "attrs": [
-                                {
-                                  "name": "class",
-                                  "value": "icone-6"
-                                },
-                                {
-                                  "name": "data-icon",
-                                  "value": "fleche-droite"
-                                },
-                                {
-                                  "name": "viewBox",
-                                  "value": "0 0 24 24"
-                                },
-                                {
-                                  "name": "width",
-                                  "value": "24"
-                                },
-                                {
-                                  "name": "height",
-                                  "value": "24"
-                                },
-                                {
-                                  "name": "fill",
-                                  "value": "none"
-                                },
-                                {
-                                  "name": "stroke",
-                                  "value": "currentColor"
-                                },
-                                {
-                                  "name": "stroke-width",
-                                  "value": "2"
-                                },
-                                {
-                                  "name": "stroke-linecap",
-                                  "value": "round"
-                                },
-                                {
-                                  "name": "stroke-linejoin",
-                                  "value": "round"
-                                },
-                                {
-                                  "name": "aria-hidden",
-                                  "value": "true"
-                                }
-                              ],
-                              "children": [
-                                {
-                                  "node": "html",
-                                  "html": "<path d=\"M5 12h14M13 6l6 6-6 6\"/>"
-                                }
-                              ]
+                              "node": "html",
+                              "html": "<path d=\"M5 12h14M13 6l6 6-6 6\"/>"
                             }
                           ]
                         }
@@ -4579,6 +4952,26 @@
               "children": [
                 {
                   "node": "element",
+                  "id": "wawbora5",
+                  "tag": "span",
+                  "attrs": [
+                    {
+                      "name": "class",
+                      "value": "column-top"
+                    },
+                    {
+                      "name": "id",
+                      "value": "top"
+                    },
+                    {
+                      "name": "aria-hidden",
+                      "value": "true"
+                    }
+                  ],
+                  "children": []
+                },
+                {
+                  "node": "element",
                   "id": "x6hzea27",
                   "tag": "div",
                   "attrs": [
@@ -4611,6 +5004,105 @@
                 },
                 {
                   "node": "element",
+                  "id": "lq3hsq8d",
+                  "tag": "div",
+                  "attrs": [
+                    {
+                      "name": "class",
+                      "value": "back-dock"
+                    }
+                  ],
+                  "children": [
+                    {
+                      "node": "element",
+                      "id": "djtt0flr",
+                      "tag": "a",
+                      "attrs": [
+                        {
+                          "name": "class",
+                          "value": "back-link-1 ts-body-1"
+                        },
+                        {
+                          "name": "href",
+                          "value": "/"
+                        }
+                      ],
+                      "children": [
+                        {
+                          "node": "element",
+                          "id": "6cfd4zca",
+                          "tag": "svg",
+                          "attrs": [
+                            {
+                              "name": "class",
+                              "value": "icone-1"
+                            },
+                            {
+                              "name": "data-icon",
+                              "value": "fleche-gauche"
+                            },
+                            {
+                              "name": "viewBox",
+                              "value": "0 0 24 24"
+                            },
+                            {
+                              "name": "width",
+                              "value": "24"
+                            },
+                            {
+                              "name": "height",
+                              "value": "24"
+                            },
+                            {
+                              "name": "fill",
+                              "value": "none"
+                            },
+                            {
+                              "name": "stroke",
+                              "value": "currentColor"
+                            },
+                            {
+                              "name": "stroke-width",
+                              "value": "2"
+                            },
+                            {
+                              "name": "stroke-linecap",
+                              "value": "round"
+                            },
+                            {
+                              "name": "stroke-linejoin",
+                              "value": "round"
+                            },
+                            {
+                              "name": "aria-hidden",
+                              "value": "true"
+                            }
+                          ],
+                          "children": [
+                            {
+                              "node": "html",
+                              "html": "<path d=\"M19 12H5M11 6l-6 6 6 6\"/>"
+                            }
+                          ]
+                        },
+                        {
+                          "node": "element",
+                          "id": "s63w8t5w",
+                          "tag": "span",
+                          "children": [
+                            {
+                              "node": "text",
+                              "text": "Back"
+                            }
+                          ],
+                          "attrs": []
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "node": "element",
                   "id": "0t6bpegq",
                   "tag": "div",
                   "attrs": [
@@ -4630,100 +5122,11 @@
                           "value": "project-intro-1"
                         },
                         {
-                          "name": "id",
-                          "value": "top"
-                        },
-                        {
                           "name": "data-revel-appear",
                           "value": "fade dur=1.2 delay=0"
                         }
                       ],
                       "children": [
-                        {
-                          "node": "element",
-                          "id": "djtt0flr",
-                          "tag": "a",
-                          "attrs": [
-                            {
-                              "name": "class",
-                              "value": "back-link-1 ts-body-1"
-                            },
-                            {
-                              "name": "href",
-                              "value": "/"
-                            }
-                          ],
-                          "children": [
-                            {
-                              "node": "element",
-                              "id": "6cfd4zca",
-                              "tag": "svg",
-                              "attrs": [
-                                {
-                                  "name": "class",
-                                  "value": "icone-1"
-                                },
-                                {
-                                  "name": "data-icon",
-                                  "value": "fleche-gauche"
-                                },
-                                {
-                                  "name": "viewBox",
-                                  "value": "0 0 24 24"
-                                },
-                                {
-                                  "name": "width",
-                                  "value": "24"
-                                },
-                                {
-                                  "name": "height",
-                                  "value": "24"
-                                },
-                                {
-                                  "name": "fill",
-                                  "value": "none"
-                                },
-                                {
-                                  "name": "stroke",
-                                  "value": "currentColor"
-                                },
-                                {
-                                  "name": "stroke-width",
-                                  "value": "2"
-                                },
-                                {
-                                  "name": "stroke-linecap",
-                                  "value": "round"
-                                },
-                                {
-                                  "name": "stroke-linejoin",
-                                  "value": "round"
-                                },
-                                {
-                                  "name": "aria-hidden",
-                                  "value": "true"
-                                }
-                              ],
-                              "children": [
-                                {
-                                  "node": "html",
-                                  "html": "<path d=\"M19 12H5M11 6l-6 6 6 6\"/>"
-                                }
-                              ]
-                            },
-                            {
-                              "node": "element",
-                              "id": "s63w8t5w",
-                              "tag": "span",
-                              "children": [
-                                {
-                                  "node": "text",
-                                  "text": "Back"
-                                }
-                              ]
-                            }
-                          ]
-                        },
                         {
                           "node": "element",
                           "id": "e4cei8tg",
@@ -4900,6 +5303,97 @@
                       "component": "contact"
                     }
                   ]
+                },
+                {
+                  "node": "element",
+                  "id": "9s6tj5is",
+                  "tag": "div",
+                  "attrs": [
+                    {
+                      "name": "class",
+                      "value": "to-top-dock to-top-dock--gutter to-top-dock--phone"
+                    }
+                  ],
+                  "children": [
+                    {
+                      "node": "element",
+                      "id": "ibr17ul8",
+                      "tag": "a",
+                      "attrs": [
+                        {
+                          "name": "class",
+                          "value": "to-top"
+                        },
+                        {
+                          "name": "href",
+                          "value": "#top"
+                        },
+                        {
+                          "name": "aria-label",
+                          "value": "Back to top"
+                        }
+                      ],
+                      "children": [
+                        {
+                          "node": "element",
+                          "id": "okbpoq6v",
+                          "tag": "svg",
+                          "attrs": [
+                            {
+                              "name": "class",
+                              "value": "to-top-icon"
+                            },
+                            {
+                              "name": "data-icon",
+                              "value": "fleche-droite"
+                            },
+                            {
+                              "name": "viewBox",
+                              "value": "0 0 24 24"
+                            },
+                            {
+                              "name": "width",
+                              "value": "24"
+                            },
+                            {
+                              "name": "height",
+                              "value": "24"
+                            },
+                            {
+                              "name": "fill",
+                              "value": "none"
+                            },
+                            {
+                              "name": "stroke",
+                              "value": "currentColor"
+                            },
+                            {
+                              "name": "stroke-width",
+                              "value": "2"
+                            },
+                            {
+                              "name": "stroke-linecap",
+                              "value": "round"
+                            },
+                            {
+                              "name": "stroke-linejoin",
+                              "value": "round"
+                            },
+                            {
+                              "name": "aria-hidden",
+                              "value": "true"
+                            }
+                          ],
+                          "children": [
+                            {
+                              "node": "html",
+                              "html": "<path d=\"M5 12h14M13 6l6 6-6 6\"/>"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
                 }
               ]
             },
@@ -4918,6 +5412,26 @@
                 }
               ],
               "children": [
+                {
+                  "node": "element",
+                  "id": "m95p04en",
+                  "tag": "span",
+                  "attrs": [
+                    {
+                      "name": "class",
+                      "value": "column-top"
+                    },
+                    {
+                      "name": "id",
+                      "value": "media-top"
+                    },
+                    {
+                      "name": "aria-hidden",
+                      "value": "true"
+                    }
+                  ],
+                  "children": []
+                },
                 {
                   "node": "element",
                   "id": "mtge5qg7",
@@ -5234,82 +5748,95 @@
                             "link": "download"
                           },
                           "attrs": []
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "node": "element",
+                  "id": "vvbscqdu",
+                  "tag": "div",
+                  "attrs": [
+                    {
+                      "name": "class",
+                      "value": "to-top-dock to-top-dock--desktop"
+                    }
+                  ],
+                  "children": [
+                    {
+                      "node": "element",
+                      "id": "qhpevwmc",
+                      "tag": "a",
+                      "attrs": [
+                        {
+                          "name": "class",
+                          "value": "to-top"
                         },
                         {
+                          "name": "href",
+                          "value": "#media-top"
+                        },
+                        {
+                          "name": "aria-label",
+                          "value": "Back to top"
+                        }
+                      ],
+                      "children": [
+                        {
                           "node": "element",
-                          "id": "mwiujfja",
-                          "tag": "a",
+                          "id": "kxmrajik",
+                          "tag": "svg",
                           "attrs": [
                             {
                               "name": "class",
-                              "value": "back-to-top-1"
+                              "value": "to-top-icon"
                             },
                             {
-                              "name": "href",
-                              "value": "#top"
+                              "name": "data-icon",
+                              "value": "fleche-droite"
                             },
                             {
-                              "name": "aria-label",
-                              "value": "Back to top"
+                              "name": "viewBox",
+                              "value": "0 0 24 24"
+                            },
+                            {
+                              "name": "width",
+                              "value": "24"
+                            },
+                            {
+                              "name": "height",
+                              "value": "24"
+                            },
+                            {
+                              "name": "fill",
+                              "value": "none"
+                            },
+                            {
+                              "name": "stroke",
+                              "value": "currentColor"
+                            },
+                            {
+                              "name": "stroke-width",
+                              "value": "2"
+                            },
+                            {
+                              "name": "stroke-linecap",
+                              "value": "round"
+                            },
+                            {
+                              "name": "stroke-linejoin",
+                              "value": "round"
+                            },
+                            {
+                              "name": "aria-hidden",
+                              "value": "true"
                             }
                           ],
                           "children": [
                             {
-                              "node": "element",
-                              "id": "bhnioeht",
-                              "tag": "svg",
-                              "attrs": [
-                                {
-                                  "name": "class",
-                                  "value": "icone-2"
-                                },
-                                {
-                                  "name": "data-icon",
-                                  "value": "fleche-droite"
-                                },
-                                {
-                                  "name": "viewBox",
-                                  "value": "0 0 24 24"
-                                },
-                                {
-                                  "name": "width",
-                                  "value": "24"
-                                },
-                                {
-                                  "name": "height",
-                                  "value": "24"
-                                },
-                                {
-                                  "name": "fill",
-                                  "value": "none"
-                                },
-                                {
-                                  "name": "stroke",
-                                  "value": "currentColor"
-                                },
-                                {
-                                  "name": "stroke-width",
-                                  "value": "2"
-                                },
-                                {
-                                  "name": "stroke-linecap",
-                                  "value": "round"
-                                },
-                                {
-                                  "name": "stroke-linejoin",
-                                  "value": "round"
-                                },
-                                {
-                                  "name": "aria-hidden",
-                                  "value": "true"
-                                }
-                              ],
-                              "children": [
-                                {
-                                  "node": "html",
-                                  "html": "<path d=\"M5 12h14M13 6l6 6-6 6\"/>"
-                                }
-                              ]
+                              "node": "html",
+                              "html": "<path d=\"M5 12h14M13 6l6 6-6 6\"/>"
                             }
                           ]
                         }
@@ -5418,6 +5945,26 @@
               "children": [
                 {
                   "node": "element",
+                  "id": "mquwwfkx",
+                  "tag": "span",
+                  "attrs": [
+                    {
+                      "name": "class",
+                      "value": "column-top"
+                    },
+                    {
+                      "name": "id",
+                      "value": "top"
+                    },
+                    {
+                      "name": "aria-hidden",
+                      "value": "true"
+                    }
+                  ],
+                  "children": []
+                },
+                {
+                  "node": "element",
                   "id": "z2limcny",
                   "tag": "div",
                   "attrs": [
@@ -5450,6 +5997,105 @@
                 },
                 {
                   "node": "element",
+                  "id": "esaxnpdb",
+                  "tag": "div",
+                  "attrs": [
+                    {
+                      "name": "class",
+                      "value": "back-dock"
+                    }
+                  ],
+                  "children": [
+                    {
+                      "node": "element",
+                      "id": "xkvx2d32",
+                      "tag": "a",
+                      "attrs": [
+                        {
+                          "name": "class",
+                          "value": "back-link-2 ts-body-1"
+                        },
+                        {
+                          "name": "href",
+                          "value": "{{ app_link }}"
+                        }
+                      ],
+                      "children": [
+                        {
+                          "node": "element",
+                          "id": "tzi3zjjx",
+                          "tag": "svg",
+                          "attrs": [
+                            {
+                              "name": "class",
+                              "value": "icone-3"
+                            },
+                            {
+                              "name": "data-icon",
+                              "value": "fleche-gauche"
+                            },
+                            {
+                              "name": "viewBox",
+                              "value": "0 0 24 24"
+                            },
+                            {
+                              "name": "width",
+                              "value": "24"
+                            },
+                            {
+                              "name": "height",
+                              "value": "24"
+                            },
+                            {
+                              "name": "fill",
+                              "value": "none"
+                            },
+                            {
+                              "name": "stroke",
+                              "value": "currentColor"
+                            },
+                            {
+                              "name": "stroke-width",
+                              "value": "2"
+                            },
+                            {
+                              "name": "stroke-linecap",
+                              "value": "round"
+                            },
+                            {
+                              "name": "stroke-linejoin",
+                              "value": "round"
+                            },
+                            {
+                              "name": "aria-hidden",
+                              "value": "true"
+                            }
+                          ],
+                          "children": [
+                            {
+                              "node": "html",
+                              "html": "<path d=\"M19 12H5M11 6l-6 6 6 6\"/>"
+                            }
+                          ]
+                        },
+                        {
+                          "node": "element",
+                          "id": "1l3cd63y",
+                          "tag": "span",
+                          "children": [
+                            {
+                              "node": "out",
+                              "expr": "app_name"
+                            }
+                          ],
+                          "attrs": []
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "node": "element",
                   "id": "hay3r88m",
                   "tag": "div",
                   "attrs": [
@@ -5469,100 +6115,11 @@
                           "value": "project-intro-2"
                         },
                         {
-                          "name": "id",
-                          "value": "top"
-                        },
-                        {
                           "name": "data-revel-appear",
                           "value": "fade dur=1.2 delay=0"
                         }
                       ],
                       "children": [
-                        {
-                          "node": "element",
-                          "id": "xkvx2d32",
-                          "tag": "a",
-                          "attrs": [
-                            {
-                              "name": "class",
-                              "value": "back-link-2 ts-body-1"
-                            },
-                            {
-                              "name": "href",
-                              "value": "{{ app_link }}"
-                            }
-                          ],
-                          "children": [
-                            {
-                              "node": "element",
-                              "id": "tzi3zjjx",
-                              "tag": "svg",
-                              "attrs": [
-                                {
-                                  "name": "class",
-                                  "value": "icone-3"
-                                },
-                                {
-                                  "name": "data-icon",
-                                  "value": "fleche-gauche"
-                                },
-                                {
-                                  "name": "viewBox",
-                                  "value": "0 0 24 24"
-                                },
-                                {
-                                  "name": "width",
-                                  "value": "24"
-                                },
-                                {
-                                  "name": "height",
-                                  "value": "24"
-                                },
-                                {
-                                  "name": "fill",
-                                  "value": "none"
-                                },
-                                {
-                                  "name": "stroke",
-                                  "value": "currentColor"
-                                },
-                                {
-                                  "name": "stroke-width",
-                                  "value": "2"
-                                },
-                                {
-                                  "name": "stroke-linecap",
-                                  "value": "round"
-                                },
-                                {
-                                  "name": "stroke-linejoin",
-                                  "value": "round"
-                                },
-                                {
-                                  "name": "aria-hidden",
-                                  "value": "true"
-                                }
-                              ],
-                              "children": [
-                                {
-                                  "node": "html",
-                                  "html": "<path d=\"M19 12H5M11 6l-6 6 6 6\"/>"
-                                }
-                              ]
-                            },
-                            {
-                              "node": "element",
-                              "id": "1l3cd63y",
-                              "tag": "span",
-                              "children": [
-                                {
-                                  "node": "out",
-                                  "expr": "app_name"
-                                }
-                              ]
-                            }
-                          ]
-                        },
                         {
                           "node": "element",
                           "id": "e6jmlnbd",
@@ -5657,6 +6214,97 @@
                       "component": "contact"
                     }
                   ]
+                },
+                {
+                  "node": "element",
+                  "id": "zbac2y1p",
+                  "tag": "div",
+                  "attrs": [
+                    {
+                      "name": "class",
+                      "value": "to-top-dock to-top-dock--gutter to-top-dock--phone"
+                    }
+                  ],
+                  "children": [
+                    {
+                      "node": "element",
+                      "id": "y9omrdo8",
+                      "tag": "a",
+                      "attrs": [
+                        {
+                          "name": "class",
+                          "value": "to-top"
+                        },
+                        {
+                          "name": "href",
+                          "value": "#top"
+                        },
+                        {
+                          "name": "aria-label",
+                          "value": "Back to top"
+                        }
+                      ],
+                      "children": [
+                        {
+                          "node": "element",
+                          "id": "60nylupr",
+                          "tag": "svg",
+                          "attrs": [
+                            {
+                              "name": "class",
+                              "value": "to-top-icon"
+                            },
+                            {
+                              "name": "data-icon",
+                              "value": "fleche-droite"
+                            },
+                            {
+                              "name": "viewBox",
+                              "value": "0 0 24 24"
+                            },
+                            {
+                              "name": "width",
+                              "value": "24"
+                            },
+                            {
+                              "name": "height",
+                              "value": "24"
+                            },
+                            {
+                              "name": "fill",
+                              "value": "none"
+                            },
+                            {
+                              "name": "stroke",
+                              "value": "currentColor"
+                            },
+                            {
+                              "name": "stroke-width",
+                              "value": "2"
+                            },
+                            {
+                              "name": "stroke-linecap",
+                              "value": "round"
+                            },
+                            {
+                              "name": "stroke-linejoin",
+                              "value": "round"
+                            },
+                            {
+                              "name": "aria-hidden",
+                              "value": "true"
+                            }
+                          ],
+                          "children": [
+                            {
+                              "node": "html",
+                              "html": "<path d=\"M5 12h14M13 6l6 6-6 6\"/>"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
                 }
               ]
             },
@@ -5675,6 +6323,26 @@
                 }
               ],
               "children": [
+                {
+                  "node": "element",
+                  "id": "ytnz2wab",
+                  "tag": "span",
+                  "attrs": [
+                    {
+                      "name": "class",
+                      "value": "column-top"
+                    },
+                    {
+                      "name": "id",
+                      "value": "media-top"
+                    },
+                    {
+                      "name": "aria-hidden",
+                      "value": "true"
+                    }
+                  ],
+                  "children": []
+                },
                 {
                   "node": "element",
                   "id": "yg2l5syr",
@@ -5740,82 +6408,95 @@
                             "label": "app_name",
                             "link": "app_link"
                           }
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "node": "element",
+                  "id": "0hyfik25",
+                  "tag": "div",
+                  "attrs": [
+                    {
+                      "name": "class",
+                      "value": "to-top-dock to-top-dock--desktop"
+                    }
+                  ],
+                  "children": [
+                    {
+                      "node": "element",
+                      "id": "59uazsgc",
+                      "tag": "a",
+                      "attrs": [
+                        {
+                          "name": "class",
+                          "value": "to-top"
                         },
                         {
+                          "name": "href",
+                          "value": "#media-top"
+                        },
+                        {
+                          "name": "aria-label",
+                          "value": "Back to top"
+                        }
+                      ],
+                      "children": [
+                        {
                           "node": "element",
-                          "id": "ep12ilu3",
-                          "tag": "a",
+                          "id": "knmcfgww",
+                          "tag": "svg",
                           "attrs": [
                             {
                               "name": "class",
-                              "value": "back-to-top-2"
+                              "value": "to-top-icon"
                             },
                             {
-                              "name": "href",
-                              "value": "#top"
+                              "name": "data-icon",
+                              "value": "fleche-droite"
                             },
                             {
-                              "name": "aria-label",
-                              "value": "Back to top"
+                              "name": "viewBox",
+                              "value": "0 0 24 24"
+                            },
+                            {
+                              "name": "width",
+                              "value": "24"
+                            },
+                            {
+                              "name": "height",
+                              "value": "24"
+                            },
+                            {
+                              "name": "fill",
+                              "value": "none"
+                            },
+                            {
+                              "name": "stroke",
+                              "value": "currentColor"
+                            },
+                            {
+                              "name": "stroke-width",
+                              "value": "2"
+                            },
+                            {
+                              "name": "stroke-linecap",
+                              "value": "round"
+                            },
+                            {
+                              "name": "stroke-linejoin",
+                              "value": "round"
+                            },
+                            {
+                              "name": "aria-hidden",
+                              "value": "true"
                             }
                           ],
                           "children": [
                             {
-                              "node": "element",
-                              "id": "loqq57uo",
-                              "tag": "svg",
-                              "attrs": [
-                                {
-                                  "name": "class",
-                                  "value": "icone-4"
-                                },
-                                {
-                                  "name": "data-icon",
-                                  "value": "fleche-droite"
-                                },
-                                {
-                                  "name": "viewBox",
-                                  "value": "0 0 24 24"
-                                },
-                                {
-                                  "name": "width",
-                                  "value": "24"
-                                },
-                                {
-                                  "name": "height",
-                                  "value": "24"
-                                },
-                                {
-                                  "name": "fill",
-                                  "value": "none"
-                                },
-                                {
-                                  "name": "stroke",
-                                  "value": "currentColor"
-                                },
-                                {
-                                  "name": "stroke-width",
-                                  "value": "2"
-                                },
-                                {
-                                  "name": "stroke-linecap",
-                                  "value": "round"
-                                },
-                                {
-                                  "name": "stroke-linejoin",
-                                  "value": "round"
-                                },
-                                {
-                                  "name": "aria-hidden",
-                                  "value": "true"
-                                }
-                              ],
-                              "children": [
-                                {
-                                  "node": "html",
-                                  "html": "<path d=\"M5 12h14M13 6l6 6-6 6\"/>"
-                                }
-                              ]
+                              "node": "html",
+                              "html": "<path d=\"M5 12h14M13 6l6 6-6 6\"/>"
                             }
                           ]
                         }
@@ -7101,84 +7782,6 @@
                     {
                       "node": "text",
                       "text": "© 2026 All rights reserved"
-                    }
-                  ]
-                },
-                {
-                  "node": "element",
-                  "id": "ecvhc6oq",
-                  "tag": "a",
-                  "attrs": [
-                    {
-                      "name": "class",
-                      "value": "back-to-top-4"
-                    },
-                    {
-                      "name": "href",
-                      "value": "#top"
-                    },
-                    {
-                      "name": "aria-label",
-                      "value": "Back to top"
-                    }
-                  ],
-                  "children": [
-                    {
-                      "node": "element",
-                      "id": "basbykvg",
-                      "tag": "svg",
-                      "attrs": [
-                        {
-                          "name": "class",
-                          "value": "icone-7"
-                        },
-                        {
-                          "name": "data-icon",
-                          "value": "fleche-droite"
-                        },
-                        {
-                          "name": "viewBox",
-                          "value": "0 0 24 24"
-                        },
-                        {
-                          "name": "width",
-                          "value": "24"
-                        },
-                        {
-                          "name": "height",
-                          "value": "24"
-                        },
-                        {
-                          "name": "fill",
-                          "value": "none"
-                        },
-                        {
-                          "name": "stroke",
-                          "value": "currentColor"
-                        },
-                        {
-                          "name": "stroke-width",
-                          "value": "2"
-                        },
-                        {
-                          "name": "stroke-linecap",
-                          "value": "round"
-                        },
-                        {
-                          "name": "stroke-linejoin",
-                          "value": "round"
-                        },
-                        {
-                          "name": "aria-hidden",
-                          "value": "true"
-                        }
-                      ],
-                      "children": [
-                        {
-                          "node": "html",
-                          "html": "<path d=\"M5 12h14M13 6l6 6-6 6\"/>"
-                        }
-                      ]
                     }
                   ]
                 }
@@ -10794,7 +11397,7 @@
           },
           {
             "prop": "padding",
-            "value": "20px 40px 20px 20px"
+            "value": "0 40px 20px 20px"
           }
         ]
       },
@@ -11401,57 +12004,6 @@
       },
       {
         "item": "rule",
-        "id": "lkzysycn",
-        "selector": ".back-to-top-1",
-        "decls": [
-          {
-            "prop": "top",
-            "value": "-6px"
-          },
-          {
-            "prop": "right",
-            "value": "0"
-          },
-          {
-            "prop": "display",
-            "value": "flex"
-          },
-          {
-            "prop": "align-items",
-            "value": "center"
-          },
-          {
-            "prop": "justify-content",
-            "value": "center"
-          },
-          {
-            "prop": "width",
-            "value": "30px"
-          },
-          {
-            "prop": "height",
-            "value": "30px"
-          },
-          {
-            "prop": "border-radius",
-            "value": "50%"
-          },
-          {
-            "prop": "background-color",
-            "value": "var(--line)"
-          },
-          {
-            "prop": "color",
-            "value": "var(--muted)"
-          },
-          {
-            "prop": "position",
-            "value": "static"
-          }
-        ]
-      },
-      {
-        "item": "rule",
         "id": "ksd7skuu",
         "selector": ".icone-2",
         "decls": [
@@ -11773,7 +12325,7 @@
           },
           {
             "prop": "padding",
-            "value": "20px 40px 20px 20px"
+            "value": "0 40px 20px 20px"
           }
         ]
       },
@@ -13002,57 +13554,6 @@
       },
       {
         "item": "rule",
-        "id": "uwtqtjco",
-        "selector": ".back-to-top-2",
-        "decls": [
-          {
-            "prop": "top",
-            "value": "-6px"
-          },
-          {
-            "prop": "right",
-            "value": "0"
-          },
-          {
-            "prop": "display",
-            "value": "flex"
-          },
-          {
-            "prop": "align-items",
-            "value": "center"
-          },
-          {
-            "prop": "justify-content",
-            "value": "center"
-          },
-          {
-            "prop": "width",
-            "value": "30px"
-          },
-          {
-            "prop": "height",
-            "value": "30px"
-          },
-          {
-            "prop": "border-radius",
-            "value": "50%"
-          },
-          {
-            "prop": "background-color",
-            "value": "var(--line)"
-          },
-          {
-            "prop": "color",
-            "value": "var(--muted)"
-          },
-          {
-            "prop": "position",
-            "value": "static"
-          }
-        ]
-      },
-      {
-        "item": "rule",
         "id": "mkbeqe5n",
         "selector": ".icone-4",
         "decls": [
@@ -13374,7 +13875,7 @@
           },
           {
             "prop": "padding",
-            "value": "20px 40px 20px 20px"
+            "value": "0 40px 20px 20px"
           }
         ]
       },
@@ -13920,57 +14421,6 @@
           {
             "prop": "margin-top",
             "value": "60px"
-          }
-        ]
-      },
-      {
-        "item": "rule",
-        "id": "cxqksleq",
-        "selector": ".back-to-top-3",
-        "decls": [
-          {
-            "prop": "top",
-            "value": "-6px"
-          },
-          {
-            "prop": "right",
-            "value": "0"
-          },
-          {
-            "prop": "display",
-            "value": "flex"
-          },
-          {
-            "prop": "align-items",
-            "value": "center"
-          },
-          {
-            "prop": "justify-content",
-            "value": "center"
-          },
-          {
-            "prop": "width",
-            "value": "30px"
-          },
-          {
-            "prop": "height",
-            "value": "30px"
-          },
-          {
-            "prop": "border-radius",
-            "value": "50%"
-          },
-          {
-            "prop": "background-color",
-            "value": "var(--line)"
-          },
-          {
-            "prop": "color",
-            "value": "var(--muted)"
-          },
-          {
-            "prop": "position",
-            "value": "static"
           }
         ]
       },
@@ -15092,57 +15542,6 @@
           {
             "prop": "font-size",
             "value": "13px"
-          }
-        ]
-      },
-      {
-        "item": "rule",
-        "id": "kvdiqniy",
-        "selector": ".back-to-top-4",
-        "decls": [
-          {
-            "prop": "position",
-            "value": "absolute"
-          },
-          {
-            "prop": "top",
-            "value": "-6px"
-          },
-          {
-            "prop": "right",
-            "value": "0"
-          },
-          {
-            "prop": "display",
-            "value": "flex"
-          },
-          {
-            "prop": "align-items",
-            "value": "center"
-          },
-          {
-            "prop": "justify-content",
-            "value": "center"
-          },
-          {
-            "prop": "width",
-            "value": "30px"
-          },
-          {
-            "prop": "height",
-            "value": "30px"
-          },
-          {
-            "prop": "border-radius",
-            "value": "50%"
-          },
-          {
-            "prop": "background-color",
-            "value": "var(--line)"
-          },
-          {
-            "prop": "color",
-            "value": "var(--muted)"
           }
         ]
       },
@@ -17307,6 +17706,235 @@
           }
         ],
         "media": "(max-width: 809px)"
+      },
+      {
+        "item": "rule",
+        "id": "blku92bo",
+        "selector": ".column-top",
+        "decls": [
+          {
+            "prop": "display",
+            "value": "block"
+          },
+          {
+            "prop": "height",
+            "value": "0"
+          }
+        ]
+      },
+      {
+        "item": "rule",
+        "id": "wf1v22aq",
+        "selector": ".to-top-dock",
+        "decls": [
+          {
+            "prop": "position",
+            "value": "sticky"
+          },
+          {
+            "prop": "bottom",
+            "value": "20px"
+          },
+          {
+            "prop": "z-index",
+            "value": "6"
+          },
+          {
+            "prop": "display",
+            "value": "flex"
+          },
+          {
+            "prop": "justify-content",
+            "value": "flex-end"
+          },
+          {
+            "prop": "height",
+            "value": "0"
+          },
+          {
+            "prop": "padding-right",
+            "value": "20px"
+          }
+        ]
+      },
+      {
+        "item": "rule",
+        "id": "mnfnvufz",
+        "selector": ".to-top-dock--gutter",
+        "decls": [
+          {
+            "prop": "padding-right",
+            "value": "40px"
+          }
+        ]
+      },
+      {
+        "item": "rule",
+        "id": "20zg3iau",
+        "selector": ".to-top-dock--phone",
+        "decls": [
+          {
+            "prop": "position",
+            "value": "fixed"
+          },
+          {
+            "prop": "right",
+            "value": "20px"
+          },
+          {
+            "prop": "padding-right",
+            "value": "0"
+          }
+        ],
+        "media": "(max-width: 809px)"
+      },
+      {
+        "item": "rule",
+        "id": "88awsb7l",
+        "selector": ".to-top-dock--desktop",
+        "decls": [
+          {
+            "prop": "display",
+            "value": "none"
+          }
+        ],
+        "media": "(max-width: 809px)"
+      },
+      {
+        "item": "rule",
+        "id": "gnv55g9w",
+        "selector": ".to-top",
+        "decls": [
+          {
+            "prop": "display",
+            "value": "flex"
+          },
+          {
+            "prop": "align-items",
+            "value": "center"
+          },
+          {
+            "prop": "justify-content",
+            "value": "center"
+          },
+          {
+            "prop": "width",
+            "value": "36px"
+          },
+          {
+            "prop": "height",
+            "value": "36px"
+          },
+          {
+            "prop": "border-radius",
+            "value": "50%"
+          },
+          {
+            "prop": "background-color",
+            "value": "var(--line)"
+          },
+          {
+            "prop": "color",
+            "value": "var(--muted)"
+          },
+          {
+            "prop": "transform",
+            "value": "translateY(-100%)"
+          },
+          {
+            "prop": "transition",
+            "value": "color 0.25s ease"
+          }
+        ]
+      },
+      {
+        "item": "rule",
+        "id": "3p90hukl",
+        "selector": ".to-top:hover",
+        "decls": [
+          {
+            "prop": "color",
+            "value": "var(--text)"
+          }
+        ]
+      },
+      {
+        "item": "rule",
+        "id": "yydsxp32",
+        "selector": ".to-top-icon",
+        "decls": [
+          {
+            "prop": "width",
+            "value": "14px"
+          },
+          {
+            "prop": "height",
+            "value": "14px"
+          },
+          {
+            "prop": "transform",
+            "value": "rotate(-90deg)"
+          }
+        ]
+      },
+      {
+        "item": "rule",
+        "id": "x5jzpqbx",
+        "selector": ".back-dock",
+        "decls": [
+          {
+            "prop": "position",
+            "value": "sticky"
+          },
+          {
+            "prop": "top",
+            "value": "0"
+          },
+          {
+            "prop": "z-index",
+            "value": "6"
+          },
+          {
+            "prop": "padding",
+            "value": "20px 20px 0"
+          },
+          {
+            "prop": "background-image",
+            "value": "linear-gradient(to bottom, var(--background) 75%, transparent)"
+          }
+        ]
+      },
+      {
+        "item": "rule",
+        "id": "g0gifq6j",
+        "selector": ".back-dock",
+        "decls": [
+          {
+            "prop": "position",
+            "value": "fixed"
+          },
+          {
+            "prop": "top",
+            "value": "15px"
+          },
+          {
+            "prop": "left",
+            "value": "0"
+          },
+          {
+            "prop": "padding",
+            "value": "0 20px"
+          },
+          {
+            "prop": "background-image",
+            "value": "none"
+          }
+        ],
+        "media": "(max-width: 809px)"
+      },
+      {
+        "item": "raw",
+        "css": "@keyframes to-top-in{from{opacity:0;visibility:hidden;transform:translateY(calc(-100% + 8px))}to{opacity:1;visibility:visible;transform:translateY(-100%)}}@supports (animation-timeline: scroll()){.to-top{animation:to-top-in linear both;animation-timeline:scroll(nearest block);animation-range:0 120px}}"
       }
     ]
   },
