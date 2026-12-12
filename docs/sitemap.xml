@@ -2,10 +2,42 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url><loc>https://matv.app/</loc></url>
   <url><loc>https://matv.app/cleis/</loc></url>
+  <url><loc>https://matv.app/cleis/manual/</loc></url>
+  <url><loc>https://matv.app/cleis/manual/autofill/</loc></url>
+  <url><loc>https://matv.app/cleis/manual/calendar/</loc></url>
+  <url><loc>https://matv.app/cleis/manual/contacts/</loc></url>
+  <url><loc>https://matv.app/cleis/manual/first-vault/</loc></url>
+  <url><loc>https://matv.app/cleis/manual/health/</loc></url>
+  <url><loc>https://matv.app/cleis/manual/install/</loc></url>
+  <url><loc>https://matv.app/cleis/manual/introduction/</loc></url>
+  <url><loc>https://matv.app/cleis/manual/library/</loc></url>
+  <url><loc>https://matv.app/cleis/manual/organizations/</loc></url>
+  <url><loc>https://matv.app/cleis/manual/security/</loc></url>
+  <url><loc>https://matv.app/cleis/manual/shortcuts/</loc></url>
+  <url><loc>https://matv.app/cleis/manual/sync/</loc></url>
+  <url><loc>https://matv.app/cleis/manual/tables/</loc></url>
+  <url><loc>https://matv.app/cleis/manual/vault/</loc></url>
   <url><loc>https://matv.app/cleis/privacy/</loc></url>
   <url><loc>https://matv.app/fr/</loc></url>
   <url><loc>https://matv.app/fr/cleis/</loc></url>
+  <url><loc>https://matv.app/fr/cleis/manual/</loc></url>
+  <url><loc>https://matv.app/fr/cleis/manual/autofill/</loc></url>
+  <url><loc>https://matv.app/fr/cleis/manual/calendar/</loc></url>
+  <url><loc>https://matv.app/fr/cleis/manual/contacts/</loc></url>
+  <url><loc>https://matv.app/fr/cleis/manual/first-vault/</loc></url>
+  <url><loc>https://matv.app/fr/cleis/manual/health/</loc></url>
+  <url><loc>https://matv.app/fr/cleis/manual/install/</loc></url>
+  <url><loc>https://matv.app/fr/cleis/manual/introduction/</loc></url>
+  <url><loc>https://matv.app/fr/cleis/manual/library/</loc></url>
+  <url><loc>https://matv.app/fr/cleis/manual/organizations/</loc></url>
+  <url><loc>https://matv.app/fr/cleis/manual/security/</loc></url>
+  <url><loc>https://matv.app/fr/cleis/manual/shortcuts/</loc></url>
+  <url><loc>https://matv.app/fr/cleis/manual/sync/</loc></url>
+  <url><loc>https://matv.app/fr/cleis/manual/tables/</loc></url>
+  <url><loc>https://matv.app/fr/cleis/manual/vault/</loc></url>
   <url><loc>https://matv.app/fr/cleis/privacy/</loc></url>
+  <url><loc>https://matv.app/fr/obview/</loc></url>
+  <url><loc>https://matv.app/fr/obview/privacy/</loc></url>
   <url><loc>https://matv.app/fr/projects/blazed/</loc></url>
   <url><loc>https://matv.app/fr/projects/captv/</loc></url>
   <url><loc>https://matv.app/fr/projects/cartier-az/</loc></url>
@@ -16,6 +48,43 @@
   <url><loc>https://matv.app/fr/projects/santos-dumont/</loc></url>
   <url><loc>https://matv.app/fr/projects/townhall/</loc></url>
   <url><loc>https://matv.app/fr/projects/woodstower/</loc></url>
+  <url><loc>https://matv.app/fr/revel/</loc></url>
+  <url><loc>https://matv.app/fr/revel/manual/</loc></url>
+  <url><loc>https://matv.app/fr/revel/manual/animations/</loc></url>
+  <url><loc>https://matv.app/fr/revel/manual/app-settings/</loc></url>
+  <url><loc>https://matv.app/fr/revel/manual/assistants/</loc></url>
+  <url><loc>https://matv.app/fr/revel/manual/classes/</loc></url>
+  <url><loc>https://matv.app/fr/revel/manual/cms/</loc></url>
+  <url><loc>https://matv.app/fr/revel/manual/colors-fonts/</loc></url>
+  <url><loc>https://matv.app/fr/revel/manual/components/</loc></url>
+  <url><loc>https://matv.app/fr/revel/manual/editor/</loc></url>
+  <url><loc>https://matv.app/fr/revel/manual/faq/</loc></url>
+  <url><loc>https://matv.app/fr/revel/manual/first-site/</loc></url>
+  <url><loc>https://matv.app/fr/revel/manual/home-screen/</loc></url>
+  <url><loc>https://matv.app/fr/revel/manual/images/</loc></url>
+  <url><loc>https://matv.app/fr/revel/manual/import/</loc></url>
+  <url><loc>https://matv.app/fr/revel/manual/insert/</loc></url>
+  <url><loc>https://matv.app/fr/revel/manual/install/</loc></url>
+  <url><loc>https://matv.app/fr/revel/manual/interactions/</loc></url>
+  <url><loc>https://matv.app/fr/revel/manual/interactive/</loc></url>
+  <url><loc>https://matv.app/fr/revel/manual/introduction/</loc></url>
+  <url><loc>https://matv.app/fr/revel/manual/layers/</loc></url>
+  <url><loc>https://matv.app/fr/revel/manual/lists/</loc></url>
+  <url><loc>https://matv.app/fr/revel/manual/localization/</loc></url>
+  <url><loc>https://matv.app/fr/revel/manual/publish/</loc></url>
+  <url><loc>https://matv.app/fr/revel/manual/screens-states/</loc></url>
+  <url><loc>https://matv.app/fr/revel/manual/scroll-drag/</loc></url>
+  <url><loc>https://matv.app/fr/revel/manual/shortcuts/</loc></url>
+  <url><loc>https://matv.app/fr/revel/manual/site-settings/</loc></url>
+  <url><loc>https://matv.app/fr/revel/manual/sitemap/</loc></url>
+  <url><loc>https://matv.app/fr/revel/manual/styles-panel/</loc></url>
+  <url><loc>https://matv.app/fr/revel/manual/teamwork/</loc></url>
+  <url><loc>https://matv.app/fr/revel/manual/text-styles/</loc></url>
+  <url><loc>https://matv.app/fr/revel/manual/text/</loc></url>
+  <url><loc>https://matv.app/fr/revel/manual/versions/</loc></url>
+  <url><loc>https://matv.app/fr/revel/privacy/</loc></url>
+  <url><loc>https://matv.app/obview/</loc></url>
+  <url><loc>https://matv.app/obview/privacy/</loc></url>
   <url><loc>https://matv.app/projects/blazed/</loc></url>
   <url><loc>https://matv.app/projects/captv/</loc></url>
   <url><loc>https://matv.app/projects/cartier-az/</loc></url>
@@ -26,4 +95,39 @@
   <url><loc>https://matv.app/projects/santos-dumont/</loc></url>
   <url><loc>https://matv.app/projects/townhall/</loc></url>
   <url><loc>https://matv.app/projects/woodstower/</loc></url>
+  <url><loc>https://matv.app/revel/</loc></url>
+  <url><loc>https://matv.app/revel/manual/</loc></url>
+  <url><loc>https://matv.app/revel/manual/animations/</loc></url>
+  <url><loc>https://matv.app/revel/manual/app-settings/</loc></url>
+  <url><loc>https://matv.app/revel/manual/assistants/</loc></url>
+  <url><loc>https://matv.app/revel/manual/classes/</loc></url>
+  <url><loc>https://matv.app/revel/manual/cms/</loc></url>
+  <url><loc>https://matv.app/revel/manual/colors-fonts/</loc></url>
+  <url><loc>https://matv.app/revel/manual/components/</loc></url>
+  <url><loc>https://matv.app/revel/manual/editor/</loc></url>
+  <url><loc>https://matv.app/revel/manual/faq/</loc></url>
+  <url><loc>https://matv.app/revel/manual/first-site/</loc></url>
+  <url><loc>https://matv.app/revel/manual/home-screen/</loc></url>
+  <url><loc>https://matv.app/revel/manual/images/</loc></url>
+  <url><loc>https://matv.app/revel/manual/import/</loc></url>
+  <url><loc>https://matv.app/revel/manual/insert/</loc></url>
+  <url><loc>https://matv.app/revel/manual/install/</loc></url>
+  <url><loc>https://matv.app/revel/manual/interactions/</loc></url>
+  <url><loc>https://matv.app/revel/manual/interactive/</loc></url>
+  <url><loc>https://matv.app/revel/manual/introduction/</loc></url>
+  <url><loc>https://matv.app/revel/manual/layers/</loc></url>
+  <url><loc>https://matv.app/revel/manual/lists/</loc></url>
+  <url><loc>https://matv.app/revel/manual/localization/</loc></url>
+  <url><loc>https://matv.app/revel/manual/publish/</loc></url>
+  <url><loc>https://matv.app/revel/manual/screens-states/</loc></url>
+  <url><loc>https://matv.app/revel/manual/scroll-drag/</loc></url>
+  <url><loc>https://matv.app/revel/manual/shortcuts/</loc></url>
+  <url><loc>https://matv.app/revel/manual/site-settings/</loc></url>
+  <url><loc>https://matv.app/revel/manual/sitemap/</loc></url>
+  <url><loc>https://matv.app/revel/manual/styles-panel/</loc></url>
+  <url><loc>https://matv.app/revel/manual/teamwork/</loc></url>
+  <url><loc>https://matv.app/revel/manual/text-styles/</loc></url>
+  <url><loc>https://matv.app/revel/manual/text/</loc></url>
+  <url><loc>https://matv.app/revel/manual/versions/</loc></url>
+  <url><loc>https://matv.app/revel/privacy/</loc></url>
 </urlset>

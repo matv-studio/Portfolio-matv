@@ -1,0 +1,151 @@
+<!doctype html><html lang="en" class="html--html"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="color-scheme" content="light dark"><title>Pages and blocks — Cleis manual</title><link rel="stylesheet" href="/assets/site.css"><meta name="description" content="Pages with rich blocks, merged between your computers, never overwritten."><meta property="og:description" content="Pages with rich blocks, merged between your computers, never overwritten."><meta name="twitter:description" content="Pages with rich blocks, merged between your computers, never overwritten."><meta property="og:title" content="Pages and blocks — Cleis manual | MATV"><meta name="twitter:title" content="Pages and blocks — Cleis manual | MATV"><meta property="og:site_name" content="MATV"><meta property="og:locale" content="en_US"><link rel="canonical" href="https://matv.app/cleis/manual/library/"><meta property="og:url" content="https://matv.app/cleis/manual/library/"><meta property="og:image" content="https://matv.app/media/manual/cleis/en/library.webp"><meta name="twitter:card" content="summary_large_image"><meta name="twitter:image" content="https://matv.app/media/manual/cleis/en/library.webp"><meta property="og:type" content="article"><meta name="robots" content="max-image-preview:large"><link rel="icon" href="/media/brand/favicon-light.svg" type="image/svg+xml" media="(prefers-color-scheme: light)"><link rel="icon" href="/media/brand/favicon-dark.svg" type="image/svg+xml" media="(prefers-color-scheme: dark)"><link rel="icon" href="/media/brand/icon-192.png" type="image/png" sizes="192x192"><link rel="apple-touch-icon" href="/media/brand/touch-icon.png"><link rel="alternate" hreflang="en" href="https://matv.app/cleis/manual/library/"><link rel="alternate" hreflang="fr" href="https://matv.app/fr/cleis/manual/library/"><link rel="alternate" hreflang="x-default" href="https://matv.app/cleis/manual/library/"><script src="/assets/revel-actions.js" defer></script>
+<style>html.rv-smooth,html.rv-smooth *{scroll-behavior:auto!important}</style><script>(function(w,d){if(w.matchMedia&&matchMedia("(prefers-reduced-motion: reduce)").matches)return;var N=navigator,P=(N.userAgentData&&N.userAgentData.platform)||N.platform||"";if(/Mac|iPhone|iPad|iPod/i.test(P))return;d.documentElement.classList.add("rv-smooth");var M=new Map(),run=false,prev=0,K=7.5;function max(e){return e.scrollHeight-e.clientHeight}function can(e,y){var o=getComputedStyle(e).overflowY;return(o==="auto"||o==="scroll")&&max(e)>1&&(y>0?e.scrollTop<max(e)-1:e.scrollTop>0)}function find(t,y){for(var e=t&&t.nodeType===1?t:t&&t.parentElement;e&&e!==d.body&&e!==d.documentElement;e=e.parentElement){if(e.hasAttribute("data-revel-no-smooth")||/^(TEXTAREA|SELECT)$/.test(e.tagName))return null;if(can(e,y))return e}return d.scrollingElement||d.documentElement}function step(now){var dt=Math.min(.05,Math.max(.001,(now-prev)/1000));prev=now;var a=1-Math.exp(-K*dt);M.forEach(function(s,e){if(Math.abs(e.scrollTop-s.set)>2){M.delete(e);return}s.t=Math.max(0,Math.min(max(e),s.t));s.c+=(s.t-s.c)*a;if(Math.abs(s.t-s.c)<.4)s.c=s.t;e.scrollTop=s.c;s.set=e.scrollTop;if(s.c===s.t)M.delete(e)});if(M.size)requestAnimationFrame(step);else run=false}w.addEventListener("wheel",function(v){if(v.ctrlKey||v.defaultPrevented||Math.abs(v.deltaX)>Math.abs(v.deltaY))return;var y=v.deltaY*(v.deltaMode===1?40:v.deltaMode===2?innerHeight:1);if(v.deltaMode===0&&y%1!==0&&Math.abs(y)<50){M.clear();return}var e=find(v.target,y);if(!e)return;var s=M.get(e);if(!s){s={t:e.scrollTop,c:e.scrollTop,set:e.scrollTop};M.set(e,s)}s.t=Math.max(0,Math.min(max(e),s.t+y));v.preventDefault();go()},{passive:false});function go(){if(!run){run=true;prev=performance.now();requestAnimationFrame(step)}}d.addEventListener("click",function(v){if(v.defaultPrevented||v.button||v.metaKey||v.ctrlKey||v.shiftKey||v.altKey)return;var a=v.target.closest&&v.target.closest("a[href*='#']");if(!a||a.target==="_blank")return;var u=new URL(a.href,location.href);if(u.origin!==location.origin||u.pathname!==location.pathname||u.search!==location.search||u.hash.length<2)return;var t=d.getElementById(decodeURIComponent(u.hash.slice(1)));if(!t)return;var e=d.scrollingElement||d.documentElement;var m=parseFloat(getComputedStyle(t).scrollMarginTop)||0,s=M.get(e);if(!s){s={t:e.scrollTop,c:e.scrollTop,set:e.scrollTop};M.set(e,s)}s.t=Math.max(0,Math.min(max(e),e.scrollTop+t.getBoundingClientRect().top-m));v.preventDefault();if(location.hash!==u.hash)history.pushState(null,"",u.hash);go()})})(window,document)</script><script>(function(w,d){function box(el){if(el.getAttribute("data-revel-progress")!=="page")for(var e=el.parentElement;e&&e!==d.body;e=e.parentElement){var o=getComputedStyle(e).overflowY;if(o==="auto"||o==="scroll")return e}return null}function init(){[].forEach.call(d.querySelectorAll("[data-revel-progress]"),function(el){var c=box(el),p=-1,q=false;function u(){q=false;var r=d.documentElement,top=c?c.scrollTop:w.scrollY,max=c?c.scrollHeight-c.clientHeight:r.scrollHeight-w.innerHeight,v=max>0?Math.min(1,Math.max(0,top/max)):0;if(v!==p){p=v;for(var k=el.children,i=0;i<k.length;i++)k[i].style.width=(v*100).toFixed(2)+"%"}}function o(){if(!q){q=true;requestAnimationFrame(u)}}(c||w).addEventListener("scroll",o,{passive:true});w.addEventListener("resize",o);u()})}if(d.readyState==="loading")d.addEventListener("DOMContentLoaded",init);else init()})(window,document)</script><script>(function(w,d){function init(){[].forEach.call(d.querySelectorAll("[data-revel-spy]"),function(el){var L=[].filter.call(el.querySelectorAll("a[href*='#']"),function(a){var u=new URL(a.href,location.href);return u.pathname===location.pathname&&u.hash.length>1&&d.getElementById(decodeURIComponent(u.hash.slice(1)))});if(!L.length)return;var S=L.map(function(a){return d.getElementById(decodeURIComponent(new URL(a.href,location.href).hash.slice(1)))}),cur=null,q=false;function u(){q=false;var i=0,lim=w.innerHeight*.4;S.forEach(function(s,k){var r=s.getBoundingClientRect();if(r.height&&r.top<=lim)i=k});if(i===cur)return;cur=i;L.forEach(function(a,k){a.classList.toggle("is-active",S[k]===S[i])});el.setAttribute("data-revel-section",S[i].id)}function o(){if(!q){q=true;requestAnimationFrame(u)}}d.addEventListener("scroll",o,{passive:true,capture:true});w.addEventListener("resize",o);u()})}if(d.readyState==="loading")d.addEventListener("DOMContentLoaded",init);else init()})(window,document)</script>
+<script>(function (w, d) {
+var K = "rv-theme", D = null, T = {}, v = null;
+var m = w.matchMedia ? w.matchMedia("(prefers-color-scheme: dark)") : null;
+function ok(x) { return x === "dark" || x === "light" || Object.prototype.hasOwnProperty.call(T, x); }
+try { v = w.localStorage.getItem(K); } catch (e) {}
+if (!ok(v)) v = null;
+var ON = "(min-width: 0px)", OFF = "(max-width: 0px)", R = /\(\s*prefers-color-scheme\s*:\s*(dark|light)\s*\)/g;
+function each(l, f) { for (var i = 0; i < l.length; i++) { var r = l[i]; if (r.media && r.cssRules) f(r); if (r.cssRules) each(r.cssRules, f); } }
+function current() { return v || D; }
+function mode(e) { return e ? (T[e] || e) : null; }
+function label(b) { return (b.getAttribute("aria-label") || b.textContent || "").trim(); }
+function apply() {
+var e = current(), s = mode(e), dk = s ? s === "dark" : !!(m && m.matches), h = d.documentElement;
+h.setAttribute("data-revel-scheme", dk ? "dark" : "light");
+h.style.colorScheme = dk ? "dark" : "light";
+if (e && T[e]) h.setAttribute("data-revel-theme", e); else h.removeAttribute("data-revel-theme");
+for (var n = 0; n < d.styleSheets.length; n++) {
+var l; try { l = d.styleSheets[n].cssRules; } catch (x) { continue; }
+each(l, function (r) {
+var t = r.__rv;
+if (t === undefined) { t = r.media.mediaText; if (!/prefers-color-scheme/.test(t)) return; r.__rv = t; }
+var nt = s ? t.replace(R, function (_, x) { return x === s ? ON : OFF; }) : t;
+if (r.media.mediaText !== nt) r.media.mediaText = nt;
+});
+}
+var b = d.querySelectorAll("[data-revel-switch=\"theme\"]");
+for (var i = 0; i < b.length; i++) {
+b[i].setAttribute("aria-pressed", String(dk));
+b[i].classList.toggle("is-active", dk);
+var x = b[i].querySelectorAll("[data-revel-switch-text]");
+for (var j = 0; j < x.length; j++) {
+var p = (x[j].getAttribute("data-revel-switch-text") || "On|Off").split("|");
+x[j].textContent = dk ? p[0] : (p[1] || "");
+}
+}
+var c = e || "auto", picks = d.querySelectorAll("[data-revel-theme-pick]");
+for (var k = 0; k < picks.length; k++) {
+var on = picks[k].getAttribute("data-revel-theme-pick") === c;
+picks[k].setAttribute("aria-checked", String(on));
+picks[k].classList.toggle("is-active", on);
+}
+var cur = d.querySelectorAll("[data-revel-theme-current]");
+for (var q = 0; q < cur.length; q++) {
+var box = cur[q].closest("[data-revel-theme-menu]") || d;
+var hit = box.querySelector("[data-revel-theme-pick=\"" + c + "\"]");
+if (hit) cur[q].textContent = label(hit);
+else {
+var lb = (cur[q].getAttribute("data-revel-theme-labels") || "").split("|");
+for (var z = 0; z < lb.length; z++) {
+var at = lb[z].indexOf(":");
+if (at > 0 && lb[z].slice(0, at) === (e || (dk ? "dark" : "light"))) cur[q].textContent = lb[z].slice(at + 1);
+if (at > 0 && !e && lb[z].slice(0, at) === "auto") cur[q].textContent = lb[z].slice(at + 1);
+}
+}
+cur[q].setAttribute("data-revel-theme-current", c);
+}
+}
+function remember() { return !d.querySelector("[data-revel-theme-remember=\"false\"]"); }
+w.RevelTheme = {
+set: function (x) {
+v = ok(x) ? x : null;
+if (remember()) { try { if (v) w.localStorage.setItem(K, v); else w.localStorage.removeItem(K); } catch (e) {} }
+apply();
+},
+get: function () { return current(); },
+scheme: function () { return d.documentElement.getAttribute("data-revel-scheme"); }
+};
+function close(except) {
+var open = d.querySelectorAll("[data-revel-theme-menu].is-open");
+for (var i = 0; i < open.length; i++) {
+if (open[i] === except) continue;
+open[i].classList.remove("is-open");
+var t = open[i].querySelector("[data-revel-theme-toggle]");
+if (t) t.setAttribute("aria-expanded", "false");
+}
+}
+d.addEventListener("click", function (e) {
+var el = e.target.closest ? e.target : e.target.parentElement;
+if (!el) return;
+var pick = el.closest("[data-revel-theme-pick]");
+if (pick) {
+e.preventDefault();
+var x = pick.getAttribute("data-revel-theme-pick");
+w.RevelTheme.set(x === "auto" ? null : x);
+close();
+return;
+}
+var tog = el.closest("[data-revel-theme-toggle]");
+if (tog) {
+e.preventDefault();
+var menu = tog.closest("[data-revel-theme-menu]");
+if (!menu) return;
+var open = !menu.classList.contains("is-open");
+close(menu);
+menu.classList.toggle("is-open", open);
+tog.setAttribute("aria-expanded", String(open));
+var list = menu.querySelector("[data-revel-theme-list]");
+if (open && list) {
+list.style.left = ""; list.style.right = "";
+var r = list.getBoundingClientRect();
+if (r.right > (w.innerWidth || d.documentElement.clientWidth) - 8) { list.style.left = "auto"; list.style.right = "0"; }
+}
+return;
+}
+close();
+var b = el.closest("[data-revel-switch=\"theme\"]");
+if (!b) return;
+e.preventDefault();
+var list = (b.getAttribute("data-revel-themes") || "light dark").split(/\s+/).filter(function (t) { return t === "auto" || ok(t); });
+if (list.length < 2) list = ["light", "dark"];
+var now = current() || (list.indexOf("auto") >= 0 ? "auto" : w.RevelTheme.scheme());
+var next = list[(list.indexOf(now) + 1) % list.length];
+w.RevelTheme.set(next === "auto" ? null : next);
+});
+d.addEventListener("keydown", function (e) { if (e.key === "Escape") close(); });
+if (m) {
+var c = function () { if (!current()) apply(); };
+if (m.addEventListener) m.addEventListener("change", c); else if (m.addListener) m.addListener(c);
+}
+apply();
+d.addEventListener("DOMContentLoaded", apply);
+w.addEventListener("load", apply);
+})(window, document);
+</script>
+</head><body><nav class="phone-nav-5" data-revel-spy="section" aria-label="Sections"><a class="phone-nav-link phone-nav-link-9 ts-body-1" href="#contents">Contents</a><a class="phone-nav-link phone-nav-link-10 ts-body-1" href="#page">Page</a></nav><div class="manual"><aside class="manual-side" id="contents"><span class="column-top" id="top" aria-hidden="true"></span><div class="scroll-progress-9" data-revel-progress="parent" aria-hidden="true"><div class="scroll-progress-fill-9"></div></div><div class="back-dock"><a class="back-link-4 ts-body-1" href="/cleis/"><svg class="icone-8" data-icon="fleche-gauche" viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6"/></svg><span>Cleis</span></a><div class="lang-dock lang-dock--always"><nav class="lang-switch lang-switch--dock" aria-label="Languages"><a class="lang-switch-link" href="/cleis/manual/library/" hreflang="en" lang="en" aria-current="page">EN</a><a class="lang-switch-link" href="/fr/cleis/manual/library/" hreflang="fr" lang="fr">FR</a></nav><button class="theme-switch theme-switch--dock" type="button" data-revel-switch="theme" aria-label="Light or dark theme"><svg class="theme-switch-icon theme-switch-moon" viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/></svg><svg class="theme-switch-icon theme-switch-sun" viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"/></svg></button></div></div><div class="manual-side-content"><header class="manual-brand"><a class="manual-brand-link" href="/cleis/manual/"><span class="manual-brand-name">Cleis</span><span class="manual-brand-kind">Manual</span></a></header><div class="manual-search" data-index="/media/manual/cleis/search-en.json" data-none="No page found"><input class="manual-search-input" type="search" placeholder="Search the manual" aria-label="Search the manual" autocomplete="off" spellcheck="false"><span class="manual-search-key" aria-hidden="true">/</span><div class="manual-search-results" role="listbox"></div></div><nav class="manual-nav" aria-label="Manual"><p class="manual-nav-chapter">Getting started</p><a class="manual-nav-link" href="/cleis/manual/introduction/">Introduction</a><a class="manual-nav-link" href="/cleis/manual/install/">Installing and updating</a><a class="manual-nav-link" href="/cleis/manual/first-vault/">Your first vault</a><p class="manual-nav-chapter">Vault</p><a class="manual-nav-link" href="/cleis/manual/vault/">Passwords and items</a><a class="manual-nav-link" href="/cleis/manual/autofill/">Autofill everywhere</a><a class="manual-nav-link" href="/cleis/manual/health/">Health</a><p class="manual-nav-chapter">Contacts</p><a class="manual-nav-link" href="/cleis/manual/contacts/">Contacts</a><p class="manual-nav-chapter">Calendar</p><a class="manual-nav-link" href="/cleis/manual/calendar/">Calendar and tasks</a><p class="manual-nav-chapter">Library</p><a class="manual-nav-link" href="/cleis/manual/library/" aria-current="page">Pages and blocks</a><a class="manual-nav-link" href="/cleis/manual/tables/">Tables and views</a><p class="manual-nav-chapter">Sync and teams</p><a class="manual-nav-link" href="/cleis/manual/sync/">Sync and backups</a><a class="manual-nav-link" href="/cleis/manual/organizations/">Organizations</a><p class="manual-nav-chapter">Security</p><a class="manual-nav-link" href="/cleis/manual/security/">Security</a><a class="manual-nav-link" href="/cleis/manual/shortcuts/">Shortcuts</a></nav></div><div class="to-top-dock to-top-dock--desktop"><a class="to-top" href="#top" aria-label="Back to top"><svg class="to-top-icon" data-icon="fleche-droite" viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a></div></aside><main class="manual-main" id="page"><span class="column-top" id="media-top" aria-hidden="true"></span><div class="scroll-progress-10" data-revel-progress="parent" aria-hidden="true"><div class="scroll-progress-fill-10"></div></div><div class="manual-page"><article class="manual-article"><nav class="manual-crumbs" aria-label="Breadcrumb"><a class="manual-crumb" href="/cleis/">Cleis</a><span class="manual-crumb-sep" aria-hidden="true">/</span><a class="manual-crumb" href="/cleis/manual/">Manual</a><span class="manual-crumb-sep" aria-hidden="true">/</span><span class="manual-crumb manual-crumb--here">Library</span></nav><header class="manual-head"><h1 class="manual-title ts-heading-1-1">Pages and blocks</h1><p class="manual-lead ts-text-lead-1">Pages with rich blocks, merged between your computers, never overwritten.</p></header><div class="manual-body"><figure class="manual-shot"><img src="/media/manual/cleis/en/library.webp" alt="A Library page with headings, text and blocks" width="1440" height="900" loading="lazy" decoding="async" data-revel-on="click zoom:zoom:gallery:caption+count:0b0b0c@92 self"><figcaption>A Library page.</figcaption></figure>
+<p><strong>New page</strong> starts a page; type <code>/</code> for the block menu: headings, lists, columns, equations, bookmarks, synced blocks, tables, files and media. Every change is merged between your computers, never overwritten, and kept in the page's history.</p>
+<p>A page exports to PDF or Markdown; files open in the built-in viewer (images, video, PDF, Word, PowerPoint, code).</p>
+</div><section class="manual-related" aria-label="See also"><h2 class="manual-related-title">See also</h2><div class="manual-related-list"><a class="manual-related-link" href="/cleis/manual/tables/">Tables and views</a></div></section><nav class="manual-pager" aria-label="Previous and next pages"><a class="manual-pager-link manual-pager-link--prev" href="/cleis/manual/calendar/"><span class="manual-pager-dir">Previous</span><span class="manual-pager-name">Calendar and tasks</span></a><a class="manual-pager-link manual-pager-link--next" href="/cleis/manual/tables/"><span class="manual-pager-dir">Next</span><span class="manual-pager-name">Tables and views</span></a></nav></article></div><div class="to-top-dock to-top-dock--gutter to-top-dock--phone"><a class="to-top" href="#media-top" aria-label="Back to top"><svg class="to-top-icon" data-icon="fleche-droite" viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a></div></main></div><script>(function(){if(!matchMedia("(min-width: 810px)").matches)return;var a=document.querySelector('.manual-nav-link[aria-current="page"]');if(!a)return;var s=a.closest(".manual-side");if(s&&a.offsetTop>s.clientHeight*0.7)s.scrollTop=a.offsetTop-s.clientHeight/2})()</script><script>(function(){var box=document.querySelector(".manual-search");if(!box)return;
+var input=box.querySelector("input"),list=box.querySelector(".manual-search-results"),data=null,cur=-1,hits=[];
+function n1(c){var d=c.normalize("NFD").replace(/[̀-ͯ]/g,"").toLowerCase();return d.length===1?d:c.toLowerCase().slice(0,1)||c}
+function norm(s){var o="";for(var i=0;i<s.length;i++)o+=n1(s[i]);return o}
+function esc(s){return s.replace(/[&<>"]/g,function(c){return{"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]})}
+function hl(s,ws){var n=norm(s),m=new Array(s.length).fill(false);ws.forEach(function(w){var i=n.indexOf(w);while(i>=0){for(var k=i;k<i+w.length;k++)m[k]=true;i=n.indexOf(w,i+w.length)}});
+var o="",on=false;for(var i=0;i<s.length;i++){if(m[i]&&!on){o+="<mark>";on=true}if(!m[i]&&on){o+="</mark>";on=false}o+=esc(s[i])}return on?o+"</mark>":o}
+function load(){if(data)return Promise.resolve(data);return fetch(box.getAttribute("data-index")).then(function(r){return r.json()}).then(function(j){data=j.map(function(p){p.n=norm(p.t);p.ns=norm(p.s.join(" "));p.nx=norm(p.x);return p});return data})}
+function snip(p,ws){var i=-1;ws.forEach(function(w){var k=p.nx.indexOf(w);if(k>=0&&(i<0||k<i))i=k});if(i<0)return"";var a=Math.max(0,i-36),b=Math.min(p.x.length,i+110);
+while(a>0&&p.x[a-1]!==" ")a--;var s=p.x.slice(a,b);return(a?"…":"")+hl(s,ws)+(b<p.x.length?"…":"")}
+function close(){box.classList.remove("is-open");cur=-1;input.setAttribute("aria-expanded","false")}
+function active(i){var l=list.querySelectorAll(".manual-search-hit");if(!l.length)return;cur=(i+l.length)%l.length;l.forEach(function(e,k){e.classList.toggle("is-active",k===cur)});l[cur].scrollIntoView({block:"nearest"})}
+function run(){var q=norm(input.value.trim());if(q.length<2){close();return}var ws=q.split(/\s+/).filter(Boolean);
+load().then(function(d){var res=[];d.forEach(function(p){var sc=0,ok=ws.every(function(w){var s=(p.n.indexOf(w)>=0?10:0)+(p.ns.indexOf(w)>=0?4:0)+(p.nx.indexOf(w)>=0?1:0);sc+=s;return s>0});if(ok)res.push([sc,p])});
+res.sort(function(a,b){return b[0]-a[0]});hits=res.slice(0,8).map(function(r){return r[1]});
+list.innerHTML=hits.length?hits.map(function(p){var t=snip(p,ws);return'<a class="manual-search-hit" role="option" href="'+esc(p.u)+'"><span class="manual-search-hit-title">'+hl(p.t,ws)+'</span><span class="manual-search-hit-chapter">'+esc(p.c)+'</span>'+(t?'<span class="manual-search-hit-text">'+t+"</span>":"")+"</a>"}).join(""):'<p class="manual-search-none">'+esc(box.getAttribute("data-none"))+"</p>";
+cur=-1;box.classList.add("is-open");input.setAttribute("aria-expanded","true")}).catch(close)}
+input.addEventListener("input",run);input.addEventListener("focus",function(){if(input.value.trim().length>1)run()});
+input.addEventListener("keydown",function(e){if(e.key==="ArrowDown"){e.preventDefault();active(cur+1)}else if(e.key==="ArrowUp"){e.preventDefault();active(cur-1)}
+else if(e.key==="Enter"){var l=list.querySelectorAll(".manual-search-hit");var a=l[cur<0?0:cur];if(a){e.preventDefault();location.href=a.href}}else if(e.key==="Escape"){close();input.blur()}});
+document.addEventListener("keydown",function(e){var t=e.target;if(e.key==="/"&&!(t&&(t.isContentEditable||/^(INPUT|TEXTAREA|SELECT)$/.test(t.tagName)))){e.preventDefault();input.focus();input.select()}});
+document.addEventListener("pointerdown",function(e){if(!box.contains(e.target))close()})})();</script><!-- compat-1-0-2 --><script>(function(d){function sc(e){var o=getComputedStyle(e).overflowY;return(o==="auto"||o==="scroll")&&e.scrollHeight-e.clientHeight>1}d.addEventListener("click",function(v){if(v.defaultPrevented||v.button||v.metaKey||v.ctrlKey||v.shiftKey||v.altKey)return;var a=v.target.closest&&v.target.closest("a[href*='#']");if(!a||a.target==="_blank")return;var u=new URL(a.href,location.href);if(u.origin!==location.origin||u.pathname!==location.pathname||u.hash.length<2)return;var t=d.getElementById(decodeURIComponent(u.hash.slice(1)));if(!t)return;var e=null;if(sc(t))e=t;else for(var p=t.parentElement;p&&p!==d.body&&p!==d.documentElement;p=p.parentElement)if(sc(p)){e=p;break}if(!e)return;v.preventDefault();var y=e===t?0:e.scrollTop+t.getBoundingClientRect().top-e.getBoundingClientRect().top-e.clientTop-(parseFloat(getComputedStyle(t).scrollMarginTop)||0);e.scrollTo({top:Math.max(0,y),behavior:matchMedia("(prefers-reduced-motion: reduce)").matches?"auto":"smooth"});if(location.hash!==u.hash)history.pushState(null,"",u.hash)},true)})(document)</script><script>(function(w,d){if(w.__rvLangKeep)return;w.__rvLangKeep=1;var K="rv-lang-keep",ss;try{ss=w.sessionStorage;ss.getItem(K)}catch(e){return}function R(){return d.scrollingElement||d.documentElement}function scr(e){var o=getComputedStyle(e).overflowY;return(o==="auto"||o==="scroll")&&e.scrollHeight-e.clientHeight>1}function top0(s){return s===R()?0:s.getBoundingClientRect().top+s.clientTop}function path(e,root){var p=[];while(e&&e!==root){var i=0,s=e;while((s=s.previousElementSibling))i++;p.unshift(i);e=e.parentElement}return e===root?p:null}function at(root,p){var e=root;for(var i=0;i<p.length&&e;i++)e=e.children[p[i]];return e||null}function base(s){return s===R()?d.body:s}function anchor(s){var y=top0(s)+1,e=base(s),best=null;for(var g=0;g<64&&e;g++){var n=null;for(var c=e.firstElementChild;c;c=c.nextElementSibling){var q=getComputedStyle(c).position;if(q==="fixed"||q==="sticky")continue;var r=c.getBoundingClientRect();if(r.height>0&&r.top<=y&&r.bottom>y){n=c;break}}if(!n)break;best=n;e=n}return best}function save(){var Z=[R()].concat([].filter.call(d.querySelectorAll("body *"),function(e){return e.scrollTop>0&&scr(e)}));return Z.map(function(s){var a=anchor(s),r=a&&a.getBoundingClientRect(),m=s.scrollHeight-s.clientHeight;return{s:s===R()?null:path(s,d.documentElement),a:a?path(a,base(s)):null,f:a&&r.height?(top0(s)+1-r.top)/r.height:0,m:m>0?s.scrollTop/m:0}})}d.addEventListener("click",function(v){if(v.button||v.metaKey||v.ctrlKey||v.shiftKey||v.altKey)return;var a=v.target.closest&&v.target.closest("a[hreflang]");if(!a||a.target==="_blank")return;var u=new URL(a.href,location.href);if(u.origin!==location.origin||u.pathname===location.pathname)return;try{ss.setItem(K,JSON.stringify({to:u.pathname,at:Date.now(),L:save()}))}catch(e){}},true);var st=null;try{st=JSON.parse(ss.getItem(K)||"null")}catch(e){}if(!st)return;ss.removeItem(K);if(st.to!==location.pathname||Date.now()-st.at>15000||location.hash.length>1)return;if("scrollRestoration"in history)history.scrollRestoration="manual";var moved=false;["wheel","touchstart","keydown","mousedown"].forEach(function(t){w.addEventListener(t,function(){moved=true},{passive:true,capture:true})});function put(){if(moved)return;st.L.forEach(function(x){var s=x.s?at(d.documentElement,x.s):R();if(!s)return;var a=x.a&&at(base(s),x.a),m=s.scrollHeight-s.clientHeight,v;if(a){var r=a.getBoundingClientRect();v=s.scrollTop+r.top+x.f*r.height-top0(s)-1}else v=x.m*m;v=Math.max(0,Math.min(m,Math.round(v)));if(s.scrollTo)s.scrollTo({top:v,behavior:"instant"});else s.scrollTop=v})}if(d.readyState==="loading")d.addEventListener("DOMContentLoaded",put);else put();w.addEventListener("load",function(){put();setTimeout(put,250)})})(window,document)</script></body></html>
