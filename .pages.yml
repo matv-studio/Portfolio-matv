@@ -64,6 +64,161 @@ content:
     type: rich-text
     options:
       format: html
+- name: apps
+  label: Apps
+  type: collection
+  path: content/apps
+  filename: '{fields.slug}.md'
+  view:
+    primary: name
+    fields:
+    - name
+    - slug
+  fields:
+  - {name: name, label: Name, type: string, required: true}
+  - {name: slug, label: Slug, type: string, required: true}
+  - {name: order, label: Order, type: number}
+  - {name: title, label: SEO title, type: string}
+  - {name: description, label: SEO description, type: text}
+  - {name: overview, label: Overview, type: text}
+  - {name: line, label: Line on the home page, type: string}
+  - {name: icon, label: Icon, type: image}
+  - {name: icon_dark, label: Icon on hover, type: image}
+  - {name: download, label: Download link, type: string}
+  - {name: manual, label: Manual link, type: string}
+  - {name: privacy, label: Privacy policy link, type: string}
+  - {name: hero, label: Hero, type: image}
+  - {name: hero_alt, label: Hero description, type: string}
+  - {name: hero_animated, label: Animated hero, type: boolean}
+  - {name: hero_width, label: Hero width, type: number}
+  - {name: hero_height, label: Hero height, type: number}
+  - name: facts
+    label: Facts
+    type: object
+    list: true
+    fields:
+    - {name: label, label: Label, type: string}
+    - {name: value, label: Value, type: string}
+  - name: features
+    label: Features
+    type: object
+    list: true
+    fields:
+    - {name: image, label: Image, type: image}
+    - {name: title, label: Title, type: string}
+    - {name: text, label: Text, type: text}
+    - {name: wide, label: Full width, type: boolean}
+  - name: body
+    label: Story
+    type: rich-text
+    options:
+      format: html
+- name: privacy
+  label: Privacy policies
+  type: collection
+  path: content/privacy
+  filename: '{fields.slug}.md'
+  view:
+    primary: app_name
+    fields:
+    - app_name
+    - slug
+  fields:
+  - {name: app_name, label: App, type: string, required: true}
+  - {name: slug, label: Slug, type: string, required: true}
+  - {name: app_link, label: App page, type: string}
+  - {name: order, label: Order, type: number}
+  - {name: title, label: SEO title, type: string}
+  - {name: description, label: SEO description, type: text}
+  - {name: overview, label: Overview, type: text}
+  - name: facts
+    label: Facts
+    type: object
+    list: true
+    fields:
+    - {name: label, label: Label, type: string}
+    - {name: value, label: Value, type: string}
+  - name: body
+    label: Policy
+    type: rich-text
+    options:
+      format: html
+- name: revel_manual
+  label: Revel manual
+  type: collection
+  path: content/revel-manual
+  filename: '{fields.slug}.md'
+  view:
+    primary: title
+    fields:
+    - title
+    - chapter
+  fields:
+  - {name: title, label: Title, type: string, required: true}
+  - {name: slug, label: Slug, type: string, required: true}
+  - {name: order, label: Order, type: number}
+  - {name: chapter, label: Chapter, type: string}
+  - {name: chapter_start, label: Opens its chapter, type: boolean}
+  - {name: summary, label: Chapter summary, type: string}
+  - {name: cover, label: Chapter picture, type: image}
+  - {name: lead, label: Lead, type: text}
+  - name: seo
+    label: SEO
+    type: object
+    fields:
+    - {name: title, label: Title, type: string}
+    - {name: description, label: Description, type: text}
+  - name: sections
+    label: On this page
+    type: object
+    list: true
+    fields:
+    - {name: id, label: Anchor, type: string}
+    - {name: title, label: Title, type: string}
+  - {name: related, label: See also, type: string, list: true}
+  - name: body
+    label: Page
+    type: rich-text
+    options:
+      format: html
+- name: cleis_manual
+  label: Cleis manual
+  type: collection
+  path: content/cleis-manual
+  filename: '{fields.slug}.md'
+  view:
+    primary: title
+    fields:
+    - title
+    - chapter
+  fields:
+  - {name: title, label: Title, type: string, required: true}
+  - {name: slug, label: Slug, type: string, required: true}
+  - {name: order, label: Order, type: number}
+  - {name: chapter, label: Chapter, type: string}
+  - {name: chapter_start, label: Opens its chapter, type: boolean}
+  - {name: summary, label: Chapter summary, type: string}
+  - {name: cover, label: Chapter picture, type: image}
+  - {name: lead, label: Lead, type: text}
+  - name: seo
+    label: SEO
+    type: object
+    fields:
+    - {name: title, label: Title, type: string}
+    - {name: description, label: Description, type: text}
+  - name: sections
+    label: On this page
+    type: object
+    list: true
+    fields:
+    - {name: id, label: Anchor, type: string}
+    - {name: title, label: Title, type: string}
+  - {name: related, label: See also, type: string, list: true}
+  - name: body
+    label: Page
+    type: rich-text
+    options:
+      format: html
 media:
   input: media
   output: /media
