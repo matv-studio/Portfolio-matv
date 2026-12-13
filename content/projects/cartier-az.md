@@ -9,7 +9,6 @@ scope: "3D Animation — FX Integration — Colorgrading"
 duration: "4 weeks"
 button_text: ""
 button_link: ""
-video: "/media/projects/cartier-az/film.mp4"
 video_2: ""
 gallery: 
   - "/media/projects/cartier-az/gallery-01.gif"
@@ -23,5 +22,6 @@ gallery:
   - "/media/projects/cartier-az/gallery-09.jpg"
   - "/media/projects/cartier-az/gallery-10.jpg"
 order: 1
+video: /media/cartier-panther.webm
 ---
 <p>Film illustrating the making of a watch at Cartier</p><h3>Challenge</h3><p>How do we make a replica come to life along with a Panther when the time can't allow a full 3D recreation.</p><h3>Solution</h3><p>Modeled and textured the plane matching the replica, HDRI's were taking at shoot and clever camera work alongside AI genarated video.</p>

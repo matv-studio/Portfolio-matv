@@ -12,9 +12,12 @@
         "(work or school accounts).": "(comptes professionnels ou scolaires).",
         "). To delete the copy kept in your Drive: Google Drive › Settings › Manage apps › Cleis › Delete hidden app data.": "). Pour supprimer la copie gardée dans votre Drive : Google Drive › Paramètres › Gérer les applications › Cleis › Supprimer les données d'application masquées.",
         ", including the Limited Use requirements.": ", y compris les exigences d'utilisation limitée (Limited Use).",
+        ", under CC0, and A Beautiful Game (© 2020 ASWF, MaterialX Project; glTF conversion by Ed Mackey) and Materials Variants Shoe (© 2021 Shopify) under": ", sous CC0, et A Beautiful Game (© 2020 ASWF, MaterialX Project ; conversion glTF par Ed Mackey) et Materials Variants Shoe (© 2021 Shopify) sous",
+        ". Lighting: Poly Haven (CC0).": ". Éclairages : Poly Haven (CC0).",
         "2024 - Present": "2024 - Présent",
         "20K+": "20 k+",
         "27 November 2026": "27 novembre 2026",
+        "28 templates": "28 modèles",
         "2D/3D Animation & Video Game": "Animation 2D/3D & Jeux vidéo",
         "3D & 2D Animation": "Animation 3D et 2D",
         "3D Animator — Motion Designer": "Animateur 3D — Motion Designer",
@@ -22,25 +25,44 @@
         "3D tools": "Outils 3D",
         "3D tools often used on my projects": "Outils 3D souvent utilisés sur mes projets",
         "3D tools used on a day to day basis.": "Outils 3D utilisés au quotidien.",
+        "A CMS compatible with Pages CMS, a site map with broken-link checks, multilingual sites, a cart with Stripe or PayPal links and forms received by email.": "Un CMS compatible avec Pages CMS, un plan du site qui repère les liens cassés, des sites multilingues, un panier avec liens Stripe ou PayPal et des formulaires reçus par e-mail.",
+        "A cutting plane you drag through the model to look inside.": "Un plan de coupe que l'on fait glisser dans le modèle pour voir à l'intérieur.",
+        "A desktop 3D viewer for CAD files and meshes, fast with models of hundreds of megabytes.": "Une visionneuse 3D de bureau pour les fichiers CAO et les maillages, rapide avec des modèles de plusieurs centaines de mégaoctets.",
+        "A fast 3D viewer and CAD files converter for animation.": "Une visionneuse 3D rapide et un convertisseur de fichiers CAO pour l'animation.",
+        "A gallery fed by the CMS": "Une galerie nourrie par le CMS",
+        "A home with thumbnails of the files you opened, ready to open again.": "Un accueil avec les vignettes des fichiers ouverts, prêts à être rouverts.",
+        "A native app written in Rust that draws straight with Vulkan, designed for models of several hundred megabytes. An OpenGL 4.3 engine draws the same image on machines without Vulkan.": "Une application native écrite en Rust qui dessine directement avec Vulkan, conçue pour des modèles de plusieurs centaines de mégaoctets. Un moteur OpenGL 4.3 dessine la même image sur les machines sans Vulkan.",
         "A password manager and contact book for Windows and macOS. Your vault stays encrypted on your own computer.": "Un gestionnaire de mots de passe et un carnet de contacts pour Windows et macOS. Votre coffre reste chiffré sur votre propre ordinateur.",
+        "A pinned horizontal gallery driven by the page scroll: add a piece in the CMS and it joins the line.": "Une galerie horizontale épinglée, menée par le défilement de la page : ajoutez une pièce dans le CMS et elle rejoint la file.",
+        "A shortcut fills the app or the website in front of you: Cleis finds the matching account, types or pastes it, and can empty the clipboard right after.": "Un raccourci remplit l'application ou le site au premier plan : Cleis trouve le compte correspondant, le tape ou le colle, et peut vider le presse-papiers juste après.",
         "AI Tools": "Outils d'IA",
         "AI assets & prototyping": "Ressources IA et prototypage",
         "About": "À propos",
         "About me.": "À propos.",
         "Agency": "Agence",
+        "Agency, restaurant, shop, clinic, event, portfolio, 3D gallery and more, in light and dark, in English and French.": "Agence, restaurant, boutique, cabinet, événement, portfolio, galerie 3D et d'autres, en clair et en sombre, en anglais et en français.",
         "An encrypted copy of the vault can be kept where you choose: a private GitHub repository, an SFTP server, a synced folder, or the app folder of OneDrive or Google Drive. The provider stores the file but cannot read it. With Google Drive, Cleis only reaches its own hidden app data folder.": "Une copie chiffrée du coffre peut être gardée où vous voulez : un dépôt GitHub privé, un serveur SFTP, un dossier synchronisé, ou le dossier d'application de OneDrive ou de Google Drive. Le fournisseur garde le fichier mais ne peut pas le lire. Avec Google Drive, Cleis n'atteint que son propre dossier caché de données d'application.",
+        "An exhibition in seven rooms about motion, made only with Revel's tools and installed on first launch: open it, take it apart, reuse anything.": "Une exposition en sept salles sur le mouvement, faite uniquement avec les outils de Revel et installée au premier lancement : ouvrez-la, démontez-la, reprenez ce que vous voulez.",
         "An organization shares chosen folders between its members, with rights per folder, from a server it installs itself (a NAS, a Linux server, a computer of the office) or from a shared folder.": "Une organisation partage des dossiers choisis entre ses membres, avec des droits par dossier, depuis un serveur qu'elle installe elle-même (un NAS, un serveur Linux, un ordinateur du bureau) ou depuis un dossier partagé.",
+        "Animate everything": "Tout animer",
         "Animation & Motion Design": "Animation et Motion Design",
         "App": "Application",
+        "Appear, text, hover, press, loop and scroll animations, springs, drag, overlays, 3D objects and page transitions, set on any layer and played by a few kilobytes of script.": "Apparitions, textes, survols, appuis, boucles et défilement, ressorts, glisser, panneaux, objets 3D et transitions de page, posés sur n'importe quel calque et joués par quelques kilo-octets de script.",
         "Assets and concepts explorations.": "Assets et exploration de concepts.",
+        "Autofill everywhere": "Saisie automatique partout",
         "Available for work.": "Disponible pour de nouveaux projets.",
         "Back": "Retour",
         "Back to top": "Retour en haut",
         "Branding & Graphic design": "Branding & Design graphique",
+        "Build on the page": "Construire sur la page",
         "Building custom plugins and apps for established software": "Création de plugins et d'applications sur mesure pour des logiciels établis",
+        "CAD and meshes alike": "CAO et maillages",
+        "Calendar and tasks": "Agenda et tâches",
         "Changes and contact.": "Modifications et contact.",
         "Changes to this policy are published on this page with a new date. Questions about this policy:": "Les modifications de cette politique sont publiées sur cette page avec une nouvelle date. Questions sur cette politique :",
+        "Check every channel": "Vérifier chaque couche",
         "Children.": "Enfants.",
+        "Choose where your vault is kept in step, see every computer that opens it, and restore a dated backup in one click.": "Choisissez où le coffre se tient à jour, voyez chaque ordinateur qui l'ouvre, et rétablissez une sauvegarde datée en un clic.",
         "Cleis asks Google only for these permissions, and only when you choose Google Drive as the place for your vault or sign in with Google to an organization that offers it.": "Cleis ne demande à Google que ces autorisations, et seulement quand vous choisissez Google Drive pour votre coffre ou que vous vous connectez avec Google à une organisation qui le propose.",
         "Cleis contacts: a contact book next to the passwords": "Contacts Cleis : un carnet de contacts à côté des mots de passe",
         "Cleis for Windows and macOS": "Cleis pour Windows et macOS",
@@ -49,14 +71,35 @@
         "Cleis is not directed to children under 13.": "Cleis ne s'adresse pas aux enfants de moins de 13 ans.",
         "Cleis keeps passwords, two-factor codes, recovery keys and contacts in a vault sealed on your computer, with AES-256-GCM and a key derived from your password by Argon2id. A keyboard shortcut types them into the app or web page in front of you.": "Cleis garde mots de passe, codes de double authentification, clés de récupération et contacts dans un coffre scellé sur votre ordinateur, avec AES-256-GCM et une clé tirée de votre mot de passe par Argon2id. Un raccourci clavier les tape dans l'application ou la page web devant vous.",
         "Cleis keeps your passwords and contacts in a vault encrypted on your own computer, fills them in for you, and shares chosen folders with your team.": "Cleis garde vos mots de passe et vos contacts dans un coffre chiffré sur votre propre ordinateur, les remplit pour vous et partage les dossiers choisis avec votre équipe.",
+        "Cleis keeps your passwords, contacts, calendar and notes in one encrypted vault on your computer. Everything is sealed on the device before it leaves it: the places where your vault is synced and your team's server only ever see encrypted files. A native app, written in Rust and drawn by the GPU.": "Cleis garde vos mots de passe, vos contacts, votre agenda et vos notes dans un coffre chiffré sur votre ordinateur. Tout est scellé sur l'appareil avant d'en sortir : les lieux où le coffre se synchronise et le serveur de votre équipe ne voient que des fichiers chiffrés. Une application native, écrite en Rust et dessinée par la carte graphique.",
+        "Cleis keeps your passwords, contacts, calendar and notes in one vault encrypted on your computer, kept in step on all your computers and shared with your team.": "Cleis garde vos mots de passe, contacts, agenda et notes dans un coffre chiffré sur votre ordinateur, tenu à jour sur tous vos ordinateurs et partagé avec votre équipe.",
         "Cleis organization: shared folders with access, edit and show-password rights per member": "Organisation dans Cleis : dossiers partagés avec droits d'accès, de modification et d'affichage des mots de passe par membre",
         "Cleis shortcuts: fill and copy from the keyboard": "Raccourcis de Cleis : remplir et copier au clavier",
         "Cleis unlock screen with a PIN": "Écran d'ouverture de Cleis avec un code PIN",
         "Cleis vault: passwords with their two-factor codes, subscriptions and recovery keys": "Coffre Cleis : mots de passe avec leurs codes de double authentification, abonnements et clés de récupération",
+        "Cleis — Autofill everywhere": "Cleis — Saisie automatique partout",
+        "Cleis — Calendar and tasks": "Cleis — Agenda et tâches",
+        "Cleis — Contacts": "Cleis — Contacts",
+        "Cleis — Health": "Cleis — Santé",
+        "Cleis — Library": "Cleis — Bibliothèque",
         "Cleis — Password manager for Windows and macOS": "Cleis — Gestionnaire de mots de passe pour Windows et macOS",
+        "Cleis — Passwords, contacts, calendar and pages, end-to-end encrypted": "Cleis — Mots de passe, contacts, agenda et pages, chiffrés de bout en bout",
+        "Cleis — Security": "Cleis — Sécurité",
+        "Cleis — Sync and backups": "Cleis — Synchronisation et sauvegardes",
+        "Cleis — Tables and views": "Cleis — Tables et vues",
+        "Cleis — Vault": "Cleis — Coffre",
         "Cleis's use and transfer to any other app of information received from Google APIs will adhere to the": "L'utilisation par Cleis des informations reçues des API Google, et leur transfert à toute autre application, respecteront la",
+        "Cleis: passwords, contacts, calendar and pages, end-to-end encrypted, on Windows and macOS": "Cleis : mots de passe, contacts, agenda et pages, chiffrés de bout en bout, sous Windows et macOS",
         "Common tools": "Outils courants",
+        "Compare side by side": "Comparer côte à côte",
         "Connections Cleis makes.": "Connexions établies par Cleis.",
+        "Contact types with their own fields, labels, birthdays, duplicates merged, and imports from Outlook, Google, Thunderbird or LinkedIn.": "Types de contacts avec leurs propres champs, étiquettes, anniversaires, doublons fusionnés, et import depuis Outlook, Google, Thunderbird ou LinkedIn.",
+        "Contacts": "Contacts",
+        "Content, languages, shop": "Contenus, langues, boutique",
+        "Contents": "Sommaire",
+        "Conversion": "Conversion",
+        "Convert for your pipeline": "Convertir pour votre chaîne",
+        "Convert in one click": "Convertir en un clic",
         "Copies you choose to keep elsewhere.": "Les copies que vous choisissez de garder ailleurs.",
         "Create, read, update and delete the Cleis vault file in the hidden app data folder of your Google Drive. Cleis cannot see, open or change any other file of your Drive, and the folder is not shown in your Drive.": "Créer, lire, modifier et supprimer le fichier coffre de Cleis dans le dossier caché de données d'application de votre Google Drive. Cleis ne peut voir, ouvrir ni modifier aucun autre fichier de votre Drive, et ce dossier n'apparaît pas dans votre Drive.",
         "Creation and Digital innovation": "Création et innovation digitale",
@@ -65,25 +108,47 @@
         "Data received from Google and Microsoft is used only to keep your vault in step between your computers and to sign you in to your organization. It is never sold, never used for advertising and never used to train AI models.": "Les données reçues de Google et de Microsoft servent uniquement à tenir votre coffre à jour entre vos ordinateurs et à vous connecter à votre organisation. Elles ne sont jamais vendues, jamais utilisées pour la publicité et jamais utilisées pour entraîner des modèles d'IA.",
         "Data received from Google is not sold, not shared with or transferred to anyone, not used for advertising, not used to train artificial intelligence or machine learning models, and not read by anyone at MATV.": "Les données reçues de Google ne sont ni vendues, ni partagées ou transférées à quiconque, ni utilisées pour la publicité, ni utilisées pour entraîner des modèles d'intelligence artificielle ou d'apprentissage automatique, ni lues par qui que ce soit chez MATV.",
         "Data sent to MATV": "Données envoyées à MATV",
+        "Databases inside your pages, with views by person, status, calendar or timeline, relations between tables and their own fields.": "Des bases de données dans vos pages, avec des vues par personne, par état, en calendrier ou en frise, des relations entre tables et leurs propres champs.",
+        "Day, week, month and team views, tasks with durations, Outlook, Microsoft 365 and Google calendars beside yours, and a private link to publish your own.": "Vues jour, semaine, mois et équipe, tâches avec durée, agendas Outlook, Microsoft 365 et Google à côté du vôtre, et un lien privé pour publier le vôtre.",
+        "Design — Motion — CMS — Publishing": "Design — Animation — CMS — Publication",
+        "Design, animate and publish real websites, without code.": "Concevoir, animer et publier de vrais sites, sans code.",
+        "Design, animate and publish real websites. No code, no account, no subscription.": "Concevoir, animer et publier de vrais sites. Sans code, sans compte, sans abonnement.",
         "Designed and animated beautiful visuals bringing clients vision to life": "Conception et animation de superbes visuels, donnant vie à la vision des clients",
         "Details": "Détails",
         "Digital Artist": "Artiste digital",
         "Digital assets": "Assets digital",
+        "Distances between points, edges and faces, with their components along each axis.": "Distances entre points, arêtes et faces, avec leurs composantes sur chaque axe.",
+        "Download": "Télécharger",
         "Duration": "Durée",
+        "Edges, topology, gloss and the other render channels, shown one by one like a material viewer.": "Arêtes, topologie, brillance et les autres couches de rendu, montrées une à une comme dans une visionneuse de matières.",
         "Editing — Color Grading": "Montage — Étalonnage",
         "Editing — FX — Color Grading": "Montage — FX — Étalonnage",
         "Encryption": "Chiffrement",
+        "End-to-end encryption by default, audited Rust cryptography only, and Cleis opened with your password, a PIN, Windows Hello or Touch ID, with an optional authenticator code and an offline recovery key.": "Chiffrement de bout en bout par défaut, uniquement de la cryptographie Rust auditée, et Cleis ouvert par votre mot de passe, un code PIN, Windows Hello ou Touch ID, avec un code d'authentification facultatif et une clé de secours hors ligne.",
+        "Every color follows the theme, and visitors switch with one tap.": "Chaque couleur suit le thème, et les visiteurs basculent d'un geste.",
         "Everything you put in Cleis (passwords, usernames, web addresses, two-factor secrets, recovery keys, notes, contacts, settings) is kept in a vault file on your computer. The vault is sealed with AES-256-GCM, with a key derived from your password by Argon2id. Your password is never written to disk and never sent anywhere.": "Tout ce que vous mettez dans Cleis (mots de passe, identifiants, adresses web, secrets de double authentification, clés de récupération, notes, contacts, réglages) est gardé dans un fichier coffre sur votre ordinateur. Le coffre est scellé avec AES-256-GCM, par une clé tirée de votre mot de passe par Argon2id. Votre mot de passe n'est jamais écrit sur le disque ni envoyé nulle part.",
         "Experience.": "Expérience.",
+        "Exploded view": "Vue éclatée",
+        "Eyecandy Demo": "Eyecandy Demo",
+        "Eyecandy Demo, the site Revel installs on first launch: a split-letter headline over a liquid chrome drop, then a pinned horizontal gallery": "Eyecandy Demo, le site que Revel installe au premier lancement : un titre en lettres séparées sur une goutte de chrome liquide, puis une galerie horizontale épinglée",
+        "Fast, really": "Rapide, vraiment",
+        "Features": "Fonctions",
+        "Files in tabs, one window. Drag a tab into the view to split it, up to four views, with linked cameras and selection.": "Des fichiers en onglets, une seule fenêtre. Glissez un onglet dans la vue pour la partager, jusqu'à quatre vues, caméras et sélection liées.",
+        "Files side by side, with linked cameras and a linked selection.": "Des fichiers côte à côte, avec caméras liées et sélection liée.",
         "For teams": "Pour les équipes",
+        "Formats": "Formats",
+        "Formats, density, parts and compression, with the number of triangles and the deviation from the exact surface before you save.": "Formats, densité, pièces et compression, avec le nombre de triangles et l'écart à la surface exacte avant l'enregistrement.",
+        "Four moments on any layer, plus loops and text effects, ready-made curves and springs, and custom scroll animations that follow an element, its section or the page.": "Quatre moments sur n'importe quel calque, des boucles et des effets de texte, des courbes et des ressorts, et des animations au défilement qui suivent un élément, sa section ou la page.",
         "Fully utilizing my skill set in various project ranging from 3D animation, motion design to webdesign and print": "Mettre pleinement à profit mes compétences dans divers projets allant de l'animation 3D et du motion design à la conception web et au print",
         "Fx & Integration": "Fx & Intégration",
+        "GLB, OBJ or FBX: one slider from fidelity to performance, a guaranteed deviation in millimeters, the assembly kept or flattened, quantized, meshopt or Draco compression.": "GLB, OBJ ou FBX : un curseur de la fidélité à la performance, un écart garanti en millimètres, l'assemblage conservé ou aplati, compression quantifiée, meshopt ou Draco.",
         "Gallery": "Galerie",
         "Get in touch": "Contactez-moi",
         "GitHub, to look for a new version of Cleis. As with any web request, GitHub sees your computer's IP address.": "GitHub, pour chercher une nouvelle version de Cleis. Comme pour toute requête web, GitHub voit l'adresse IP de votre ordinateur.",
         "Google API Services User Data Policy": "Règle sur les données utilisateur des services d'API Google",
         "Google video and image generation toolset": "Outils de génération d'images et de vidéos de Google",
         "Graphic Designer": "Graphiste",
+        "Health": "Santé",
         "High def sculpting.": "Sculpture haute définition.",
         "How Cleis handles your data, including data received from Google and Microsoft.": "Comment Cleis traite vos données, y compris celles reçues de Google et de Microsoft.",
         "How it is used": "Utilisation",
@@ -97,42 +162,124 @@
         "I’m Matthis Verniory, a digital artist based in France with over 4 years of experience crafting thoughtful, visually driven creative solutions.": "Matthis Verniory, artiste digital basé en France avec plus de 4 ans d'expérience, je trouve des solutions créatives, réfléchies et visuelles à vos problèmes techniques.",
         "Keeping and deleting your data.": "Conservation et suppression de vos données.",
         "Know which Google account is connected: its email address and account identifier. Google may include your name and picture in the sign-in token; Cleis does not use or keep them.": "Savoir quel compte Google est connecté : son adresse e-mail et son identifiant de compte. Google peut joindre votre nom et votre photo au jeton de connexion ; Cleis ne les utilise ni ne les garde.",
+        "Languages": "Langues",
         "Let’s work together to bring your ideas to life.": "Travaillons ensemble et donnons vie à vos idées.",
+        "Library": "Bibliothèque",
+        "License": "Licence",
+        "Light and dark": "Clair et sombre",
+        "Light or dark theme": "Thème clair ou sombre",
+        "Lighting": "Éclairage",
         "Logo design": "Création de logo",
+        "Made for animation": "Fait pour l'animation",
+        "Made to be handled": "Fait pour être manipulé",
         "Magnific Spaces node space creator": "Création d'espaces de travail en nœuds",
+        "Manual": "Manuel",
+        "Measure": "Mesure",
         "Modeling - Texturing - Rigging": "Modélisation - Texturation - Rigging",
         "Modeling — Shading — Fx — Render": "Modélisation — Shading — FX — Rendu",
+        "Models in the screenshots:": "Modèles des captures :",
         "Motion design": "Design d'animation",
         "Motion design — FX — Color Grading": "Motion design — FX — Étalonnage",
+        "Motion without code": "Animation sans code",
+        "Navigation schemes of the usual 3D software, section, measure and exploded view, tabs and several views side by side, in a light or dark theme.": "Les navigations des logiciels 3D courants, coupe, mesure et vue éclatée, onglets et plusieurs vues côte à côte, en thème clair ou sombre.",
+        "Next": "Suivant",
         "No account with us": "Aucun compte chez nous",
         "No advertising, no analytics, and no Cleis server collecting your data. How Cleis handles your data, including data from Google and Microsoft, is set out in the": "Ni publicité, ni mesure d'audience, ni serveur Cleis qui collecte vos données. La façon dont Cleis traite vos données, y compris celles de Google et de Microsoft, est décrite dans la",
+        "No advertising, no analytics, and no Cleis server collecting your data. How Cleis handles your data, including data received from Google and Microsoft, is set out in its": "Ni publicité, ni mesure d'audience, ni serveur Cleis qui recueille vos données. La façon dont Cleis traite vos données, y compris celles reçues de Google et de Microsoft, est décrite dans sa",
         "No-code web design — CMS": "Conception web sans code — CMS",
         "No-code web design.": "Conception web sans code.",
         "None": "Aucune",
+        "Normals, albedo, reflectivity, gloss and topology in bands across the view, beside the lit model. Click a band to isolate it.": "Normales, albédo, réflectivité, brillance et topologie en bandes sur la vue, à côté du modèle éclairé. Un clic sur une bande l'isole.",
+        "Obview 3D in the dark theme, orbiting around a textured WWII flight helmet on its wooden stand": "Obview 3D en thème sombre, tournant autour d'un casque d'aviateur de la Seconde Guerre mondiale texturé, sur son support en bois",
+        "Obview 3D opens STEP, IGES, STL, OBJ, glTF and FBX files of hundreds of megabytes in a moment, and converts them to optimized meshes.": "Obview 3D ouvre en un instant des fichiers STEP, IGES, STL, OBJ, glTF et FBX de plusieurs centaines de mégaoctets, et les convertit en maillages optimisés.",
+        "Obview 3D showing a machined part, with the view cube in the corner": "Obview 3D montrant une pièce usinée, avec le cube de vue dans le coin",
+        "Obview 3D — A fast 3D viewer and CAD files converter for animation": "Obview 3D — Une visionneuse 3D rapide et un convertisseur de fichiers CAO pour l'animation",
+        "Obview 3D — A fast 3D viewer for CAD files and meshes": "Obview 3D — Une visionneuse 3D rapide pour les fichiers CAO et les maillages",
+        "Obview 3D — Check every channel": "Obview 3D — Vérifier chaque couche",
+        "Obview 3D — Compare side by side": "Obview 3D — Comparer côte à côte",
+        "Obview 3D — Conversion": "Obview 3D — Conversion",
+        "Obview 3D — Convert for your pipeline": "Obview 3D — Convertir pour votre chaîne",
+        "Obview 3D — Exploded view": "Obview 3D — Vue éclatée",
+        "Obview 3D — Lighting": "Obview 3D — Éclairage",
+        "Obview 3D — Measure": "Obview 3D — Mesure",
+        "Obview 3D — Pick up where you left off": "Obview 3D — Reprendre où vous en étiez",
+        "Obview 3D — Recent files": "Obview 3D — Fichiers récents",
+        "Obview 3D — Render views": "Obview 3D — Vues de rendu",
+        "Obview 3D — Section": "Obview 3D — Coupe",
+        "Obview 3D — See it in good light": "Obview 3D — Le voir sous un bon éclairage",
+        "Obview 3D — Several views": "Obview 3D — Plusieurs vues",
+        "Obview 3D — Take assemblies apart": "Obview 3D — Démonter les assemblages",
+        "Obview opens CAD files with their exact surfaces (OpenCASCADE) and meshes of hundreds of megabytes, drawn by Vulkan with mesh shaders and clustered geometry that keeps its detail where you look.": "Obview ouvre les fichiers CAO avec leurs surfaces exactes (OpenCASCADE) et des maillages de plusieurs centaines de mégaoctets, dessinés par Vulkan avec des mesh shaders et une géométrie en grappes qui garde son détail là où vous regardez.",
+        "On all your computers": "Sur tous vos ordinateurs",
+        "On this page": "Sur cette page",
         "On your other computers": "Sur vos autres ordinateurs",
+        "One button turns a CAD assembly into a light GLB, OBJ or FBX for Blender, Maya, Cinema 4D or a web viewer, with a guaranteed maximum deviation and the hierarchy kept.": "Un bouton transforme un assemblage CAO en GLB, OBJ ou FBX léger pour Blender, Maya, Cinema 4D ou une visionneuse web, avec un écart maximal garanti et la hiérarchie conservée.",
+        "OneDrive, Google Drive, a NAS (Synology, QNAP, Nextcloud), an SFTP server, a GitHub repository or any folder. Cleis only sends what changed and keeps dated backups on each computer.": "OneDrive, Google Drive, un NAS (Synology, QNAP, Nextcloud), un serveur SFTP, un dépôt GitHub ou n'importe quel dossier. Cleis n'envoie que ce qui a changé et garde des sauvegardes datées sur chaque ordinateur.",
+        "Open STEP, IGES, glTF, FBX, OBJ and STL, look at them properly, export clean meshes for your 3D software. For Windows, macOS and Linux.": "Ouvrez des fichiers STEP, IGES, glTF, FBX, OBJ et STL, regardez-les comme il faut, exportez des maillages propres pour votre logiciel 3D. Pour Windows, macOS et Linux.",
+        "Open STEP, IGES, glTF, FBX, OBJ and STL, look at them properly, export clean meshes for your 3D software. Obview has no account, measures nothing and only reads your files, never modifies them.": "Ouvrez des fichiers STEP, IGES, glTF, FBX, OBJ et STL, regardez-les comme il faut, exportez des maillages propres pour votre logiciel 3D. Obview n'a pas de compte, ne mesure rien et lit vos fichiers sans jamais les modifier.",
         "Organizations.": "Organisations.",
+        "Page": "Page",
+        "Pages with rich blocks: columns, equations, bookmarks, synced blocks, files and media. Every change is merged between your computers, never overwritten.": "Des pages en blocs riches : colonnes, équations, signets, blocs synchronisés, fichiers et médias. Chaque modification est fusionnée entre vos ordinateurs, jamais écrasée.",
+        "Passwords — Contacts — Calendar — Pages": "Mots de passe — Contacts — Agenda — Pages",
         "Passwords — Contacts — Teams": "Mots de passe — Contacts — Équipes",
+        "Passwords, contacts, calendar and pages in one vault, encrypted on your own computers.": "Mots de passe, contacts, agenda et pages dans un seul coffre, chiffré sur vos propres ordinateurs.",
+        "Passwords, contacts, calendar and pages, end-to-end encrypted.": "Mots de passe, contacts, agenda et pages, chiffrés de bout en bout.",
+        "Passwords, two-factor codes and subscriptions with their renewal dates, your own columns and formulas, folders, favourites and a history of every change.": "Mots de passe, codes à deux facteurs et abonnements avec leurs dates de renouvellement, vos propres colonnes et formules, dossiers, favoris et historique de chaque modification.",
+        "Physically based materials under ten lighting presets or your own HDRI, with exposure, rotation, tint and the environment blurred in the background.": "Des matières physiques sous dix éclairages prêts ou votre propre HDRI, avec exposition, rotation, teinte et l'environnement flouté en fond.",
+        "Pick up where you left off": "Reprendre où vous en étiez",
         "Platforms": "Plateformes",
         "Policy": "Politique",
         "Portrait of Matthis Verniory": "Portrait de Matthis Verniory",
+        "Previous": "Précédent",
         "Print design": "Design print & Web",
         "Privacy policy": "Politique de confidentialité",
         "Privacy policy — Cleis": "Politique de confidentialité — Cleis",
         "Projects delivered": "Projets réalisés",
+        "Publish to any SFTP host or to GitHub Pages, or copy the folder wherever you like. This site is made and published with Revel.": "Publiez sur n'importe quel hébergement SFTP ou sur GitHub Pages, ou copiez le dossier où vous voulez. Ce site est fait et publié avec Revel.",
         "Ranks.": "Rangs.",
         "Reach out.": "Contactez-moi.",
         "Real time rendering and game dev.": "Rendu temps réel et développement de jeux.",
+        "Recent files": "Fichiers récents",
+        "Recent files as thumbnails on the home page, with search and pinning; hovering a tab previews its model.": "Les fichiers récents en vignettes sur l'accueil, avec recherche et épinglage ; survoler un onglet montre son modèle.",
         "Remove the place in Cleis (Settings › Account), then revoke Cleis in your Google Account (": "Retirez l'endroit dans Cleis (Réglages › Compte), puis révoquez Cleis dans votre compte Google (",
         "Removing access": "Retirer l'accès",
+        "Render views": "Vues de rendu",
+        "Renderer": "Rendu",
+        "Revel edits a website on the page itself: layers, styles, breakpoints, components and a CMS, the way Webflow, Framer or Figma work. Everything runs on your computer, and the site is standard files that keep working without Revel.": "Revel modifie un site sur la page elle-même : calques, styles, points de rupture, composants et CMS, comme Webflow, Framer ou Figma. Tout tourne sur votre ordinateur, et le site est fait de fichiers standard qui fonctionnent sans Revel.",
+        "Revel is a visual website editor for Windows, macOS and Linux: layers, styles, a CMS and animations without code, and a site in plain files that you own and host anywhere.": "Revel est un éditeur visuel de sites pour Windows, macOS et Linux : calques, styles, CMS et animations sans code, et un site en fichiers simples que vous possédez et hébergez où vous voulez.",
+        "Revel — 28 templates": "Revel — 28 modèles",
+        "Revel — A gallery fed by the CMS": "Revel — Une galerie nourrie par le CMS",
+        "Revel — Animate everything": "Revel — Tout animer",
+        "Revel — Build on the page": "Revel — Construire sur la page",
+        "Revel — Content, languages, shop": "Revel — Contenus, langues, boutique",
+        "Revel — Design, animate and publish real websites": "Revel — Concevoir, animer et publier de vrais sites",
+        "Revel — Eyecandy Demo": "Revel — Eyecandy Demo",
+        "Revel — Light and dark": "Revel — Clair et sombre",
+        "Revel — Touch": "Revel — Toucher",
+        "STEP and IGES are read from their exact surfaces through OpenCASCADE, with their parts, names and colors. glTF, GLB, FBX, OBJ and STL open with their materials and textures.": "STEP et IGES sont lus depuis leurs surfaces exactes par OpenCASCADE, avec leurs pièces, leurs noms et leurs couleurs. glTF, GLB, FBX, OBJ et STL s'ouvrent avec leurs matières et leurs textures.",
         "Scope": "Portée",
+        "Section": "Coupe",
         "Sections": "Sections",
+        "Sections, text, images, buttons and ready-made blocks, written directly in the page. Each layer carries its own styles, and every screen size is set separately.": "Sections, textes, images, boutons et blocs prêts à l'emploi, écrits directement dans la page. Chaque calque porte ses propres styles, et chaque taille d'écran se règle à part.",
+        "Security": "Sécurité",
+        "See also": "Voir aussi",
+        "See it in good light": "Le voir sous un bon éclairage",
         "Seminar 3D mapping": "Séminaire mapping 3D",
+        "Several views": "Plusieurs vues",
+        "Shared spaces, roles, a security policy and an activity log, served by a small Cleis server you run yourself on a NAS, a Linux server or in Docker, or through a shared folder.": "Espaces partagés, rôles, règles de sécurité et journal d'activité, servis par un petit serveur Cleis que vous faites tourner vous-même sur un NAS, un serveur Linux ou dans Docker, ou par un dossier partagé.",
         "Sharing": "Partage",
         "Social media graphics": "Visuels pour réseaux sociaux",
         "Social networks": "Réseaux sociaux",
         "Start a Project": "Démarrer un projet",
+        "Stickers to throw with momentum, collisions and elastic edges, and an image that reveals another one under the pointer.": "Des autocollants à lancer, avec élan, collisions et bords élastiques, et une image qui en révèle une autre sous le pointeur.",
         "Story": "Le projet",
         "Storyboard — Editing — Designing": "Storyboard — Montage — Design",
+        "Studio, interior, outdoor and neon lighting from HDR images, with the environment as background if you want it.": "Éclairages studio, intérieur, extérieur et néon tirés d'images HDR, avec l'environnement en fond si vous le souhaitez.",
+        "Sync and backups": "Synchronisation et sauvegardes",
+        "Tables and views": "Tables et vues",
+        "Take assemblies apart": "Démonter les assemblages",
+        "The part tree with search and properties, and the tools of a CAD viewer: measure, section, exploded view, focus, orthographic camera, screenshot.": "L'arbre des pièces avec recherche et propriétés, et les outils d'une visionneuse CAO : mesure, coupe, vue éclatée, focus, caméra orthographique, capture.",
+        "The parts of an assembly moved apart with a single slider.": "Les pièces d'un assemblage écartées d'un seul curseur.",
         "The places you chose for your vault, and the server of your organization.": "Les endroits choisis pour votre coffre, et le serveur de votre organisation.",
         "The same rules apply: not sold, not shared, not used for advertising or to train AI models.": "Les mêmes règles s'appliquent : ni vendues, ni partagées, ni utilisées pour la publicité ou pour entraîner des modèles d'IA.",
         "The sign-in pages of GitHub, Google or Microsoft, opened in your browser when you connect an account.": "Les pages de connexion de GitHub, Google ou Microsoft, ouvertes dans votre navigateur quand vous reliez un compte.",
@@ -143,15 +290,20 @@
         "To find your vault on another computer, you can choose a place where Cleis keeps an encrypted copy of it: a private GitHub repository, an SFTP server, a folder kept by a sync app, the app folder of your OneDrive, or the hidden app data folder of your Google Drive. Cleis sends that place only the encrypted vault file. The provider stores it under its own terms but cannot read it.": "Pour retrouver votre coffre sur un autre ordinateur, vous pouvez choisir un endroit où Cleis en garde une copie chiffrée : un dépôt GitHub privé, un serveur SFTP, un dossier tenu par une application de synchronisation, le dossier d'application de votre OneDrive, ou le dossier caché de données d'application de votre Google Drive. Cleis n'envoie à cet endroit que le fichier coffre chiffré. Le fournisseur le garde selon ses propres conditions, sans pouvoir le lire.",
         "Tools commonly used across every type of projects.": "Outils couramment utilisés dans tous les types de projets.",
         "Tools.": "Outils.",
+        "Touch": "Toucher",
+        "Turn a CAD file into an optimized GLB, OBJ or FBX mesh: density, structure, parts and Draco compression, with the result shown before saving.": "Transformez un fichier CAO en maillage GLB, OBJ ou FBX optimisé : densité, structure, pièces et compression Draco, avec le résultat montré avant l'enregistrement.",
         "Typography & color palettes": "Typographie et palettes de couleurs",
         "Updated": "Mise à jour",
+        "Vault": "Coffre",
         "Video and Image Upscale": "Agrandissement de vidéos et d'images",
+        "Weak, reused and old passwords and accounts without two-factor codes, vault by vault, in one place.": "Mots de passe faibles, réutilisés ou anciens et comptes sans double authentification, coffre par coffre, au même endroit.",
         "Web Design": "Design Web",
         "Web design": "Design web",
         "What Cleis keeps on your computer.": "Ce que Cleis garde sur votre ordinateur.",
         "When you join an organization, its server receives the profile you set in Cleis (name, email address, photo), the encrypted items of the folders it shares with you, and the activity its policy asks for. That server is installed and run by the organization (on its NAS, its own server, a computer of the office, or a shared folder), which is responsible for that data.": "Quand vous rejoignez une organisation, son serveur reçoit le profil que vous avez réglé dans Cleis (nom, adresse e-mail, photo), les éléments chiffrés des dossiers qu'elle partage avec vous et l'activité que sa règle demande. Ce serveur est installé et géré par l'organisation (sur son NAS, son propre serveur, un ordinateur du bureau ou un dossier partagé), qui est responsable de ces données.",
         "When you sign in with Google to an organization, the sign-in token goes once to that organization's own server, which checks it and records the account identifier to recognise you next time. That server is run by your organization, not by MATV.": "Quand vous vous connectez avec Google à une organisation, le jeton de connexion part une fois vers le serveur de cette organisation, qui le vérifie et enregistre l'identifiant du compte pour vous reconnaître la fois suivante. Ce serveur est géré par votre organisation, pas par MATV.",
         "Windows — macOS": "Windows — macOS",
+        "Windows — macOS — Linux": "Windows — macOS — Linux",
         "With OneDrive as the place for your vault, Cleis asks Microsoft for access to its own app folder in your OneDrive (Files.ReadWrite.AppFolder), to stay connected without asking you again (offline_access) and to know which account is connected (User.Read). It reads and writes only the encrypted vault file in that folder. Signing in with Microsoft to an organization works as described for Google above.": "Avec OneDrive pour votre coffre, Cleis demande à Microsoft l'accès à son propre dossier d'application dans votre OneDrive (Files.ReadWrite.AppFolder), de rester connecté sans vous redemander (offline_access) et de savoir quel compte est connecté (User.Read). Il ne lit et n'écrit que le fichier coffre chiffré dans ce dossier. La connexion avec Microsoft à une organisation fonctionne comme décrit pour Google ci-dessus.",
         "Work": "Travail",
         "Year": "Année",
@@ -160,6 +312,7 @@
         "Your data stays on your computer, and in the places you chose, until you delete it. Settings › Account › Delete account removes the vault and its backups from your computer and, if you tick it, the copy in your sync place. Uninstalling Cleis leaves the vault file in place, so that you can open it again later.": "Vos données restent sur votre ordinateur, et aux endroits que vous avez choisis, jusqu'à ce que vous les supprimiez. Réglages › Compte › Supprimer le compte retire le coffre et ses sauvegardes de votre ordinateur et, si vous cochez la case, la copie à votre endroit de synchronisation. Désinstaller Cleis laisse le fichier coffre en place, pour pouvoir le rouvrir plus tard.",
         "Your vault file in the app data folder is read and written only to keep your vault in step between your computers. Its content is encrypted before it leaves your computer.": "Votre fichier coffre dans le dossier de données d'application n'est lu et écrit que pour tenir votre coffre à jour entre vos ordinateurs. Son contenu est chiffré avant de quitter votre ordinateur.",
         "Your vault is encrypted on your computer. When you choose to keep a copy elsewhere, that copy is the same encrypted file.": "Votre coffre est chiffré sur votre ordinateur. Quand vous choisissez d'en garder une copie ailleurs, cette copie est le même fichier chiffré.",
+        "Yours, everywhere": "À vous, partout",
         "from 3D modeling, storyboards to animation, motion design and webdesign": "de la modélisation 3D, storyboards à l'animation, motion design et webdesign",
         "privacy policy": "politique de confidentialité",
         "top — 0.19%": "top — 0,19 %",
@@ -167,160 +320,7 @@
         "top — 0.94%": "top — 0,94 %",
         "top — 2.1%": "top — 2,1 %",
         "© 2026 All rights reserved": "© 2026 Tous droits réservés",
-        "— focused on creativity and efficiency.": "— axé sur la créativité et l'efficacité.",
-        "Cleis — Passwords, contacts, calendar and pages, end-to-end encrypted": "Cleis — Mots de passe, contacts, agenda et pages, chiffrés de bout en bout",
-        "Cleis keeps your passwords, contacts, calendar and notes in one vault encrypted on your computer, kept in step on all your computers and shared with your team.": "Cleis garde vos mots de passe, contacts, agenda et notes dans un coffre chiffré sur votre ordinateur, tenu à jour sur tous vos ordinateurs et partagé avec votre équipe.",
-        "Passwords, contacts, calendar and pages in one vault, encrypted on your own computers.": "Mots de passe, contacts, agenda et pages dans un seul coffre, chiffré sur vos propres ordinateurs.",
-        "Passwords — Contacts — Calendar — Pages": "Mots de passe — Contacts — Agenda — Pages",
-        "Cleis keeps your passwords, contacts, calendar and notes in one encrypted vault on your computer. Everything is sealed on the device before it leaves it: the places where your vault is synced and your team's server only ever see encrypted files. A native app, written in Rust and drawn by the GPU.": "Cleis garde vos mots de passe, vos contacts, votre agenda et vos notes dans un coffre chiffré sur votre ordinateur. Tout est scellé sur l'appareil avant d'en sortir : les lieux où le coffre se synchronise et le serveur de votre équipe ne voient que des fichiers chiffrés. Une application native, écrite en Rust et dessinée par la carte graphique.",
-        "On all your computers": "Sur tous vos ordinateurs",
-        "OneDrive, Google Drive, a NAS (Synology, QNAP, Nextcloud), an SFTP server, a GitHub repository or any folder. Cleis only sends what changed and keeps dated backups on each computer.": "OneDrive, Google Drive, un NAS (Synology, QNAP, Nextcloud), un serveur SFTP, un dépôt GitHub ou n'importe quel dossier. Cleis n'envoie que ce qui a changé et garde des sauvegardes datées sur chaque ordinateur.",
-        "Shared spaces, roles, a security policy and an activity log, served by a small Cleis server you run yourself on a NAS, a Linux server or in Docker, or through a shared folder.": "Espaces partagés, rôles, règles de sécurité et journal d'activité, servis par un petit serveur Cleis que vous faites tourner vous-même sur un NAS, un serveur Linux ou dans Docker, ou par un dossier partagé.",
-        "Cleis: passwords, contacts, calendar and pages, end-to-end encrypted, on Windows and macOS": "Cleis : mots de passe, contacts, agenda et pages, chiffrés de bout en bout, sous Windows et macOS",
-        "Vault": "Coffre",
-        "Passwords, two-factor codes and subscriptions with their renewal dates, your own columns and formulas, folders, favourites and a history of every change.": "Mots de passe, codes à deux facteurs et abonnements avec leurs dates de renouvellement, vos propres colonnes et formules, dossiers, favoris et historique de chaque modification.",
-        "Autofill everywhere": "Saisie automatique partout",
-        "A shortcut fills the app or the website in front of you: Cleis finds the matching account, types or pastes it, and can empty the clipboard right after.": "Un raccourci remplit l'application ou le site au premier plan : Cleis trouve le compte correspondant, le tape ou le colle, et peut vider le presse-papiers juste après.",
-        "Calendar and tasks": "Agenda et tâches",
-        "Day, week, month and team views, tasks with durations, Outlook, Microsoft 365 and Google calendars beside yours, and a private link to publish your own.": "Vues jour, semaine, mois et équipe, tâches avec durée, agendas Outlook, Microsoft 365 et Google à côté du vôtre, et un lien privé pour publier le vôtre.",
-        "Library": "Bibliothèque",
-        "Pages with rich blocks: columns, equations, bookmarks, synced blocks, files and media. Every change is merged between your computers, never overwritten.": "Des pages en blocs riches : colonnes, équations, signets, blocs synchronisés, fichiers et médias. Chaque modification est fusionnée entre vos ordinateurs, jamais écrasée.",
-        "Tables and views": "Tables et vues",
-        "Databases inside your pages, with views by person, status, calendar or timeline, relations between tables and their own fields.": "Des bases de données dans vos pages, avec des vues par personne, par état, en calendrier ou en frise, des relations entre tables et leurs propres champs.",
-        "Contacts": "Contacts",
-        "Contact types with their own fields, labels, birthdays, duplicates merged, and imports from Outlook, Google, Thunderbird or LinkedIn.": "Types de contacts avec leurs propres champs, étiquettes, anniversaires, doublons fusionnés, et import depuis Outlook, Google, Thunderbird ou LinkedIn.",
-        "Health": "Santé",
-        "Weak, reused and old passwords and accounts without two-factor codes, vault by vault, in one place.": "Mots de passe faibles, réutilisés ou anciens et comptes sans double authentification, coffre par coffre, au même endroit.",
-        "Sync and backups": "Synchronisation et sauvegardes",
-        "Choose where your vault is kept in step, see every computer that opens it, and restore a dated backup in one click.": "Choisissez où le coffre se tient à jour, voyez chaque ordinateur qui l'ouvre, et rétablissez une sauvegarde datée en un clic.",
-        "Security": "Sécurité",
-        "End-to-end encryption by default, audited Rust cryptography only, and Cleis opened with your password, a PIN, Windows Hello or Touch ID, with an optional authenticator code and an offline recovery key.": "Chiffrement de bout en bout par défaut, uniquement de la cryptographie Rust auditée, et Cleis ouvert par votre mot de passe, un code PIN, Windows Hello ou Touch ID, avec un code d'authentification facultatif et une clé de secours hors ligne.",
-        "Revel — Design, animate and publish real websites": "Revel — Concevoir, animer et publier de vrais sites",
-        "Revel is a visual website editor for Windows, macOS and Linux: layers, styles, a CMS and animations without code, and a site in plain files that you own and host anywhere.": "Revel est un éditeur visuel de sites pour Windows, macOS et Linux : calques, styles, CMS et animations sans code, et un site en fichiers simples que vous possédez et hébergez où vous voulez.",
-        "Design, animate and publish real websites. No code, no account, no subscription.": "Concevoir, animer et publier de vrais sites. Sans code, sans compte, sans abonnement.",
-        "Windows — macOS — Linux": "Windows — macOS — Linux",
-        "Design — Motion — CMS — Publishing": "Design — Animation — CMS — Publication",
-        "License": "Licence",
-        "Revel edits a website on the page itself: layers, styles, breakpoints, components and a CMS, the way Webflow, Framer or Figma work. Everything runs on your computer, and the site is standard files that keep working without Revel.": "Revel modifie un site sur la page elle-même : calques, styles, points de rupture, composants et CMS, comme Webflow, Framer ou Figma. Tout tourne sur votre ordinateur, et le site est fait de fichiers standard qui fonctionnent sans Revel.",
-        "Motion without code": "Animation sans code",
-        "Appear, text, hover, press, loop and scroll animations, springs, drag, overlays, 3D objects and page transitions, set on any layer and played by a few kilobytes of script.": "Apparitions, textes, survols, appuis, boucles et défilement, ressorts, glisser, panneaux, objets 3D et transitions de page, posés sur n'importe quel calque et joués par quelques kilo-octets de script.",
-        "Yours, everywhere": "À vous, partout",
-        "Publish to any SFTP host or to GitHub Pages, or copy the folder wherever you like. This site is made and published with Revel.": "Publiez sur n'importe quel hébergement SFTP ou sur GitHub Pages, ou copiez le dossier où vous voulez. Ce site est fait et publié avec Revel.",
-        "Eyecandy Demo, the site Revel installs on first launch: a split-letter headline over a liquid chrome drop, then a pinned horizontal gallery": "Eyecandy Demo, le site que Revel installe au premier lancement : un titre en lettres séparées sur une goutte de chrome liquide, puis une galerie horizontale épinglée",
-        "Build on the page": "Construire sur la page",
-        "Sections, text, images, buttons and ready-made blocks, written directly in the page. Each layer carries its own styles, and every screen size is set separately.": "Sections, textes, images, boutons et blocs prêts à l'emploi, écrits directement dans la page. Chaque calque porte ses propres styles, et chaque taille d'écran se règle à part.",
-        "Animate everything": "Tout animer",
-        "Four moments on any layer, plus loops and text effects, ready-made curves and springs, and custom scroll animations that follow an element, its section or the page.": "Quatre moments sur n'importe quel calque, des boucles et des effets de texte, des courbes et des ressorts, et des animations au défilement qui suivent un élément, sa section ou la page.",
-        "28 templates": "28 modèles",
-        "Agency, restaurant, shop, clinic, event, portfolio, 3D gallery and more, in light and dark, in English and French.": "Agence, restaurant, boutique, cabinet, événement, portfolio, galerie 3D et d'autres, en clair et en sombre, en anglais et en français.",
-        "Content, languages, shop": "Contenus, langues, boutique",
-        "A CMS compatible with Pages CMS, a site map with broken-link checks, multilingual sites, a cart with Stripe or PayPal links and forms received by email.": "Un CMS compatible avec Pages CMS, un plan du site qui repère les liens cassés, des sites multilingues, un panier avec liens Stripe ou PayPal et des formulaires reçus par e-mail.",
-        "Eyecandy Demo": "Eyecandy Demo",
-        "An exhibition in seven rooms about motion, made only with Revel's tools and installed on first launch: open it, take it apart, reuse anything.": "Une exposition en sept salles sur le mouvement, faite uniquement avec les outils de Revel et installée au premier lancement : ouvrez-la, démontez-la, reprenez ce que vous voulez.",
-        "A gallery fed by the CMS": "Une galerie nourrie par le CMS",
-        "A pinned horizontal gallery driven by the page scroll: add a piece in the CMS and it joins the line.": "Une galerie horizontale épinglée, menée par le défilement de la page : ajoutez une pièce dans le CMS et elle rejoint la file.",
-        "Touch": "Toucher",
-        "Stickers to throw with momentum, collisions and elastic edges, and an image that reveals another one under the pointer.": "Des autocollants à lancer, avec élan, collisions et bords élastiques, et une image qui en révèle une autre sous le pointeur.",
-        "Light and dark": "Clair et sombre",
-        "Every color follows the theme, and visitors switch with one tap.": "Chaque couleur suit le thème, et les visiteurs basculent d'un geste.",
-        "Obview 3D — A fast 3D viewer for CAD files and meshes": "Obview 3D — Une visionneuse 3D rapide pour les fichiers CAO et les maillages",
-        "Obview 3D opens STEP, IGES, STL, OBJ, glTF and FBX files of hundreds of megabytes in a moment, and converts them to optimized meshes.": "Obview 3D ouvre en un instant des fichiers STEP, IGES, STL, OBJ, glTF et FBX de plusieurs centaines de mégaoctets, et les convertit en maillages optimisés.",
-        "A desktop 3D viewer for CAD files and meshes, fast with models of hundreds of megabytes.": "Une visionneuse 3D de bureau pour les fichiers CAO et les maillages, rapide avec des modèles de plusieurs centaines de mégaoctets.",
-        "Formats": "Formats",
-        "Renderer": "Rendu",
-        "Obview opens CAD files with their exact surfaces (OpenCASCADE) and meshes of hundreds of megabytes, drawn by Vulkan with mesh shaders and clustered geometry that keeps its detail where you look.": "Obview ouvre les fichiers CAO avec leurs surfaces exactes (OpenCASCADE) et des maillages de plusieurs centaines de mégaoctets, dessinés par Vulkan avec des mesh shaders et une géométrie en grappes qui garde son détail là où vous regardez.",
-        "Convert in one click": "Convertir en un clic",
-        "Turn a CAD file into an optimized GLB, OBJ or FBX mesh: density, structure, parts and Draco compression, with the result shown before saving.": "Transformez un fichier CAO en maillage GLB, OBJ ou FBX optimisé : densité, structure, pièces et compression Draco, avec le résultat montré avant l'enregistrement.",
-        "Made to be handled": "Fait pour être manipulé",
-        "Navigation schemes of the usual 3D software, section, measure and exploded view, tabs and several views side by side, in a light or dark theme.": "Les navigations des logiciels 3D courants, coupe, mesure et vue éclatée, onglets et plusieurs vues côte à côte, en thème clair ou sombre.",
-        "Obview 3D showing a machined part, with the view cube in the corner": "Obview 3D montrant une pièce usinée, avec le cube de vue dans le coin",
-        "Lighting": "Éclairage",
-        "Studio, interior, outdoor and neon lighting from HDR images, with the environment as background if you want it.": "Éclairages studio, intérieur, extérieur et néon tirés d'images HDR, avec l'environnement en fond si vous le souhaitez.",
-        "Render views": "Vues de rendu",
-        "Edges, topology, gloss and the other render channels, shown one by one like a material viewer.": "Arêtes, topologie, brillance et les autres couches de rendu, montrées une à une comme dans une visionneuse de matières.",
-        "Conversion": "Conversion",
-        "Formats, density, parts and compression, with the number of triangles and the deviation from the exact surface before you save.": "Formats, densité, pièces et compression, avec le nombre de triangles et l'écart à la surface exacte avant l'enregistrement.",
-        "Several views": "Plusieurs vues",
-        "Files side by side, with linked cameras and a linked selection.": "Des fichiers côte à côte, avec caméras liées et sélection liée.",
-        "Section": "Coupe",
-        "A cutting plane you drag through the model to look inside.": "Un plan de coupe que l'on fait glisser dans le modèle pour voir à l'intérieur.",
-        "Measure": "Mesure",
-        "Distances between points, edges and faces, with their components along each axis.": "Distances entre points, arêtes et faces, avec leurs composantes sur chaque axe.",
-        "Exploded view": "Vue éclatée",
-        "The parts of an assembly moved apart with a single slider.": "Les pièces d'un assemblage écartées d'un seul curseur.",
-        "Recent files": "Fichiers récents",
-        "A home with thumbnails of the files you opened, ready to open again.": "Un accueil avec les vignettes des fichiers ouverts, prêts à être rouverts.",
-        "Download": "Télécharger",
-        "Features": "Fonctions",
-        "Cleis — Vault": "Cleis — Coffre",
-        "Cleis — Autofill everywhere": "Cleis — Saisie automatique partout",
-        "Cleis — Calendar and tasks": "Cleis — Agenda et tâches",
-        "Cleis — Library": "Cleis — Bibliothèque",
-        "Cleis — Tables and views": "Cleis — Tables et vues",
-        "Cleis — Contacts": "Cleis — Contacts",
-        "Cleis — Health": "Cleis — Santé",
-        "Cleis — Sync and backups": "Cleis — Synchronisation et sauvegardes",
-        "Cleis — Security": "Cleis — Sécurité",
-        "Revel — Build on the page": "Revel — Construire sur la page",
-        "Revel — Animate everything": "Revel — Tout animer",
-        "Revel — 28 templates": "Revel — 28 modèles",
-        "Revel — Content, languages, shop": "Revel — Contenus, langues, boutique",
-        "Revel — Eyecandy Demo": "Revel — Eyecandy Demo",
-        "Revel — A gallery fed by the CMS": "Revel — Une galerie nourrie par le CMS",
-        "Revel — Touch": "Revel — Toucher",
-        "Revel — Light and dark": "Revel — Clair et sombre",
-        "Obview 3D — Lighting": "Obview 3D — Éclairage",
-        "Obview 3D — Render views": "Obview 3D — Vues de rendu",
-        "Obview 3D — Conversion": "Obview 3D — Conversion",
-        "Obview 3D — Several views": "Obview 3D — Plusieurs vues",
-        "Obview 3D — Section": "Obview 3D — Coupe",
-        "Obview 3D — Measure": "Obview 3D — Mesure",
-        "Obview 3D — Exploded view": "Obview 3D — Vue éclatée",
-        "Obview 3D — Recent files": "Obview 3D — Fichiers récents",
-        "Obview 3D — A fast 3D viewer and CAD files converter for animation": "Obview 3D — Une visionneuse 3D rapide et un convertisseur de fichiers CAO pour l'animation",
-        "Open STEP, IGES, glTF, FBX, OBJ and STL, look at them properly, export clean meshes for your 3D software. For Windows, macOS and Linux.": "Ouvrez des fichiers STEP, IGES, glTF, FBX, OBJ et STL, regardez-les comme il faut, exportez des maillages propres pour votre logiciel 3D. Pour Windows, macOS et Linux.",
-        "A fast 3D viewer and CAD files converter for animation.": "Une visionneuse 3D rapide et un convertisseur de fichiers CAO pour l'animation.",
-        "Open STEP, IGES, glTF, FBX, OBJ and STL, look at them properly, export clean meshes for your 3D software. Obview has no account, measures nothing and only reads your files, never modifies them.": "Ouvrez des fichiers STEP, IGES, glTF, FBX, OBJ et STL, regardez-les comme il faut, exportez des maillages propres pour votre logiciel 3D. Obview n'a pas de compte, ne mesure rien et lit vos fichiers sans jamais les modifier.",
-        "Fast, really": "Rapide, vraiment",
-        "A native app written in Rust that draws straight with Vulkan, designed for models of several hundred megabytes. An OpenGL 4.3 engine draws the same image on machines without Vulkan.": "Une application native écrite en Rust qui dessine directement avec Vulkan, conçue pour des modèles de plusieurs centaines de mégaoctets. Un moteur OpenGL 4.3 dessine la même image sur les machines sans Vulkan.",
-        "CAD and meshes alike": "CAO et maillages",
-        "STEP and IGES are read from their exact surfaces through OpenCASCADE, with their parts, names and colors. glTF, GLB, FBX, OBJ and STL open with their materials and textures.": "STEP et IGES sont lus depuis leurs surfaces exactes par OpenCASCADE, avec leurs pièces, leurs noms et leurs couleurs. glTF, GLB, FBX, OBJ et STL s'ouvrent avec leurs matières et leurs textures.",
-        "Made for animation": "Fait pour l'animation",
-        "One button turns a CAD assembly into a light GLB, OBJ or FBX for Blender, Maya, Cinema 4D or a web viewer, with a guaranteed maximum deviation and the hierarchy kept.": "Un bouton transforme un assemblage CAO en GLB, OBJ ou FBX léger pour Blender, Maya, Cinema 4D ou une visionneuse web, avec un écart maximal garanti et la hiérarchie conservée.",
-        "Obview 3D in the dark theme, orbiting around a textured WWII flight helmet on its wooden stand": "Obview 3D en thème sombre, tournant autour d'un casque d'aviateur de la Seconde Guerre mondiale texturé, sur son support en bois",
-        "See it in good light": "Le voir sous un bon éclairage",
-        "Physically based materials under ten lighting presets or your own HDRI, with exposure, rotation, tint and the environment blurred in the background.": "Des matières physiques sous dix éclairages prêts ou votre propre HDRI, avec exposition, rotation, teinte et l'environnement flouté en fond.",
-        "Check every channel": "Vérifier chaque couche",
-        "Normals, albedo, reflectivity, gloss and topology in bands across the view, beside the lit model. Click a band to isolate it.": "Normales, albédo, réflectivité, brillance et topologie en bandes sur la vue, à côté du modèle éclairé. Un clic sur une bande l'isole.",
-        "Compare side by side": "Comparer côte à côte",
-        "Files in tabs, one window. Drag a tab into the view to split it, up to four views, with linked cameras and selection.": "Des fichiers en onglets, une seule fenêtre. Glissez un onglet dans la vue pour la partager, jusqu'à quatre vues, caméras et sélection liées.",
-        "Take assemblies apart": "Démonter les assemblages",
-        "The part tree with search and properties, and the tools of a CAD viewer: measure, section, exploded view, focus, orthographic camera, screenshot.": "L'arbre des pièces avec recherche et propriétés, et les outils d'une visionneuse CAO : mesure, coupe, vue éclatée, focus, caméra orthographique, capture.",
-        "Convert for your pipeline": "Convertir pour votre chaîne",
-        "GLB, OBJ or FBX: one slider from fidelity to performance, a guaranteed deviation in millimeters, the assembly kept or flattened, quantized, meshopt or Draco compression.": "GLB, OBJ ou FBX : un curseur de la fidélité à la performance, un écart garanti en millimètres, l'assemblage conservé ou aplati, compression quantifiée, meshopt ou Draco.",
-        "Pick up where you left off": "Reprendre où vous en étiez",
-        "Recent files as thumbnails on the home page, with search and pinning; hovering a tab previews its model.": "Les fichiers récents en vignettes sur l'accueil, avec recherche et épinglage ; survoler un onglet montre son modèle.",
-        "Passwords, contacts, calendar and pages, end-to-end encrypted.": "Mots de passe, contacts, agenda et pages, chiffrés de bout en bout.",
-        "Design, animate and publish real websites, without code.": "Concevoir, animer et publier de vrais sites, sans code.",
-        ". Lighting: Poly Haven (CC0).": ". Éclairages : Poly Haven (CC0).",
-        "Obview 3D — See it in good light": "Obview 3D — Le voir sous un bon éclairage",
-        "Obview 3D — Check every channel": "Obview 3D — Vérifier chaque couche",
-        "Obview 3D — Compare side by side": "Obview 3D — Comparer côte à côte",
-        "Obview 3D — Take assemblies apart": "Obview 3D — Démonter les assemblages",
-        "Obview 3D — Convert for your pipeline": "Obview 3D — Convertir pour votre chaîne",
-        "Obview 3D — Pick up where you left off": "Obview 3D — Reprendre où vous en étiez",
-        "No advertising, no analytics, and no Cleis server collecting your data. How Cleis handles your data, including data received from Google and Microsoft, is set out in its": "Ni publicité, ni mesure d'audience, ni serveur Cleis qui recueille vos données. La façon dont Cleis traite vos données, y compris celles reçues de Google et de Microsoft, est décrite dans sa",
-        "Models in the screenshots:": "Modèles des captures :",
-        ", under CC0, and A Beautiful Game (© 2020 ASWF, MaterialX Project; glTF conversion by Ed Mackey) and Materials Variants Shoe (© 2021 Shopify) under": ", sous CC0, et A Beautiful Game (© 2020 ASWF, MaterialX Project ; conversion glTF par Ed Mackey) et Materials Variants Shoe (© 2021 Shopify) sous",
-        "Manual": "Manuel",
-        "Previous": "Précédent",
-        "Next": "Suivant",
-        "On this page": "Sur cette page",
-        "See also": "Voir aussi",
-        "Contents": "Sommaire",
-        "Page": "Page",
-        "Languages": "Langues",
-        "Light or dark theme": "Thème clair ou sombre"
+        "— focused on creativity and efficiency.": "— axé sur la créativité et l'efficacité."
       }
     }
   ],
@@ -518,8 +518,7 @@
                       "name": "aria-hidden",
                       "value": "true"
                     }
-                  ],
-                  "children": []
+                  ]
                 },
                 {
                   "node": "element",
@@ -1014,8 +1013,7 @@
                                   "node": "text",
                                   "text": "Available for work."
                                 }
-                              ],
-                              "attrs": []
+                              ]
                             }
                           ]
                         },
@@ -1537,8 +1535,7 @@
                                               "name": "src",
                                               "value": "{{ app.data.icon }}"
                                             }
-                                          ],
-                                          "children": []
+                                          ]
                                         },
                                         {
                                           "node": "element",
@@ -1573,8 +1570,7 @@
                                               "name": "src",
                                               "value": "{{ app.data.icon_dark }}"
                                             }
-                                          ],
-                                          "children": []
+                                          ]
                                         }
                                       ]
                                     },
@@ -4056,8 +4052,7 @@
                       "name": "aria-hidden",
                       "value": "true"
                     }
-                  ],
-                  "children": []
+                  ]
                 },
                 {
                   "node": "element",
@@ -4461,8 +4456,7 @@
                       "name": "aria-hidden",
                       "value": "true"
                     }
-                  ],
-                  "children": []
+                  ]
                 },
                 {
                   "node": "element",
@@ -4588,8 +4582,7 @@
                               "node": "text",
                               "text": "Back"
                             }
-                          ],
-                          "attrs": []
+                          ]
                         }
                       ]
                     },
@@ -5354,8 +5347,7 @@
                       "name": "aria-hidden",
                       "value": "true"
                     }
-                  ],
-                  "children": []
+                  ]
                 },
                 {
                   "node": "element",
@@ -5425,17 +5417,17 @@
                               "name": "muted"
                             },
                             {
-                              "name": "loop"
-                            },
-                            {
                               "name": "playsinline"
-                            },
-                            {
-                              "name": "controls"
                             },
                             {
                               "name": "preload",
                               "value": "metadata"
+                            },
+                            {
+                              "name": "loop"
+                            },
+                            {
+                              "name": "controls"
                             }
                           ]
                         }
@@ -5800,8 +5792,7 @@
                       "name": "aria-hidden",
                       "value": "true"
                     }
-                  ],
-                  "children": []
+                  ]
                 },
                 {
                   "node": "element",
@@ -5927,8 +5918,7 @@
                               "node": "text",
                               "text": "Back"
                             }
-                          ],
-                          "attrs": []
+                          ]
                         }
                       ]
                     },
@@ -6226,8 +6216,7 @@
                                   "args": {
                                     "label": "\"Download\"",
                                     "link": "download"
-                                  },
-                                  "attrs": []
+                                  }
                                 },
                                 {
                                   "node": "if",
@@ -6507,8 +6496,7 @@
                                   "args": {
                                     "label": "fact.label",
                                     "value": "fact.value"
-                                  },
-                                  "attrs": []
+                                  }
                                 }
                               ]
                             }
@@ -6685,8 +6673,7 @@
                       "name": "aria-hidden",
                       "value": "true"
                     }
-                  ],
-                  "children": []
+                  ]
                 },
                 {
                   "node": "element",
@@ -6773,8 +6760,7 @@
                               "name": "data-revel-on",
                               "value": "click zoom:zoom:gallery:count:0b0b0c@92 self"
                             }
-                          ],
-                          "children": []
+                          ]
                         }
                       ],
                       "otherwise": [
@@ -7002,8 +6988,7 @@
                           "args": {
                             "label": "\"Download\"",
                             "link": "download"
-                          },
-                          "attrs": []
+                          }
                         }
                       ]
                     }
@@ -7216,8 +7201,7 @@
                       "name": "aria-hidden",
                       "value": "true"
                     }
-                  ],
-                  "children": []
+                  ]
                 },
                 {
                   "node": "element",
@@ -7343,8 +7327,7 @@
                               "node": "out",
                               "expr": "app_name"
                             }
-                          ],
-                          "attrs": []
+                          ]
                         }
                       ]
                     },
@@ -7878,8 +7861,7 @@
                                   "args": {
                                     "label": "fact.label",
                                     "value": "fact.value"
-                                  },
-                                  "attrs": []
+                                  }
                                 }
                               ]
                             }
@@ -8019,8 +8001,7 @@
                       "name": "aria-hidden",
                       "value": "true"
                     }
-                  ],
-                  "children": []
+                  ]
                 },
                 {
                   "node": "element",
@@ -8195,6 +8176,7 @@
       "body": [
         {
           "node": "element",
+          "id": "yexnp46j",
           "tag": "nav",
           "attrs": [
             {
@@ -8213,6 +8195,7 @@
           "children": [
             {
               "node": "element",
+              "id": "xtzih014",
               "tag": "a",
               "attrs": [
                 {
@@ -8229,11 +8212,11 @@
                   "node": "text",
                   "text": "Contents"
                 }
-              ],
-              "id": "xtzih014"
+              ]
             },
             {
               "node": "element",
+              "id": "ntybd8ck",
               "tag": "a",
               "attrs": [
                 {
@@ -8250,14 +8233,13 @@
                   "node": "text",
                   "text": "Page"
                 }
-              ],
-              "id": "ntybd8ck"
+              ]
             }
-          ],
-          "id": "yexnp46j"
+          ]
         },
         {
           "node": "element",
+          "id": "xp3qw7tk",
           "tag": "div",
           "attrs": [
             {
@@ -8268,6 +8250,7 @@
           "children": [
             {
               "node": "element",
+              "id": "n2bl5ikd",
               "tag": "aside",
               "attrs": [
                 {
@@ -8297,11 +8280,11 @@
                       "name": "aria-hidden",
                       "value": "true"
                     }
-                  ],
-                  "children": []
+                  ]
                 },
                 {
                   "node": "element",
+                  "id": "p2f5ar2l",
                   "tag": "div",
                   "attrs": [
                     {
@@ -8320,17 +8303,16 @@
                   "children": [
                     {
                       "node": "element",
+                      "id": "sye77ucd",
                       "tag": "div",
                       "attrs": [
                         {
                           "name": "class",
                           "value": "scroll-progress-fill-9"
                         }
-                      ],
-                      "id": "sye77ucd"
+                      ]
                     }
-                  ],
-                  "id": "p2f5ar2l"
+                  ]
                 },
                 {
                   "node": "element",
@@ -8345,6 +8327,7 @@
                   "children": [
                     {
                       "node": "element",
+                      "id": "lf17kw01",
                       "tag": "a",
                       "attrs": [
                         {
@@ -8359,6 +8342,7 @@
                       "children": [
                         {
                           "node": "element",
+                          "id": "zvlglc2e",
                           "tag": "svg",
                           "attrs": [
                             {
@@ -8411,23 +8395,20 @@
                               "node": "html",
                               "html": "<path d=\"M19 12H5M11 6l-6 6 6 6\"/>"
                             }
-                          ],
-                          "id": "zvlglc2e"
+                          ]
                         },
                         {
                           "node": "element",
+                          "id": "iuumm1ns",
                           "tag": "span",
                           "children": [
                             {
                               "node": "out",
                               "expr": "app_name"
                             }
-                          ],
-                          "id": "iuumm1ns",
-                          "attrs": []
+                          ]
                         }
-                      ],
-                      "id": "lf17kw01"
+                      ]
                     },
                     {
                       "node": "element",
@@ -8636,6 +8617,7 @@
                 },
                 {
                   "node": "element",
+                  "id": "tam38n2g",
                   "tag": "div",
                   "attrs": [
                     {
@@ -8646,6 +8628,7 @@
                   "children": [
                     {
                       "node": "element",
+                      "id": "82tndy5r",
                       "tag": "header",
                       "attrs": [
                         {
@@ -8656,6 +8639,7 @@
                       "children": [
                         {
                           "node": "element",
+                          "id": "w9mrwsr4",
                           "tag": "a",
                           "attrs": [
                             {
@@ -8670,6 +8654,7 @@
                           "children": [
                             {
                               "node": "element",
+                              "id": "cndxfba9",
                               "tag": "span",
                               "attrs": [
                                 {
@@ -8682,11 +8667,11 @@
                                   "node": "out",
                                   "expr": "app_name"
                                 }
-                              ],
-                              "id": "cndxfba9"
+                              ]
                             },
                             {
                               "node": "element",
+                              "id": "kx9ohof2",
                               "tag": "span",
                               "attrs": [
                                 {
@@ -8699,17 +8684,15 @@
                                   "node": "text",
                                   "text": "Manual"
                                 }
-                              ],
-                              "id": "kx9ohof2"
+                              ]
                             }
-                          ],
-                          "id": "w9mrwsr4"
+                          ]
                         }
-                      ],
-                      "id": "82tndy5r"
+                      ]
                     },
                     {
                       "node": "element",
+                      "id": "murcmb6x",
                       "tag": "div",
                       "attrs": [
                         {
@@ -8728,6 +8711,7 @@
                       "children": [
                         {
                           "node": "element",
+                          "id": "i6gfmp7w",
                           "tag": "input",
                           "attrs": [
                             {
@@ -8754,11 +8738,11 @@
                               "name": "spellcheck",
                               "value": "false"
                             }
-                          ],
-                          "id": "i6gfmp7w"
+                          ]
                         },
                         {
                           "node": "element",
+                          "id": "yb5csjm3",
                           "tag": "span",
                           "attrs": [
                             {
@@ -8775,11 +8759,11 @@
                               "node": "text",
                               "text": "/"
                             }
-                          ],
-                          "id": "yb5csjm3"
+                          ]
                         },
                         {
                           "node": "element",
+                          "id": "k00a5h8j",
                           "tag": "div",
                           "attrs": [
                             {
@@ -8790,14 +8774,13 @@
                               "name": "role",
                               "value": "listbox"
                             }
-                          ],
-                          "id": "k00a5h8j"
+                          ]
                         }
-                      ],
-                      "id": "murcmb6x"
+                      ]
                     },
                     {
                       "node": "element",
+                      "id": "twunnnlq",
                       "tag": "nav",
                       "attrs": [
                         {
@@ -8812,15 +8795,18 @@
                       "children": [
                         {
                           "node": "each",
+                          "id": "p9ds158s",
                           "expr": "collections.revel_manual",
                           "item": "item",
                           "children": [
                             {
                               "node": "if",
+                              "id": "q2jce6kh",
                               "cond": "item.data.chapter_start",
                               "then": [
                                 {
                                   "node": "element",
+                                  "id": "v09qs0sj",
                                   "tag": "p",
                                   "attrs": [
                                     {
@@ -8833,18 +8819,18 @@
                                       "node": "out",
                                       "expr": "item.data.chapter"
                                     }
-                                  ],
-                                  "id": "v09qs0sj"
+                                  ]
                                 }
-                              ],
-                              "id": "q2jce6kh"
+                              ]
                             },
                             {
                               "node": "if",
+                              "id": "a7b3jgum",
                               "cond": "item.data.slug != \"index\"",
                               "then": [
                                 {
                                   "node": "element",
+                                  "id": "xyxok7dd",
                                   "tag": "a",
                                   "attrs": [
                                     {
@@ -8861,20 +8847,15 @@
                                       "node": "out",
                                       "expr": "item.data.title"
                                     }
-                                  ],
-                                  "id": "xyxok7dd"
+                                  ]
                                 }
-                              ],
-                              "id": "a7b3jgum"
+                              ]
                             }
-                          ],
-                          "id": "p9ds158s"
+                          ]
                         }
-                      ],
-                      "id": "twunnnlq"
+                      ]
                     }
-                  ],
-                  "id": "tam38n2g"
+                  ]
                 },
                 {
                   "node": "element",
@@ -8967,11 +8948,11 @@
                     }
                   ]
                 }
-              ],
-              "id": "n2bl5ikd"
+              ]
             },
             {
               "node": "element",
+              "id": "u231lpmz",
               "tag": "main",
               "attrs": [
                 {
@@ -9001,11 +8982,11 @@
                       "name": "aria-hidden",
                       "value": "true"
                     }
-                  ],
-                  "children": []
+                  ]
                 },
                 {
                   "node": "element",
+                  "id": "54jcgrnp",
                   "tag": "div",
                   "attrs": [
                     {
@@ -9024,20 +9005,20 @@
                   "children": [
                     {
                       "node": "element",
+                      "id": "9ymald6s",
                       "tag": "div",
                       "attrs": [
                         {
                           "name": "class",
                           "value": "scroll-progress-fill-10"
                         }
-                      ],
-                      "id": "9ymald6s"
+                      ]
                     }
-                  ],
-                  "id": "54jcgrnp"
+                  ]
                 },
                 {
                   "node": "element",
+                  "id": "iq990lex",
                   "tag": "div",
                   "attrs": [
                     {
@@ -9048,6 +9029,7 @@
                   "children": [
                     {
                       "node": "element",
+                      "id": "kz3m1exd",
                       "tag": "article",
                       "attrs": [
                         {
@@ -9058,6 +9040,7 @@
                       "children": [
                         {
                           "node": "element",
+                          "id": "9fpy3uzo",
                           "tag": "nav",
                           "attrs": [
                             {
@@ -9072,6 +9055,7 @@
                           "children": [
                             {
                               "node": "element",
+                              "id": "nnk0ov5h",
                               "tag": "a",
                               "attrs": [
                                 {
@@ -9088,11 +9072,11 @@
                                   "node": "out",
                                   "expr": "app_name"
                                 }
-                              ],
-                              "id": "nnk0ov5h"
+                              ]
                             },
                             {
                               "node": "element",
+                              "id": "i3uri906",
                               "tag": "span",
                               "attrs": [
                                 {
@@ -9109,11 +9093,11 @@
                                   "node": "text",
                                   "text": "/"
                                 }
-                              ],
-                              "id": "i3uri906"
+                              ]
                             },
                             {
                               "node": "element",
+                              "id": "1pjsafgh",
                               "tag": "a",
                               "attrs": [
                                 {
@@ -9130,15 +9114,16 @@
                                   "node": "text",
                                   "text": "Manual"
                                 }
-                              ],
-                              "id": "1pjsafgh"
+                              ]
                             },
                             {
                               "node": "if",
+                              "id": "e7dtwoyy",
                               "cond": "chapter",
                               "then": [
                                 {
                                   "node": "element",
+                                  "id": "n7edbv7e",
                                   "tag": "span",
                                   "attrs": [
                                     {
@@ -9155,11 +9140,11 @@
                                       "node": "text",
                                       "text": "/"
                                     }
-                                  ],
-                                  "id": "n7edbv7e"
+                                  ]
                                 },
                                 {
                                   "node": "element",
+                                  "id": "cwxehs21",
                                   "tag": "span",
                                   "attrs": [
                                     {
@@ -9172,17 +9157,15 @@
                                       "node": "out",
                                       "expr": "chapter"
                                     }
-                                  ],
-                                  "id": "cwxehs21"
+                                  ]
                                 }
-                              ],
-                              "id": "e7dtwoyy"
+                              ]
                             }
-                          ],
-                          "id": "9fpy3uzo"
+                          ]
                         },
                         {
                           "node": "element",
+                          "id": "faipgdit",
                           "tag": "header",
                           "attrs": [
                             {
@@ -9193,6 +9176,7 @@
                           "children": [
                             {
                               "node": "element",
+                              "id": "bu6dqs9l",
                               "tag": "h1",
                               "attrs": [
                                 {
@@ -9205,11 +9189,11 @@
                                   "node": "out",
                                   "expr": "title"
                                 }
-                              ],
-                              "id": "bu6dqs9l"
+                              ]
                             },
                             {
                               "node": "element",
+                              "id": "vx8i2zjh",
                               "tag": "p",
                               "attrs": [
                                 {
@@ -9222,14 +9206,13 @@
                                   "node": "out",
                                   "expr": "lead"
                                 }
-                              ],
-                              "id": "vx8i2zjh"
+                              ]
                             }
-                          ],
-                          "id": "faipgdit"
+                          ]
                         },
                         {
                           "node": "element",
+                          "id": "anjxuwj3",
                           "tag": "div",
                           "attrs": [
                             {
@@ -9241,15 +9224,16 @@
                             {
                               "node": "slot"
                             }
-                          ],
-                          "id": "anjxuwj3"
+                          ]
                         },
                         {
                           "node": "if",
+                          "id": "w9meqrr6",
                           "cond": "slug == \"index\"",
                           "then": [
                             {
                               "node": "element",
+                              "id": "roogcjwt",
                               "tag": "div",
                               "attrs": [
                                 {
@@ -9260,15 +9244,18 @@
                               "children": [
                                 {
                                   "node": "each",
+                                  "id": "cqeh5j8a",
                                   "expr": "collections.revel_manual",
                                   "item": "item",
                                   "children": [
                                     {
                                       "node": "if",
+                                      "id": "6fok6c7i",
                                       "cond": "item.data.chapter_start",
                                       "then": [
                                         {
                                           "node": "element",
+                                          "id": "26j6r86m",
                                           "tag": "a",
                                           "attrs": [
                                             {
@@ -9283,10 +9270,12 @@
                                           "children": [
                                             {
                                               "node": "if",
+                                              "id": "2fdwp0nw",
                                               "cond": "item.data.cover",
                                               "then": [
                                                 {
                                                   "node": "element",
+                                                  "id": "5ojjtayp",
                                                   "tag": "img",
                                                   "attrs": [
                                                     {
@@ -9317,14 +9306,13 @@
                                                       "name": "decoding",
                                                       "value": "async"
                                                     }
-                                                  ],
-                                                  "id": "5ojjtayp"
+                                                  ]
                                                 }
-                                              ],
-                                              "id": "2fdwp0nw"
+                                              ]
                                             },
                                             {
                                               "node": "element",
+                                              "id": "gerzsdv1",
                                               "tag": "span",
                                               "attrs": [
                                                 {
@@ -9337,11 +9325,11 @@
                                                   "node": "out",
                                                   "expr": "item.data.chapter"
                                                 }
-                                              ],
-                                              "id": "gerzsdv1"
+                                              ]
                                             },
                                             {
                                               "node": "element",
+                                              "id": "iwlmzelz",
                                               "tag": "span",
                                               "attrs": [
                                                 {
@@ -9354,30 +9342,26 @@
                                                   "node": "out",
                                                   "expr": "item.data.summary"
                                                 }
-                                              ],
-                                              "id": "iwlmzelz"
+                                              ]
                                             }
-                                          ],
-                                          "id": "26j6r86m"
+                                          ]
                                         }
-                                      ],
-                                      "id": "6fok6c7i"
+                                      ]
                                     }
-                                  ],
-                                  "id": "cqeh5j8a"
+                                  ]
                                 }
-                              ],
-                              "id": "roogcjwt"
+                              ]
                             }
-                          ],
-                          "id": "w9meqrr6"
+                          ]
                         },
                         {
                           "node": "if",
+                          "id": "rfz6hlqz",
                           "cond": "related",
                           "then": [
                             {
                               "node": "element",
+                              "id": "buyexn2e",
                               "tag": "section",
                               "attrs": [
                                 {
@@ -9392,6 +9376,7 @@
                               "children": [
                                 {
                                   "node": "element",
+                                  "id": "jytwevyp",
                                   "tag": "h2",
                                   "attrs": [
                                     {
@@ -9404,11 +9389,11 @@
                                       "node": "text",
                                       "text": "See also"
                                     }
-                                  ],
-                                  "id": "jytwevyp"
+                                  ]
                                 },
                                 {
                                   "node": "element",
+                                  "id": "w62lmlct",
                                   "tag": "div",
                                   "attrs": [
                                     {
@@ -9419,11 +9404,13 @@
                                   "children": [
                                     {
                                       "node": "each",
+                                      "id": "eowo4yqm",
                                       "expr": "collections.revel_manual | by_slugs(related)",
                                       "item": "r",
                                       "children": [
                                         {
                                           "node": "element",
+                                          "id": "8tm78fwc",
                                           "tag": "a",
                                           "attrs": [
                                             {
@@ -9440,23 +9427,19 @@
                                               "node": "out",
                                               "expr": "r.data.title"
                                             }
-                                          ],
-                                          "id": "8tm78fwc"
+                                          ]
                                         }
-                                      ],
-                                      "id": "eowo4yqm"
+                                      ]
                                     }
-                                  ],
-                                  "id": "w62lmlct"
+                                  ]
                                 }
-                              ],
-                              "id": "buyexn2e"
+                              ]
                             }
-                          ],
-                          "id": "rfz6hlqz"
+                          ]
                         },
                         {
                           "node": "element",
+                          "id": "hzhjxunp",
                           "tag": "nav",
                           "attrs": [
                             {
@@ -9471,11 +9454,13 @@
                           "children": [
                             {
                               "node": "each",
+                              "id": "s2ahwv93",
                               "expr": "collections.revel_manual | neighbor(page, \"previous\")",
                               "item": "prev",
                               "children": [
                                 {
                                   "node": "element",
+                                  "id": "yyiniv9u",
                                   "tag": "a",
                                   "attrs": [
                                     {
@@ -9490,6 +9475,7 @@
                                   "children": [
                                     {
                                       "node": "element",
+                                      "id": "7d7s4m6z",
                                       "tag": "span",
                                       "attrs": [
                                         {
@@ -9502,11 +9488,11 @@
                                           "node": "text",
                                           "text": "Previous"
                                         }
-                                      ],
-                                      "id": "7d7s4m6z"
+                                      ]
                                     },
                                     {
                                       "node": "element",
+                                      "id": "0i5e9qbz",
                                       "tag": "span",
                                       "attrs": [
                                         {
@@ -9519,22 +9505,21 @@
                                           "node": "out",
                                           "expr": "prev.data.title"
                                         }
-                                      ],
-                                      "id": "0i5e9qbz"
+                                      ]
                                     }
-                                  ],
-                                  "id": "yyiniv9u"
+                                  ]
                                 }
-                              ],
-                              "id": "s2ahwv93"
+                              ]
                             },
                             {
                               "node": "each",
+                              "id": "5fkpk7mg",
                               "expr": "collections.revel_manual | neighbor(page, \"next\")",
                               "item": "next",
                               "children": [
                                 {
                                   "node": "element",
+                                  "id": "uc6loj8n",
                                   "tag": "a",
                                   "attrs": [
                                     {
@@ -9549,6 +9534,7 @@
                                   "children": [
                                     {
                                       "node": "element",
+                                      "id": "57v7huvm",
                                       "tag": "span",
                                       "attrs": [
                                         {
@@ -9561,11 +9547,11 @@
                                           "node": "text",
                                           "text": "Next"
                                         }
-                                      ],
-                                      "id": "57v7huvm"
+                                      ]
                                     },
                                     {
                                       "node": "element",
+                                      "id": "uxgnjokc",
                                       "tag": "span",
                                       "attrs": [
                                         {
@@ -9578,27 +9564,24 @@
                                           "node": "out",
                                           "expr": "next.data.title"
                                         }
-                                      ],
-                                      "id": "uxgnjokc"
+                                      ]
                                     }
-                                  ],
-                                  "id": "uc6loj8n"
+                                  ]
                                 }
-                              ],
-                              "id": "5fkpk7mg"
+                              ]
                             }
-                          ],
-                          "id": "hzhjxunp"
+                          ]
                         }
-                      ],
-                      "id": "kz3m1exd"
+                      ]
                     },
                     {
                       "node": "if",
+                      "id": "457b9at0",
                       "cond": "sections",
                       "then": [
                         {
                           "node": "element",
+                          "id": "anv29je0",
                           "tag": "aside",
                           "attrs": [
                             {
@@ -9613,6 +9596,7 @@
                           "children": [
                             {
                               "node": "element",
+                              "id": "h8l34cjb",
                               "tag": "nav",
                               "attrs": [
                                 {
@@ -9627,6 +9611,7 @@
                               "children": [
                                 {
                                   "node": "element",
+                                  "id": "45ramqlp",
                                   "tag": "p",
                                   "attrs": [
                                     {
@@ -9639,16 +9624,17 @@
                                       "node": "text",
                                       "text": "On this page"
                                     }
-                                  ],
-                                  "id": "45ramqlp"
+                                  ]
                                 },
                                 {
                                   "node": "each",
+                                  "id": "dnhiuwmu",
                                   "expr": "sections",
                                   "item": "s",
                                   "children": [
                                     {
                                       "node": "element",
+                                      "id": "77hze9b2",
                                       "tag": "a",
                                       "attrs": [
                                         {
@@ -9665,23 +9651,17 @@
                                           "node": "out",
                                           "expr": "s.title"
                                         }
-                                      ],
-                                      "id": "77hze9b2"
+                                      ]
                                     }
-                                  ],
-                                  "id": "dnhiuwmu"
+                                  ]
                                 }
-                              ],
-                              "id": "h8l34cjb"
+                              ]
                             }
-                          ],
-                          "id": "anv29je0"
+                          ]
                         }
-                      ],
-                      "id": "457b9at0"
+                      ]
                     }
-                  ],
-                  "id": "iq990lex"
+                  ]
                 },
                 {
                   "node": "element",
@@ -9774,35 +9754,31 @@
                     }
                   ]
                 }
-              ],
-              "id": "u231lpmz"
+              ]
             }
-          ],
-          "id": "xp3qw7tk"
+          ]
         },
         {
           "node": "element",
+          "id": "vqij8dy2",
           "tag": "script",
           "children": [
             {
               "node": "html",
               "html": "(function(){if(!matchMedia(\"(min-width: 810px)\").matches)return;var a=document.querySelector('.manual-nav-link[aria-current=\"page\"]');if(!a)return;var s=a.closest(\".manual-side\");if(s&&a.offsetTop>s.clientHeight*0.7)s.scrollTop=a.offsetTop-s.clientHeight/2})()"
             }
-          ],
-          "id": "vqij8dy2",
-          "attrs": []
+          ]
         },
         {
           "node": "element",
+          "id": "aipmw991",
           "tag": "script",
           "children": [
             {
               "node": "html",
               "html": "(function(){var box=document.querySelector(\".manual-search\");if(!box)return;\nvar input=box.querySelector(\"input\"),list=box.querySelector(\".manual-search-results\"),data=null,cur=-1,hits=[];\nfunction n1(c){var d=c.normalize(\"NFD\").replace(/[̀-ͯ]/g,\"\").toLowerCase();return d.length===1?d:c.toLowerCase().slice(0,1)||c}\nfunction norm(s){var o=\"\";for(var i=0;i<s.length;i++)o+=n1(s[i]);return o}\nfunction esc(s){return s.replace(/[&<>\"]/g,function(c){return{\"&\":\"&amp;\",\"<\":\"&lt;\",\">\":\"&gt;\",'\"':\"&quot;\"}[c]})}\nfunction hl(s,ws){var n=norm(s),m=new Array(s.length).fill(false);ws.forEach(function(w){var i=n.indexOf(w);while(i>=0){for(var k=i;k<i+w.length;k++)m[k]=true;i=n.indexOf(w,i+w.length)}});\nvar o=\"\",on=false;for(var i=0;i<s.length;i++){if(m[i]&&!on){o+=\"<mark>\";on=true}if(!m[i]&&on){o+=\"</mark>\";on=false}o+=esc(s[i])}return on?o+\"</mark>\":o}\nfunction load(){if(data)return Promise.resolve(data);return fetch(box.getAttribute(\"data-index\")).then(function(r){return r.json()}).then(function(j){data=j.map(function(p){p.n=norm(p.t);p.ns=norm(p.s.join(\" \"));p.nx=norm(p.x);return p});return data})}\nfunction snip(p,ws){var i=-1;ws.forEach(function(w){var k=p.nx.indexOf(w);if(k>=0&&(i<0||k<i))i=k});if(i<0)return\"\";var a=Math.max(0,i-36),b=Math.min(p.x.length,i+110);\nwhile(a>0&&p.x[a-1]!==\" \")a--;var s=p.x.slice(a,b);return(a?\"…\":\"\")+hl(s,ws)+(b<p.x.length?\"…\":\"\")}\nfunction close(){box.classList.remove(\"is-open\");cur=-1;input.setAttribute(\"aria-expanded\",\"false\")}\nfunction active(i){var l=list.querySelectorAll(\".manual-search-hit\");if(!l.length)return;cur=(i+l.length)%l.length;l.forEach(function(e,k){e.classList.toggle(\"is-active\",k===cur)});l[cur].scrollIntoView({block:\"nearest\"})}\nfunction run(){var q=norm(input.value.trim());if(q.length<2){close();return}var ws=q.split(/\\s+/).filter(Boolean);\nload().then(function(d){var res=[];d.forEach(function(p){var sc=0,ok=ws.every(function(w){var s=(p.n.indexOf(w)>=0?10:0)+(p.ns.indexOf(w)>=0?4:0)+(p.nx.indexOf(w)>=0?1:0);sc+=s;return s>0});if(ok)res.push([sc,p])});\nres.sort(function(a,b){return b[0]-a[0]});hits=res.slice(0,8).map(function(r){return r[1]});\nlist.innerHTML=hits.length?hits.map(function(p){var t=snip(p,ws);return'<a class=\"manual-search-hit\" role=\"option\" href=\"'+esc(p.u)+'\"><span class=\"manual-search-hit-title\">'+hl(p.t,ws)+'</span><span class=\"manual-search-hit-chapter\">'+esc(p.c)+'</span>'+(t?'<span class=\"manual-search-hit-text\">'+t+\"</span>\":\"\")+\"</a>\"}).join(\"\"):'<p class=\"manual-search-none\">'+esc(box.getAttribute(\"data-none\"))+\"</p>\";\ncur=-1;box.classList.add(\"is-open\");input.setAttribute(\"aria-expanded\",\"true\")}).catch(close)}\ninput.addEventListener(\"input\",run);input.addEventListener(\"focus\",function(){if(input.value.trim().length>1)run()});\ninput.addEventListener(\"keydown\",function(e){if(e.key===\"ArrowDown\"){e.preventDefault();active(cur+1)}else if(e.key===\"ArrowUp\"){e.preventDefault();active(cur-1)}\nelse if(e.key===\"Enter\"){var l=list.querySelectorAll(\".manual-search-hit\");var a=l[cur<0?0:cur];if(a){e.preventDefault();location.href=a.href}}else if(e.key===\"Escape\"){close();input.blur()}});\ndocument.addEventListener(\"keydown\",function(e){var t=e.target;if(e.key===\"/\"&&!(t&&(t.isContentEditable||/^(INPUT|TEXTAREA|SELECT)$/.test(t.tagName)))){e.preventDefault();input.focus();input.select()}});\ndocument.addEventListener(\"pointerdown\",function(e){if(!box.contains(e.target))close()})})();"
             }
-          ],
-          "id": "aipmw991",
-          "attrs": []
+          ]
         }
       ]
     },
@@ -9812,6 +9788,7 @@
       "body": [
         {
           "node": "element",
+          "id": "1s6n7hcq",
           "tag": "nav",
           "attrs": [
             {
@@ -9830,6 +9807,7 @@
           "children": [
             {
               "node": "element",
+              "id": "pqqy45w9",
               "tag": "a",
               "attrs": [
                 {
@@ -9846,11 +9824,11 @@
                   "node": "text",
                   "text": "Contents"
                 }
-              ],
-              "id": "pqqy45w9"
+              ]
             },
             {
               "node": "element",
+              "id": "ednkpwz6",
               "tag": "a",
               "attrs": [
                 {
@@ -9867,14 +9845,13 @@
                   "node": "text",
                   "text": "Page"
                 }
-              ],
-              "id": "ednkpwz6"
+              ]
             }
-          ],
-          "id": "1s6n7hcq"
+          ]
         },
         {
           "node": "element",
+          "id": "jndodp1a",
           "tag": "div",
           "attrs": [
             {
@@ -9885,6 +9862,7 @@
           "children": [
             {
               "node": "element",
+              "id": "y7dtcoym",
               "tag": "aside",
               "attrs": [
                 {
@@ -9914,11 +9892,11 @@
                       "name": "aria-hidden",
                       "value": "true"
                     }
-                  ],
-                  "children": []
+                  ]
                 },
                 {
                   "node": "element",
+                  "id": "09gwtepd",
                   "tag": "div",
                   "attrs": [
                     {
@@ -9937,17 +9915,16 @@
                   "children": [
                     {
                       "node": "element",
+                      "id": "j63fdj6b",
                       "tag": "div",
                       "attrs": [
                         {
                           "name": "class",
                           "value": "scroll-progress-fill-9"
                         }
-                      ],
-                      "id": "j63fdj6b"
+                      ]
                     }
-                  ],
-                  "id": "09gwtepd"
+                  ]
                 },
                 {
                   "node": "element",
@@ -9962,6 +9939,7 @@
                   "children": [
                     {
                       "node": "element",
+                      "id": "r99tr5m5",
                       "tag": "a",
                       "attrs": [
                         {
@@ -9976,6 +9954,7 @@
                       "children": [
                         {
                           "node": "element",
+                          "id": "jrxaxee4",
                           "tag": "svg",
                           "attrs": [
                             {
@@ -10028,23 +10007,20 @@
                               "node": "html",
                               "html": "<path d=\"M19 12H5M11 6l-6 6 6 6\"/>"
                             }
-                          ],
-                          "id": "jrxaxee4"
+                          ]
                         },
                         {
                           "node": "element",
+                          "id": "nn31eu4s",
                           "tag": "span",
                           "children": [
                             {
                               "node": "out",
                               "expr": "app_name"
                             }
-                          ],
-                          "id": "nn31eu4s",
-                          "attrs": []
+                          ]
                         }
-                      ],
-                      "id": "r99tr5m5"
+                      ]
                     },
                     {
                       "node": "element",
@@ -10253,6 +10229,7 @@
                 },
                 {
                   "node": "element",
+                  "id": "ax6pgm5k",
                   "tag": "div",
                   "attrs": [
                     {
@@ -10263,6 +10240,7 @@
                   "children": [
                     {
                       "node": "element",
+                      "id": "9xm9a0wf",
                       "tag": "header",
                       "attrs": [
                         {
@@ -10273,6 +10251,7 @@
                       "children": [
                         {
                           "node": "element",
+                          "id": "dhtd6s0j",
                           "tag": "a",
                           "attrs": [
                             {
@@ -10287,6 +10266,7 @@
                           "children": [
                             {
                               "node": "element",
+                              "id": "j4f7ua4k",
                               "tag": "span",
                               "attrs": [
                                 {
@@ -10299,11 +10279,11 @@
                                   "node": "out",
                                   "expr": "app_name"
                                 }
-                              ],
-                              "id": "j4f7ua4k"
+                              ]
                             },
                             {
                               "node": "element",
+                              "id": "62l1atzv",
                               "tag": "span",
                               "attrs": [
                                 {
@@ -10316,17 +10296,15 @@
                                   "node": "text",
                                   "text": "Manual"
                                 }
-                              ],
-                              "id": "62l1atzv"
+                              ]
                             }
-                          ],
-                          "id": "dhtd6s0j"
+                          ]
                         }
-                      ],
-                      "id": "9xm9a0wf"
+                      ]
                     },
                     {
                       "node": "element",
+                      "id": "clulm9wg",
                       "tag": "div",
                       "attrs": [
                         {
@@ -10345,6 +10323,7 @@
                       "children": [
                         {
                           "node": "element",
+                          "id": "bowklu3w",
                           "tag": "input",
                           "attrs": [
                             {
@@ -10371,11 +10350,11 @@
                               "name": "spellcheck",
                               "value": "false"
                             }
-                          ],
-                          "id": "bowklu3w"
+                          ]
                         },
                         {
                           "node": "element",
+                          "id": "mnzyclfj",
                           "tag": "span",
                           "attrs": [
                             {
@@ -10392,11 +10371,11 @@
                               "node": "text",
                               "text": "/"
                             }
-                          ],
-                          "id": "mnzyclfj"
+                          ]
                         },
                         {
                           "node": "element",
+                          "id": "2fh1bjh5",
                           "tag": "div",
                           "attrs": [
                             {
@@ -10407,14 +10386,13 @@
                               "name": "role",
                               "value": "listbox"
                             }
-                          ],
-                          "id": "2fh1bjh5"
+                          ]
                         }
-                      ],
-                      "id": "clulm9wg"
+                      ]
                     },
                     {
                       "node": "element",
+                      "id": "pu4346w5",
                       "tag": "nav",
                       "attrs": [
                         {
@@ -10429,15 +10407,18 @@
                       "children": [
                         {
                           "node": "each",
+                          "id": "dn4elvwd",
                           "expr": "collections.cleis_manual",
                           "item": "item",
                           "children": [
                             {
                               "node": "if",
+                              "id": "5vt5jwmx",
                               "cond": "item.data.chapter_start",
                               "then": [
                                 {
                                   "node": "element",
+                                  "id": "tmluptmo",
                                   "tag": "p",
                                   "attrs": [
                                     {
@@ -10450,18 +10431,18 @@
                                       "node": "out",
                                       "expr": "item.data.chapter"
                                     }
-                                  ],
-                                  "id": "tmluptmo"
+                                  ]
                                 }
-                              ],
-                              "id": "5vt5jwmx"
+                              ]
                             },
                             {
                               "node": "if",
+                              "id": "6wzjjy8l",
                               "cond": "item.data.slug != \"index\"",
                               "then": [
                                 {
                                   "node": "element",
+                                  "id": "jc0rmha1",
                                   "tag": "a",
                                   "attrs": [
                                     {
@@ -10478,20 +10459,15 @@
                                       "node": "out",
                                       "expr": "item.data.title"
                                     }
-                                  ],
-                                  "id": "jc0rmha1"
+                                  ]
                                 }
-                              ],
-                              "id": "6wzjjy8l"
+                              ]
                             }
-                          ],
-                          "id": "dn4elvwd"
+                          ]
                         }
-                      ],
-                      "id": "pu4346w5"
+                      ]
                     }
-                  ],
-                  "id": "ax6pgm5k"
+                  ]
                 },
                 {
                   "node": "element",
@@ -10584,11 +10560,11 @@
                     }
                   ]
                 }
-              ],
-              "id": "y7dtcoym"
+              ]
             },
             {
               "node": "element",
+              "id": "5g8bgxrx",
               "tag": "main",
               "attrs": [
                 {
@@ -10618,11 +10594,11 @@
                       "name": "aria-hidden",
                       "value": "true"
                     }
-                  ],
-                  "children": []
+                  ]
                 },
                 {
                   "node": "element",
+                  "id": "05wg8wvl",
                   "tag": "div",
                   "attrs": [
                     {
@@ -10641,20 +10617,20 @@
                   "children": [
                     {
                       "node": "element",
+                      "id": "ybob4g5j",
                       "tag": "div",
                       "attrs": [
                         {
                           "name": "class",
                           "value": "scroll-progress-fill-10"
                         }
-                      ],
-                      "id": "ybob4g5j"
+                      ]
                     }
-                  ],
-                  "id": "05wg8wvl"
+                  ]
                 },
                 {
                   "node": "element",
+                  "id": "8yqpigrj",
                   "tag": "div",
                   "attrs": [
                     {
@@ -10665,6 +10641,7 @@
                   "children": [
                     {
                       "node": "element",
+                      "id": "cdijfpa9",
                       "tag": "article",
                       "attrs": [
                         {
@@ -10675,6 +10652,7 @@
                       "children": [
                         {
                           "node": "element",
+                          "id": "gayq8tk1",
                           "tag": "nav",
                           "attrs": [
                             {
@@ -10689,6 +10667,7 @@
                           "children": [
                             {
                               "node": "element",
+                              "id": "y3u507dr",
                               "tag": "a",
                               "attrs": [
                                 {
@@ -10705,11 +10684,11 @@
                                   "node": "out",
                                   "expr": "app_name"
                                 }
-                              ],
-                              "id": "y3u507dr"
+                              ]
                             },
                             {
                               "node": "element",
+                              "id": "7iqtfu99",
                               "tag": "span",
                               "attrs": [
                                 {
@@ -10726,11 +10705,11 @@
                                   "node": "text",
                                   "text": "/"
                                 }
-                              ],
-                              "id": "7iqtfu99"
+                              ]
                             },
                             {
                               "node": "element",
+                              "id": "8jmev8gh",
                               "tag": "a",
                               "attrs": [
                                 {
@@ -10747,15 +10726,16 @@
                                   "node": "text",
                                   "text": "Manual"
                                 }
-                              ],
-                              "id": "8jmev8gh"
+                              ]
                             },
                             {
                               "node": "if",
+                              "id": "absw8c8y",
                               "cond": "chapter",
                               "then": [
                                 {
                                   "node": "element",
+                                  "id": "vcm332fe",
                                   "tag": "span",
                                   "attrs": [
                                     {
@@ -10772,11 +10752,11 @@
                                       "node": "text",
                                       "text": "/"
                                     }
-                                  ],
-                                  "id": "vcm332fe"
+                                  ]
                                 },
                                 {
                                   "node": "element",
+                                  "id": "248e46ce",
                                   "tag": "span",
                                   "attrs": [
                                     {
@@ -10789,17 +10769,15 @@
                                       "node": "out",
                                       "expr": "chapter"
                                     }
-                                  ],
-                                  "id": "248e46ce"
+                                  ]
                                 }
-                              ],
-                              "id": "absw8c8y"
+                              ]
                             }
-                          ],
-                          "id": "gayq8tk1"
+                          ]
                         },
                         {
                           "node": "element",
+                          "id": "fc7zb80b",
                           "tag": "header",
                           "attrs": [
                             {
@@ -10810,6 +10788,7 @@
                           "children": [
                             {
                               "node": "element",
+                              "id": "ojdodrxy",
                               "tag": "h1",
                               "attrs": [
                                 {
@@ -10822,11 +10801,11 @@
                                   "node": "out",
                                   "expr": "title"
                                 }
-                              ],
-                              "id": "ojdodrxy"
+                              ]
                             },
                             {
                               "node": "element",
+                              "id": "wmb5o08z",
                               "tag": "p",
                               "attrs": [
                                 {
@@ -10839,14 +10818,13 @@
                                   "node": "out",
                                   "expr": "lead"
                                 }
-                              ],
-                              "id": "wmb5o08z"
+                              ]
                             }
-                          ],
-                          "id": "fc7zb80b"
+                          ]
                         },
                         {
                           "node": "element",
+                          "id": "cpnqobko",
                           "tag": "div",
                           "attrs": [
                             {
@@ -10858,15 +10836,16 @@
                             {
                               "node": "slot"
                             }
-                          ],
-                          "id": "cpnqobko"
+                          ]
                         },
                         {
                           "node": "if",
+                          "id": "0oypgjmz",
                           "cond": "slug == \"index\"",
                           "then": [
                             {
                               "node": "element",
+                              "id": "k4jglgyj",
                               "tag": "div",
                               "attrs": [
                                 {
@@ -10877,15 +10856,18 @@
                               "children": [
                                 {
                                   "node": "each",
+                                  "id": "8ctihhbg",
                                   "expr": "collections.cleis_manual",
                                   "item": "item",
                                   "children": [
                                     {
                                       "node": "if",
+                                      "id": "u9obfi5f",
                                       "cond": "item.data.chapter_start",
                                       "then": [
                                         {
                                           "node": "element",
+                                          "id": "g268xssk",
                                           "tag": "a",
                                           "attrs": [
                                             {
@@ -10900,10 +10882,12 @@
                                           "children": [
                                             {
                                               "node": "if",
+                                              "id": "mqxftscn",
                                               "cond": "item.data.cover",
                                               "then": [
                                                 {
                                                   "node": "element",
+                                                  "id": "f6lq6s3p",
                                                   "tag": "img",
                                                   "attrs": [
                                                     {
@@ -10934,14 +10918,13 @@
                                                       "name": "decoding",
                                                       "value": "async"
                                                     }
-                                                  ],
-                                                  "id": "f6lq6s3p"
+                                                  ]
                                                 }
-                                              ],
-                                              "id": "mqxftscn"
+                                              ]
                                             },
                                             {
                                               "node": "element",
+                                              "id": "7zi83b3s",
                                               "tag": "span",
                                               "attrs": [
                                                 {
@@ -10954,11 +10937,11 @@
                                                   "node": "out",
                                                   "expr": "item.data.chapter"
                                                 }
-                                              ],
-                                              "id": "7zi83b3s"
+                                              ]
                                             },
                                             {
                                               "node": "element",
+                                              "id": "4dwf4z0b",
                                               "tag": "span",
                                               "attrs": [
                                                 {
@@ -10971,30 +10954,26 @@
                                                   "node": "out",
                                                   "expr": "item.data.summary"
                                                 }
-                                              ],
-                                              "id": "4dwf4z0b"
+                                              ]
                                             }
-                                          ],
-                                          "id": "g268xssk"
+                                          ]
                                         }
-                                      ],
-                                      "id": "u9obfi5f"
+                                      ]
                                     }
-                                  ],
-                                  "id": "8ctihhbg"
+                                  ]
                                 }
-                              ],
-                              "id": "k4jglgyj"
+                              ]
                             }
-                          ],
-                          "id": "0oypgjmz"
+                          ]
                         },
                         {
                           "node": "if",
+                          "id": "jmoh4ort",
                           "cond": "related",
                           "then": [
                             {
                               "node": "element",
+                              "id": "460yia16",
                               "tag": "section",
                               "attrs": [
                                 {
@@ -11009,6 +10988,7 @@
                               "children": [
                                 {
                                   "node": "element",
+                                  "id": "41zuvrel",
                                   "tag": "h2",
                                   "attrs": [
                                     {
@@ -11021,11 +11001,11 @@
                                       "node": "text",
                                       "text": "See also"
                                     }
-                                  ],
-                                  "id": "41zuvrel"
+                                  ]
                                 },
                                 {
                                   "node": "element",
+                                  "id": "fapthjc6",
                                   "tag": "div",
                                   "attrs": [
                                     {
@@ -11036,11 +11016,13 @@
                                   "children": [
                                     {
                                       "node": "each",
+                                      "id": "jhpl3j3k",
                                       "expr": "collections.cleis_manual | by_slugs(related)",
                                       "item": "r",
                                       "children": [
                                         {
                                           "node": "element",
+                                          "id": "bvgp7fwa",
                                           "tag": "a",
                                           "attrs": [
                                             {
@@ -11057,23 +11039,19 @@
                                               "node": "out",
                                               "expr": "r.data.title"
                                             }
-                                          ],
-                                          "id": "bvgp7fwa"
+                                          ]
                                         }
-                                      ],
-                                      "id": "jhpl3j3k"
+                                      ]
                                     }
-                                  ],
-                                  "id": "fapthjc6"
+                                  ]
                                 }
-                              ],
-                              "id": "460yia16"
+                              ]
                             }
-                          ],
-                          "id": "jmoh4ort"
+                          ]
                         },
                         {
                           "node": "element",
+                          "id": "8qsnhskz",
                           "tag": "nav",
                           "attrs": [
                             {
@@ -11088,11 +11066,13 @@
                           "children": [
                             {
                               "node": "each",
+                              "id": "vpac2n8e",
                               "expr": "collections.cleis_manual | neighbor(page, \"previous\")",
                               "item": "prev",
                               "children": [
                                 {
                                   "node": "element",
+                                  "id": "h7qa0dd5",
                                   "tag": "a",
                                   "attrs": [
                                     {
@@ -11107,6 +11087,7 @@
                                   "children": [
                                     {
                                       "node": "element",
+                                      "id": "rxxodf6u",
                                       "tag": "span",
                                       "attrs": [
                                         {
@@ -11119,11 +11100,11 @@
                                           "node": "text",
                                           "text": "Previous"
                                         }
-                                      ],
-                                      "id": "rxxodf6u"
+                                      ]
                                     },
                                     {
                                       "node": "element",
+                                      "id": "c7unfqx7",
                                       "tag": "span",
                                       "attrs": [
                                         {
@@ -11136,22 +11117,21 @@
                                           "node": "out",
                                           "expr": "prev.data.title"
                                         }
-                                      ],
-                                      "id": "c7unfqx7"
+                                      ]
                                     }
-                                  ],
-                                  "id": "h7qa0dd5"
+                                  ]
                                 }
-                              ],
-                              "id": "vpac2n8e"
+                              ]
                             },
                             {
                               "node": "each",
+                              "id": "09gs6twq",
                               "expr": "collections.cleis_manual | neighbor(page, \"next\")",
                               "item": "next",
                               "children": [
                                 {
                                   "node": "element",
+                                  "id": "jptcnwht",
                                   "tag": "a",
                                   "attrs": [
                                     {
@@ -11166,6 +11146,7 @@
                                   "children": [
                                     {
                                       "node": "element",
+                                      "id": "n1xh5tqb",
                                       "tag": "span",
                                       "attrs": [
                                         {
@@ -11178,11 +11159,11 @@
                                           "node": "text",
                                           "text": "Next"
                                         }
-                                      ],
-                                      "id": "n1xh5tqb"
+                                      ]
                                     },
                                     {
                                       "node": "element",
+                                      "id": "1nw1jjf0",
                                       "tag": "span",
                                       "attrs": [
                                         {
@@ -11195,27 +11176,24 @@
                                           "node": "out",
                                           "expr": "next.data.title"
                                         }
-                                      ],
-                                      "id": "1nw1jjf0"
+                                      ]
                                     }
-                                  ],
-                                  "id": "jptcnwht"
+                                  ]
                                 }
-                              ],
-                              "id": "09gs6twq"
+                              ]
                             }
-                          ],
-                          "id": "8qsnhskz"
+                          ]
                         }
-                      ],
-                      "id": "cdijfpa9"
+                      ]
                     },
                     {
                       "node": "if",
+                      "id": "uj3ppyig",
                       "cond": "sections",
                       "then": [
                         {
                           "node": "element",
+                          "id": "74u1cv8l",
                           "tag": "aside",
                           "attrs": [
                             {
@@ -11230,6 +11208,7 @@
                           "children": [
                             {
                               "node": "element",
+                              "id": "v8z6qk7j",
                               "tag": "nav",
                               "attrs": [
                                 {
@@ -11244,6 +11223,7 @@
                               "children": [
                                 {
                                   "node": "element",
+                                  "id": "0dv3c7ai",
                                   "tag": "p",
                                   "attrs": [
                                     {
@@ -11256,16 +11236,17 @@
                                       "node": "text",
                                       "text": "On this page"
                                     }
-                                  ],
-                                  "id": "0dv3c7ai"
+                                  ]
                                 },
                                 {
                                   "node": "each",
+                                  "id": "45598tei",
                                   "expr": "sections",
                                   "item": "s",
                                   "children": [
                                     {
                                       "node": "element",
+                                      "id": "yc0r9h9l",
                                       "tag": "a",
                                       "attrs": [
                                         {
@@ -11282,23 +11263,17 @@
                                           "node": "out",
                                           "expr": "s.title"
                                         }
-                                      ],
-                                      "id": "yc0r9h9l"
+                                      ]
                                     }
-                                  ],
-                                  "id": "45598tei"
+                                  ]
                                 }
-                              ],
-                              "id": "v8z6qk7j"
+                              ]
                             }
-                          ],
-                          "id": "74u1cv8l"
+                          ]
                         }
-                      ],
-                      "id": "uj3ppyig"
+                      ]
                     }
-                  ],
-                  "id": "8yqpigrj"
+                  ]
                 },
                 {
                   "node": "element",
@@ -11391,35 +11366,31 @@
                     }
                   ]
                 }
-              ],
-              "id": "5g8bgxrx"
+              ]
             }
-          ],
-          "id": "jndodp1a"
+          ]
         },
         {
           "node": "element",
+          "id": "iidxj99v",
           "tag": "script",
           "children": [
             {
               "node": "html",
               "html": "(function(){if(!matchMedia(\"(min-width: 810px)\").matches)return;var a=document.querySelector('.manual-nav-link[aria-current=\"page\"]');if(!a)return;var s=a.closest(\".manual-side\");if(s&&a.offsetTop>s.clientHeight*0.7)s.scrollTop=a.offsetTop-s.clientHeight/2})()"
             }
-          ],
-          "id": "iidxj99v",
-          "attrs": []
+          ]
         },
         {
           "node": "element",
+          "id": "ojkgri6a",
           "tag": "script",
           "children": [
             {
               "node": "html",
               "html": "(function(){var box=document.querySelector(\".manual-search\");if(!box)return;\nvar input=box.querySelector(\"input\"),list=box.querySelector(\".manual-search-results\"),data=null,cur=-1,hits=[];\nfunction n1(c){var d=c.normalize(\"NFD\").replace(/[̀-ͯ]/g,\"\").toLowerCase();return d.length===1?d:c.toLowerCase().slice(0,1)||c}\nfunction norm(s){var o=\"\";for(var i=0;i<s.length;i++)o+=n1(s[i]);return o}\nfunction esc(s){return s.replace(/[&<>\"]/g,function(c){return{\"&\":\"&amp;\",\"<\":\"&lt;\",\">\":\"&gt;\",'\"':\"&quot;\"}[c]})}\nfunction hl(s,ws){var n=norm(s),m=new Array(s.length).fill(false);ws.forEach(function(w){var i=n.indexOf(w);while(i>=0){for(var k=i;k<i+w.length;k++)m[k]=true;i=n.indexOf(w,i+w.length)}});\nvar o=\"\",on=false;for(var i=0;i<s.length;i++){if(m[i]&&!on){o+=\"<mark>\";on=true}if(!m[i]&&on){o+=\"</mark>\";on=false}o+=esc(s[i])}return on?o+\"</mark>\":o}\nfunction load(){if(data)return Promise.resolve(data);return fetch(box.getAttribute(\"data-index\")).then(function(r){return r.json()}).then(function(j){data=j.map(function(p){p.n=norm(p.t);p.ns=norm(p.s.join(\" \"));p.nx=norm(p.x);return p});return data})}\nfunction snip(p,ws){var i=-1;ws.forEach(function(w){var k=p.nx.indexOf(w);if(k>=0&&(i<0||k<i))i=k});if(i<0)return\"\";var a=Math.max(0,i-36),b=Math.min(p.x.length,i+110);\nwhile(a>0&&p.x[a-1]!==\" \")a--;var s=p.x.slice(a,b);return(a?\"…\":\"\")+hl(s,ws)+(b<p.x.length?\"…\":\"\")}\nfunction close(){box.classList.remove(\"is-open\");cur=-1;input.setAttribute(\"aria-expanded\",\"false\")}\nfunction active(i){var l=list.querySelectorAll(\".manual-search-hit\");if(!l.length)return;cur=(i+l.length)%l.length;l.forEach(function(e,k){e.classList.toggle(\"is-active\",k===cur)});l[cur].scrollIntoView({block:\"nearest\"})}\nfunction run(){var q=norm(input.value.trim());if(q.length<2){close();return}var ws=q.split(/\\s+/).filter(Boolean);\nload().then(function(d){var res=[];d.forEach(function(p){var sc=0,ok=ws.every(function(w){var s=(p.n.indexOf(w)>=0?10:0)+(p.ns.indexOf(w)>=0?4:0)+(p.nx.indexOf(w)>=0?1:0);sc+=s;return s>0});if(ok)res.push([sc,p])});\nres.sort(function(a,b){return b[0]-a[0]});hits=res.slice(0,8).map(function(r){return r[1]});\nlist.innerHTML=hits.length?hits.map(function(p){var t=snip(p,ws);return'<a class=\"manual-search-hit\" role=\"option\" href=\"'+esc(p.u)+'\"><span class=\"manual-search-hit-title\">'+hl(p.t,ws)+'</span><span class=\"manual-search-hit-chapter\">'+esc(p.c)+'</span>'+(t?'<span class=\"manual-search-hit-text\">'+t+\"</span>\":\"\")+\"</a>\"}).join(\"\"):'<p class=\"manual-search-none\">'+esc(box.getAttribute(\"data-none\"))+\"</p>\";\ncur=-1;box.classList.add(\"is-open\");input.setAttribute(\"aria-expanded\",\"true\")}).catch(close)}\ninput.addEventListener(\"input\",run);input.addEventListener(\"focus\",function(){if(input.value.trim().length>1)run()});\ninput.addEventListener(\"keydown\",function(e){if(e.key===\"ArrowDown\"){e.preventDefault();active(cur+1)}else if(e.key===\"ArrowUp\"){e.preventDefault();active(cur-1)}\nelse if(e.key===\"Enter\"){var l=list.querySelectorAll(\".manual-search-hit\");var a=l[cur<0?0:cur];if(a){e.preventDefault();location.href=a.href}}else if(e.key===\"Escape\"){close();input.blur()}});\ndocument.addEventListener(\"keydown\",function(e){var t=e.target;if(e.key===\"/\"&&!(t&&(t.isContentEditable||/^(INPUT|TEXTAREA|SELECT)$/.test(t.tagName)))){e.preventDefault();input.focus();input.select()}});\ndocument.addEventListener(\"pointerdown\",function(e){if(!box.contains(e.target))close()})})();"
             }
-          ],
-          "id": "ojkgri6a",
-          "attrs": []
+          ]
         }
       ]
     }
@@ -12743,8 +12714,8 @@
       "layout": "manual-revel",
       "props": {
         "app_key": "revel",
-        "app_name": "Revel",
         "app_link": "/revel/",
+        "app_name": "Revel",
         "home": "/revel/manual/"
       },
       "sort": {
@@ -12759,8 +12730,8 @@
       "layout": "manual-cleis",
       "props": {
         "app_key": "cleis",
-        "app_name": "Cleis",
         "app_link": "/cleis/",
+        "app_name": "Cleis",
         "home": "/cleis/manual/"
       },
       "sort": {
@@ -22030,13 +22001,13 @@
         "item": "rule",
         "id": "5fhe5g2e",
         "selector": ".app-hero",
+        "media": "(max-width: 809px)",
         "decls": [
           {
             "prop": "margin-top",
             "value": "0"
           }
-        ],
-        "media": "(max-width: 809px)"
+        ]
       },
       {
         "item": "rule",
@@ -22065,6 +22036,7 @@
         "item": "rule",
         "id": "neuhwz2g",
         "selector": ".app-features",
+        "media": "(max-width: 1199px)",
         "decls": [
           {
             "prop": "grid-template-columns",
@@ -22078,8 +22050,7 @@
             "prop": "margin-top",
             "value": "40px"
           }
-        ],
-        "media": "(max-width: 1199px)"
+        ]
       },
       {
         "item": "rule",
@@ -22169,13 +22140,13 @@
         "item": "rule",
         "id": "3bniefkl",
         "selector": ".app-feature-text",
+        "media": "(max-width: 809px)",
         "decls": [
           {
             "prop": "padding-right",
             "value": "0"
           }
-        ],
-        "media": "(max-width: 809px)"
+        ]
       },
       {
         "item": "rule",
@@ -22208,13 +22179,13 @@
         "item": "rule",
         "id": "h4zu9tr6",
         "selector": ".app-feature-copy",
+        "media": "(max-width: 809px)",
         "decls": [
           {
             "prop": "font-size",
             "value": "15px"
           }
-        ],
-        "media": "(max-width: 809px)"
+        ]
       },
       {
         "item": "rule",
@@ -22668,13 +22639,13 @@
         "item": "rule",
         "id": "8ewohrqt",
         "selector": ".policy-text",
+        "media": "(max-width: 809px)",
         "decls": [
           {
             "prop": "font-size",
             "value": "15px"
           }
-        ],
-        "media": "(max-width: 809px)"
+        ]
       },
       {
         "item": "rule",
@@ -22707,18 +22678,19 @@
         "item": "rule",
         "id": "5ndcv60d",
         "selector": ".manual",
+        "media": "(max-width: 1199px)",
         "decls": [
           {
             "prop": "grid-template-columns",
             "value": "260px minmax(0, 1fr)"
           }
-        ],
-        "media": "(max-width: 1199px)"
+        ]
       },
       {
         "item": "rule",
         "id": "nn2hbw75",
         "selector": ".manual",
+        "media": "(max-width: 809px)",
         "decls": [
           {
             "prop": "display",
@@ -22736,8 +22708,7 @@
             "prop": "overflow",
             "value": "visible"
           }
-        ],
-        "media": "(max-width: 809px)"
+        ]
       },
       {
         "item": "rule",
@@ -22766,6 +22737,7 @@
         "item": "rule",
         "id": "3ae116pp",
         "selector": ".manual-side",
+        "media": "(max-width: 809px)",
         "decls": [
           {
             "prop": "order",
@@ -22783,8 +22755,7 @@
             "prop": "border-top",
             "value": "1px solid var(--line)"
           }
-        ],
-        "media": "(max-width: 809px)"
+        ]
       },
       {
         "item": "rule",
@@ -22809,13 +22780,13 @@
         "item": "rule",
         "id": "ul1bc495",
         "selector": ".manual-main",
+        "media": "(max-width: 809px)",
         "decls": [
           {
             "prop": "overflow",
             "value": "visible"
           }
-        ],
-        "media": "(max-width: 809px)"
+        ]
       },
       {
         "item": "rule",
@@ -22852,13 +22823,13 @@
         "item": "rule",
         "id": "b4zc22xb",
         "selector": ".scroll-progress-9",
+        "media": "(max-width: 809px)",
         "decls": [
           {
             "prop": "display",
             "value": "none"
           }
-        ],
-        "media": "(max-width: 809px)"
+        ]
       },
       {
         "item": "rule",
@@ -22918,13 +22889,13 @@
         "item": "rule",
         "id": "yc6b3009",
         "selector": ".scroll-progress-10",
+        "media": "(max-width: 809px)",
         "decls": [
           {
             "prop": "display",
             "value": "none"
           }
-        ],
-        "media": "(max-width: 809px)"
+        ]
       },
       {
         "item": "rule",
@@ -23004,13 +22975,13 @@
         "item": "rule",
         "id": "exhm9dyd",
         "selector": ".phone-nav-5",
+        "media": "(max-width: 809px)",
         "decls": [
           {
             "prop": "display",
             "value": "flex"
           }
-        ],
-        "media": "(max-width: 809px)"
+        ]
       },
       {
         "item": "rule",
@@ -23127,13 +23098,13 @@
         "item": "rule",
         "id": "y9jcrgpo",
         "selector": ".manual-side-content",
+        "media": "(max-width: 809px)",
         "decls": [
           {
             "prop": "padding",
             "value": "40px 20px 120px"
           }
-        ],
-        "media": "(max-width: 809px)"
+        ]
       },
       {
         "item": "rule",
@@ -23744,6 +23715,7 @@
         "item": "rule",
         "id": "mzxed8bh",
         "selector": ".manual-page",
+        "media": "(max-width: 1199px)",
         "decls": [
           {
             "prop": "grid-template-columns",
@@ -23753,20 +23725,19 @@
             "prop": "padding",
             "value": "24px 32px 120px"
           }
-        ],
-        "media": "(max-width: 1199px)"
+        ]
       },
       {
         "item": "rule",
         "id": "i7g64824",
         "selector": ".manual-page",
+        "media": "(max-width: 809px)",
         "decls": [
           {
             "prop": "padding",
             "value": "80px 20px 60px"
           }
-        ],
-        "media": "(max-width: 809px)"
+        ]
       },
       {
         "item": "rule",
@@ -23905,13 +23876,13 @@
         "item": "rule",
         "id": "mbgyb07g",
         "selector": ".manual-head",
+        "media": "(max-width: 809px)",
         "decls": [
           {
             "prop": "margin-top",
             "value": "28px"
           }
-        ],
-        "media": "(max-width: 809px)"
+        ]
       },
       {
         "item": "rule",
@@ -23986,13 +23957,13 @@
         "item": "rule",
         "id": "usc4pcea",
         "selector": ".manual-body",
+        "media": "(max-width: 809px)",
         "decls": [
           {
             "prop": "font-size",
             "value": "15px"
           }
-        ],
-        "media": "(max-width: 809px)"
+        ]
       },
       {
         "item": "rule",
@@ -24483,13 +24454,13 @@
         "item": "rule",
         "id": "xff8gwul",
         "selector": ".manual-cards",
+        "media": "(max-width: 809px)",
         "decls": [
           {
             "prop": "grid-template-columns",
             "value": "minmax(0, 1fr)"
           }
-        ],
-        "media": "(max-width: 809px)"
+        ]
       },
       {
         "item": "rule",
@@ -24599,13 +24570,13 @@
         "item": "rule",
         "id": "0uihzqcy",
         "selector": ".manual-chapters",
+        "media": "(max-width: 809px)",
         "decls": [
           {
             "prop": "grid-template-columns",
             "value": "minmax(0, 1fr)"
           }
-        ],
-        "media": "(max-width: 809px)"
+        ]
       },
       {
         "item": "rule",
@@ -24872,13 +24843,13 @@
         "item": "rule",
         "id": "9j7cb10n",
         "selector": ".manual-pager",
+        "media": "(max-width: 809px)",
         "decls": [
           {
             "prop": "grid-template-columns",
             "value": "minmax(0, 1fr)"
           }
-        ],
-        "media": "(max-width: 809px)"
+        ]
       },
       {
         "item": "rule",
@@ -24957,13 +24928,13 @@
         "item": "rule",
         "id": "j4hfyn1p",
         "selector": ".manual-pager-link--next",
+        "media": "(max-width: 809px)",
         "decls": [
           {
             "prop": "grid-column",
             "value": "auto"
           }
-        ],
-        "media": "(max-width: 809px)"
+        ]
       },
       {
         "item": "rule",
@@ -25018,13 +24989,13 @@
         "item": "rule",
         "id": "8rthp8h5",
         "selector": ".manual-toc",
+        "media": "(max-width: 1199px)",
         "decls": [
           {
             "prop": "display",
             "value": "none"
           }
-        ],
-        "media": "(max-width: 1199px)"
+        ]
       },
       {
         "item": "rule",
@@ -25202,6 +25173,7 @@
         "item": "rule",
         "id": "jvf786vq",
         "selector": ".to-top-dock--phone",
+        "media": "(max-width: 809px)",
         "decls": [
           {
             "prop": "position",
@@ -25215,20 +25187,19 @@
             "prop": "padding-right",
             "value": "0"
           }
-        ],
-        "media": "(max-width: 809px)"
+        ]
       },
       {
         "item": "rule",
         "id": "wle9brbe",
         "selector": ".to-top-dock--desktop",
+        "media": "(max-width: 809px)",
         "decls": [
           {
             "prop": "display",
             "value": "none"
           }
-        ],
-        "media": "(max-width: 809px)"
+        ]
       },
       {
         "item": "rule",
@@ -25354,6 +25325,7 @@
         "item": "rule",
         "id": "gwf99j20",
         "selector": ".back-dock",
+        "media": "(max-width: 809px)",
         "decls": [
           {
             "prop": "position",
@@ -25383,8 +25355,7 @@
             "prop": "background-image",
             "value": "linear-gradient(to bottom, var(--background) calc(100% - 14px), transparent)"
           }
-        ],
-        "media": "(max-width: 809px)"
+        ]
       },
       {
         "item": "raw",
@@ -25911,6 +25882,7 @@
         "item": "rule",
         "id": "wndmjami",
         "selector": ".lang-dock-wrap .lang-dock",
+        "media": "(max-width: 809px)",
         "decls": [
           {
             "prop": "position",
@@ -25924,8 +25896,7 @@
             "prop": "left",
             "value": "20px"
           }
-        ],
-        "media": "(max-width: 809px)"
+        ]
       }
     ]
   },
@@ -25947,9 +25918,17 @@
         "Logo/MATV",
         "Fonts",
         "Open sourced apps",
-        "Open sourced apps/Cleis"
+        "Open sourced apps/Cleis",
+        "APPS",
+        "APPS/Icons"
       ],
       "items": {
+        "/media/apps/cleis-dark.png": "APPS/Icons",
+        "/media/apps/cleis.png": "APPS/Icons",
+        "/media/apps/obview-dark.svg": "APPS/Icons",
+        "/media/apps/obview.svg": "APPS/Icons",
+        "/media/apps/revel-dark.png": "APPS/Icons",
+        "/media/apps/revel.png": "APPS/Icons",
         "/media/background.png": "Logo/MATV",
         "/media/brand/favicon-dark.svg": "Logo/MATV",
         "/media/brand/favicon-light.svg": "Logo/MATV",
@@ -25958,10 +25937,19 @@
         "/media/brand/portrait.jpg": "Logo/MATV",
         "/media/brand/share.png": "Logo/MATV",
         "/media/brand/touch-icon.png": "Logo/MATV",
+        "/media/cartier-panther.webm": "CMS/Cartier Panther",
+        "/media/cleis/cleis-banner.png": "APPS",
+        "/media/cleis/cleis-calendar.png": "APPS",
         "/media/cleis/cleis-contacts.png": "Open sourced apps/Cleis",
         "/media/cleis/cleis-health-change.png": "Open sourced apps/Cleis",
+        "/media/cleis/cleis-health.png": "APPS",
+        "/media/cleis/cleis-library.png": "APPS",
+        "/media/cleis/cleis-projects.png": "APPS",
+        "/media/cleis/cleis-quick-access.png": "APPS",
+        "/media/cleis/cleis-settings.png": "APPS",
         "/media/cleis/cleis-shortcuts.png": "Open sourced apps/Cleis",
         "/media/cleis/cleis-space-members.png": "Open sourced apps/Cleis",
+        "/media/cleis/cleis-sync.png": "APPS",
         "/media/cleis/cleis-unlock-pin.png": "Open sourced apps/Cleis",
         "/media/cleis/cleis-vault.png": "Open sourced apps/Cleis",
         "/media/clients/caisse-d-epargne.svg": "Logo",
@@ -25974,6 +25962,121 @@
         "/media/fonts/switzer/switzer-500.woff2": "Fonts",
         "/media/fonts/switzer/switzer-600.woff2": "Fonts",
         "/media/icons/chevron.svg": "Logo",
+        "/media/manual/cleis/en/banner.webp": "APPS",
+        "/media/manual/cleis/en/calendar.webp": "APPS",
+        "/media/manual/cleis/en/contacts.webp": "APPS",
+        "/media/manual/cleis/en/health.webp": "APPS",
+        "/media/manual/cleis/en/library.webp": "APPS",
+        "/media/manual/cleis/en/projects.webp": "APPS",
+        "/media/manual/cleis/en/quick-access.webp": "APPS",
+        "/media/manual/cleis/en/settings.webp": "APPS",
+        "/media/manual/cleis/en/sync.webp": "APPS",
+        "/media/manual/cleis/en/vault.webp": "APPS",
+        "/media/manual/cleis/fr/banner.webp": "APPS",
+        "/media/manual/cleis/fr/calendar.webp": "APPS",
+        "/media/manual/cleis/fr/contacts.webp": "APPS",
+        "/media/manual/cleis/fr/health.webp": "APPS",
+        "/media/manual/cleis/fr/library.webp": "APPS",
+        "/media/manual/cleis/fr/projects.webp": "APPS",
+        "/media/manual/cleis/fr/quick-access.webp": "APPS",
+        "/media/manual/cleis/fr/settings.webp": "APPS",
+        "/media/manual/cleis/fr/sync.webp": "APPS",
+        "/media/manual/cleis/fr/vault.webp": "APPS",
+        "/media/manual/revel/en/app-accounts.webp": "APPS",
+        "/media/manual/revel/en/app-assistants.webp": "APPS",
+        "/media/manual/revel/en/app-editor.webp": "APPS",
+        "/media/manual/revel/en/app-icon-libraries.webp": "APPS",
+        "/media/manual/revel/en/app-shortcuts.webp": "APPS",
+        "/media/manual/revel/en/app-templates.webp": "APPS",
+        "/media/manual/revel/en/app-translate.webp": "APPS",
+        "/media/manual/revel/en/app-updates.webp": "APPS",
+        "/media/manual/revel/en/cms-fields.webp": "APPS",
+        "/media/manual/revel/en/command.webp": "APPS",
+        "/media/manual/revel/en/components.webp": "APPS",
+        "/media/manual/revel/en/editor.webp": "APPS",
+        "/media/manual/revel/en/editor2.webp": "APPS",
+        "/media/manual/revel/en/effects.webp": "APPS",
+        "/media/manual/revel/en/fx-actions.webp": "APPS",
+        "/media/manual/revel/en/fx-headline.webp": "APPS",
+        "/media/manual/revel/en/fx-scroll.webp": "APPS",
+        "/media/manual/revel/en/home.webp": "APPS",
+        "/media/manual/revel/en/image-onclick.webp": "APPS",
+        "/media/manual/revel/en/import.webp": "APPS",
+        "/media/manual/revel/en/insert-sections.webp": "APPS",
+        "/media/manual/revel/en/insert.webp": "APPS",
+        "/media/manual/revel/en/layers.webp": "APPS",
+        "/media/manual/revel/en/media.webp": "APPS",
+        "/media/manual/revel/en/new-site.webp": "APPS",
+        "/media/manual/revel/en/publish.webp": "APPS",
+        "/media/manual/revel/en/screens.webp": "APPS",
+        "/media/manual/revel/en/set-colors.webp": "APPS",
+        "/media/manual/revel/en/set-fonts.webp": "APPS",
+        "/media/manual/revel/en/set-forms.webp": "APPS",
+        "/media/manual/revel/en/set-navigation.webp": "APPS",
+        "/media/manual/revel/en/set-publish.webp": "APPS",
+        "/media/manual/revel/en/set-seo.webp": "APPS",
+        "/media/manual/revel/en/set-styles.webp": "APPS",
+        "/media/manual/revel/en/set-versions.webp": "APPS",
+        "/media/manual/revel/en/site-styles.webp": "APPS",
+        "/media/manual/revel/en/states.webp": "APPS",
+        "/media/manual/revel/en/styles.webp": "APPS",
+        "/media/manual/revel/en/templates.webp": "APPS",
+        "/media/manual/revel/en/text-edit.webp": "APPS",
+        "/media/manual/revel/en/view-cms.webp": "APPS",
+        "/media/manual/revel/en/view-locales.webp": "APPS",
+        "/media/manual/revel/en/view-map.webp": "APPS",
+        "/media/manual/revel/en/view-settings.webp": "APPS",
+        "/media/manual/revel/fr/app-accounts.webp": "APPS",
+        "/media/manual/revel/fr/app-assistants.webp": "APPS",
+        "/media/manual/revel/fr/app-editor.webp": "APPS",
+        "/media/manual/revel/fr/app-icon-libraries.webp": "APPS",
+        "/media/manual/revel/fr/app-shortcuts.webp": "APPS",
+        "/media/manual/revel/fr/app-templates.webp": "APPS",
+        "/media/manual/revel/fr/app-translate.webp": "APPS",
+        "/media/manual/revel/fr/app-updates.webp": "APPS",
+        "/media/manual/revel/fr/cms-fields.webp": "APPS",
+        "/media/manual/revel/fr/command.webp": "APPS",
+        "/media/manual/revel/fr/components.webp": "APPS",
+        "/media/manual/revel/fr/editor.webp": "APPS",
+        "/media/manual/revel/fr/editor2.webp": "APPS",
+        "/media/manual/revel/fr/effects.webp": "APPS",
+        "/media/manual/revel/fr/fx-actions.webp": "APPS",
+        "/media/manual/revel/fr/fx-headline.webp": "APPS",
+        "/media/manual/revel/fr/fx-scroll.webp": "APPS",
+        "/media/manual/revel/fr/home.webp": "APPS",
+        "/media/manual/revel/fr/image-onclick.webp": "APPS",
+        "/media/manual/revel/fr/import.webp": "APPS",
+        "/media/manual/revel/fr/insert-sections.webp": "APPS",
+        "/media/manual/revel/fr/insert.webp": "APPS",
+        "/media/manual/revel/fr/layers.webp": "APPS",
+        "/media/manual/revel/fr/media.webp": "APPS",
+        "/media/manual/revel/fr/new-site.webp": "APPS",
+        "/media/manual/revel/fr/publish.webp": "APPS",
+        "/media/manual/revel/fr/screens.webp": "APPS",
+        "/media/manual/revel/fr/set-colors.webp": "APPS",
+        "/media/manual/revel/fr/set-fonts.webp": "APPS",
+        "/media/manual/revel/fr/set-forms.webp": "APPS",
+        "/media/manual/revel/fr/set-navigation.webp": "APPS",
+        "/media/manual/revel/fr/set-publish.webp": "APPS",
+        "/media/manual/revel/fr/set-seo.webp": "APPS",
+        "/media/manual/revel/fr/set-styles.webp": "APPS",
+        "/media/manual/revel/fr/set-versions.webp": "APPS",
+        "/media/manual/revel/fr/site-styles.webp": "APPS",
+        "/media/manual/revel/fr/states.webp": "APPS",
+        "/media/manual/revel/fr/styles.webp": "APPS",
+        "/media/manual/revel/fr/templates.webp": "APPS",
+        "/media/manual/revel/fr/text-edit.webp": "APPS",
+        "/media/manual/revel/fr/view-cms.webp": "APPS",
+        "/media/manual/revel/fr/view-locales.webp": "APPS",
+        "/media/manual/revel/fr/view-map.webp": "APPS",
+        "/media/manual/revel/fr/view-settings.webp": "APPS",
+        "/media/obview/obview-cad.webp": "APPS",
+        "/media/obview/obview-convert.webp": "APPS",
+        "/media/obview/obview-hero.webp": "APPS",
+        "/media/obview/obview-home.webp": "APPS",
+        "/media/obview/obview-lighting.webp": "APPS",
+        "/media/obview/obview-multiview.webp": "APPS",
+        "/media/obview/obview-render-views.webp": "APPS",
         "/media/projects/blazed/cover.jpg": "CMS/Blazed",
         "/media/projects/blazed/film-2.mp4": "CMS/Blazed",
         "/media/projects/blazed/film.mp4": "CMS/Blazed",
@@ -25992,7 +26095,7 @@
         "/media/projects/captv/gallery-01.png": "CMS/MSD",
         "/media/projects/captv/gallery-02.jpg": "CMS/MSD",
         "/media/projects/cartier-az/cover.png": "CMS/Cartier Panther",
-        "/media/projects/cartier-az/film.mp4": "CMS/Cartier Panther",
+        "/media/projects/cartier-az/film.webm": "CMS/Cartier Panther",
         "/media/projects/cartier-az/gallery-01.gif": "CMS/Cartier Panther",
         "/media/projects/cartier-az/gallery-02.png": "CMS/Cartier Panther",
         "/media/projects/cartier-az/gallery-03.jpg": "CMS/Cartier Panther",
@@ -26055,6 +26158,15 @@
         "/media/ranks/csgo.svg": "Soft & Ranks",
         "/media/ranks/rainbow-six.svg": "Soft & Ranks",
         "/media/ranks/valorant.svg": "Soft & Ranks",
+        "/media/revel/revel-cms.webp": "APPS",
+        "/media/revel/revel-editor.webp": "APPS",
+        "/media/revel/revel-eyecandy-gallery.webp": "APPS",
+        "/media/revel/revel-eyecandy-hero.webp": "APPS",
+        "/media/revel/revel-eyecandy-light.webp": "APPS",
+        "/media/revel/revel-eyecandy-touch.webp": "APPS",
+        "/media/revel/revel-eyecandy.webp": "APPS",
+        "/media/revel/revel-motion.webp": "APPS",
+        "/media/revel/revel-templates.webp": "APPS",
         "/media/tools/after-effect.svg": "Soft & Ranks",
         "/media/tools/blender.svg": "Soft & Ranks",
         "/media/tools/claude-code.svg": "Soft & Ranks",
