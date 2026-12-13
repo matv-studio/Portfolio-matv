@@ -5421,6 +5421,15 @@
                               "value": "{{ video }}"
                             },
                             {
+                              "name": "autoplay"
+                            },
+                            {
+                              "name": "muted"
+                            },
+                            {
+                              "name": "loop"
+                            },
+                            {
                               "name": "controls"
                             },
                             {
@@ -5429,6 +5438,14 @@
                             {
                               "name": "preload",
                               "value": "metadata"
+                            },
+                            {
+                              "name": "data-revel-skin",
+                              "value": "minimal"
+                            },
+                            {
+                              "name": "data-revel-skin-opts",
+                              "value": "accent:var(--available);bar:#00000000;icons:#ffffff;icon:line;play:none;size:56;shape:wide;show:time,volume,fullscreen;hide:2"
                             }
                           ]
                         }
@@ -5470,6 +5487,14 @@
                             {
                               "name": "preload",
                               "value": "metadata"
+                            },
+                            {
+                              "name": "data-revel-skin",
+                              "value": "minimal"
+                            },
+                            {
+                              "name": "data-revel-skin-opts",
+                              "value": "accent:var(--available);bar:#00000000;icons:#ffffff;icon:line;play:none;size:56;shape:wide;show:time,volume,fullscreen;hide:2"
                             }
                           ]
                         }
@@ -8172,7 +8197,7 @@
       ]
     },
     {
-      "id": "app--manual-revel",
+      "id": "manual",
       "parent": "base",
       "body": [
         {
@@ -8797,7 +8822,7 @@
                         {
                           "node": "each",
                           "id": "p9ds158s",
-                          "expr": "collections.apps | selectattr(\"data.layout\", \"equalto\", \"app--manual-revel\")",
+                          "expr": "collections.manuals | selectattr(\"data.app\", \"equalto\", \"revel\")",
                           "item": "item",
                           "children": [
                             {
@@ -9246,7 +9271,7 @@
                                 {
                                   "node": "each",
                                   "id": "cqeh5j8a",
-                                  "expr": "collections.apps | selectattr(\"data.layout\", \"equalto\", \"app--manual-revel\")",
+                                  "expr": "collections.manuals | selectattr(\"data.app\", \"equalto\", \"revel\")",
                                   "item": "item",
                                   "children": [
                                     {
@@ -9406,7 +9431,7 @@
                                     {
                                       "node": "each",
                                       "id": "eowo4yqm",
-                                      "expr": "collections.apps | by_slugs(related)",
+                                      "expr": "collections.manuals | by_slugs(related)",
                                       "item": "r",
                                       "children": [
                                         {
@@ -9456,7 +9481,7 @@
                             {
                               "node": "each",
                               "id": "s2ahwv93",
-                              "expr": "collections.apps | selectattr(\"data.layout\", \"equalto\", \"app--manual-revel\") | neighbor(page, \"previous\")",
+                              "expr": "collections.manuals | selectattr(\"data.app\", \"equalto\", \"revel\") | neighbor(page, \"previous\")",
                               "item": "prev",
                               "children": [
                                 {
@@ -9515,7 +9540,7 @@
                             {
                               "node": "each",
                               "id": "5fkpk7mg",
-                              "expr": "collections.apps | selectattr(\"data.layout\", \"equalto\", \"app--manual-revel\") | neighbor(page, \"next\")",
+                              "expr": "collections.manuals | selectattr(\"data.app\", \"equalto\", \"revel\") | neighbor(page, \"next\")",
                               "item": "next",
                               "children": [
                                 {
@@ -9784,7 +9809,7 @@
       ]
     },
     {
-      "id": "app--manual-cleis",
+      "id": "manual--cleis",
       "parent": "base",
       "body": [
         {
@@ -10409,7 +10434,7 @@
                         {
                           "node": "each",
                           "id": "dn4elvwd",
-                          "expr": "collections.apps | selectattr(\"data.layout\", \"equalto\", \"app--manual-cleis\")",
+                          "expr": "collections.manuals | selectattr(\"data.app\", \"equalto\", \"cleis\")",
                           "item": "item",
                           "children": [
                             {
@@ -10858,7 +10883,7 @@
                                 {
                                   "node": "each",
                                   "id": "8ctihhbg",
-                                  "expr": "collections.apps | selectattr(\"data.layout\", \"equalto\", \"app--manual-cleis\")",
+                                  "expr": "collections.manuals | selectattr(\"data.app\", \"equalto\", \"cleis\")",
                                   "item": "item",
                                   "children": [
                                     {
@@ -11018,7 +11043,7 @@
                                     {
                                       "node": "each",
                                       "id": "jhpl3j3k",
-                                      "expr": "collections.apps | by_slugs(related)",
+                                      "expr": "collections.manuals | by_slugs(related)",
                                       "item": "r",
                                       "children": [
                                         {
@@ -11068,7 +11093,7 @@
                             {
                               "node": "each",
                               "id": "vpac2n8e",
-                              "expr": "collections.apps | selectattr(\"data.layout\", \"equalto\", \"app--manual-cleis\") | neighbor(page, \"previous\")",
+                              "expr": "collections.manuals | selectattr(\"data.app\", \"equalto\", \"cleis\") | neighbor(page, \"previous\")",
                               "item": "prev",
                               "children": [
                                 {
@@ -11127,7 +11152,7 @@
                             {
                               "node": "each",
                               "id": "09gs6twq",
-                              "expr": "collections.apps | selectattr(\"data.layout\", \"equalto\", \"app--manual-cleis\") | neighbor(page, \"next\")",
+                              "expr": "collections.manuals | selectattr(\"data.app\", \"equalto\", \"cleis\") | neighbor(page, \"next\")",
                               "item": "next",
                               "children": [
                                 {
@@ -12691,8 +12716,18 @@
     {
       "id": "apps",
       "folder": "content/apps",
-      "path": "/{{ app }}/{{ \"privacy/\" if layout == \"app--policy\" else (\"manual/\" ~ (\"\" if topic == \"index\" else topic ~ \"/\") if topic else \"\") }}",
+      "path": "/{{ app }}/{{ \"privacy/\" if layout == \"app--policy\" else \"\" }}",
       "layout": "app",
+      "sort": {
+        "field": "order",
+        "kind": "number"
+      }
+    },
+    {
+      "id": "manuals",
+      "folder": "content/manuals",
+      "path": "/{{ app }}/manual/{{ \"\" if topic == \"index\" else topic ~ \"/\" }}",
+      "layout": "manual",
       "sort": {
         "field": "order",
         "kind": "number"
@@ -25955,6 +25990,7 @@
         "/media/manual/revel/en/insert.webp": "APPS",
         "/media/manual/revel/en/layers.webp": "APPS",
         "/media/manual/revel/en/media.webp": "APPS",
+        "/media/manual/revel/en/pages.webp": "APPS",
         "/media/manual/revel/en/publish.webp": "APPS",
         "/media/manual/revel/en/screens.webp": "APPS",
         "/media/manual/revel/en/set-colors.webp": "APPS",
@@ -25993,6 +26029,7 @@
         "/media/manual/revel/fr/insert.webp": "APPS",
         "/media/manual/revel/fr/layers.webp": "APPS",
         "/media/manual/revel/fr/media.webp": "APPS",
+        "/media/manual/revel/fr/pages.webp": "APPS",
         "/media/manual/revel/fr/publish.webp": "APPS",
         "/media/manual/revel/fr/screens.webp": "APPS",
         "/media/manual/revel/fr/set-colors.webp": "APPS",
@@ -26130,9 +26167,7 @@
         "/media/tools/unreal-engine.svg": "Soft & Ranks",
         "/media/tools/webflow.svg": "Soft & Ranks",
         "/media/tools/wordpress.svg": "Soft & Ranks",
-        "/media/tools/zbrush.svg": "Soft & Ranks",
-        "/media/manual/revel/en/pages.webp": "APPS",
-        "/media/manual/revel/fr/pages.webp": "APPS"
+        "/media/tools/zbrush.svg": "Soft & Ranks"
       }
     },
     "components": {

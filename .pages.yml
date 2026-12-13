@@ -75,9 +75,8 @@ content:
     - title
     - app
     - layout
-    - chapter
     sort: [app, layout, order, title]
-    search: [title, app, chapter]
+    search: [title, app]
     default:
       sort: app
       order: asc
@@ -91,18 +90,15 @@ content:
       values:
       - {value: app, label: App page}
       - {value: app--policy, label: Privacy policy}
-      - {value: app--manual-revel, label: Revel manual page}
-      - {value: app--manual-cleis, label: Cleis manual page}
   - name: app
     label: App
     type: string
     required: true
     description: Slug of the app page (revel, cleis, obview).
-  - {name: app_name, label: App name (policy, manual), type: string}
-  - {name: app_link, label: App page link (policy, manual), type: string}
-  - {name: home, label: Manual home link (manual), type: string}
-  - {name: slug, label: Slug, type: string, required: true, description: 'App page: the app (revel). Policy: app-privacy. Manual: app-manual-topic.'}
-  - {name: title, label: Title, type: string, required: true, description: 'App page: SEO title. Policy and manual: page title.'}
+  - {name: app_name, label: App name (policy), type: string}
+  - {name: app_link, label: App page link (policy), type: string}
+  - {name: slug, label: Slug, type: string, required: true, description: 'App page: the app (revel). Policy: app-privacy.'}
+  - {name: title, label: Title, type: string, required: true, description: 'App page: SEO title. Policy: page title.'}
   - {name: order, label: Order, type: number}
   - {name: description, label: SEO description, type: text}
   - {name: name, label: App name, type: string, description: App page only.}
@@ -134,7 +130,45 @@ content:
     - {name: title, label: Title, type: string}
     - {name: text, label: Text, type: text}
     - {name: wide, label: Full width, type: boolean}
-  - {name: topic, label: Manual page address, type: string, description: 'Manual page only: end of its address (index: the manual home).'}
+  - name: body
+    label: Page
+    type: rich-text
+    options:
+      format: html
+- name: manuals
+  label: Manuals
+  type: collection
+  path: content/manuals
+  filename: '{fields.slug}.md'
+  view:
+    primary: title
+    fields:
+    - title
+    - app
+    - chapter
+    sort: [app, order, title]
+    search: [title, app, chapter]
+    default:
+      sort: order
+      order: asc
+  fields:
+  - name: layout
+    label: Manual
+    type: select
+    required: true
+    default: manual
+    options:
+      values:
+      - {value: manual, label: Revel}
+      - {value: manual--cleis, label: Cleis}
+  - {name: app, label: App, type: string, required: true, description: 'Slug of the app page (revel, cleis).'}
+  - {name: app_name, label: App name, type: string}
+  - {name: app_link, label: App page link, type: string}
+  - {name: home, label: Manual home link, type: string}
+  - {name: title, label: Title, type: string, required: true}
+  - {name: slug, label: Slug, type: string, required: true, description: 'app-manual (manual home) or app-manual-topic.'}
+  - {name: topic, label: Page address, type: string, required: true, description: 'End of the address (index: the manual home).'}
+  - {name: order, label: Order, type: number}
   - {name: chapter, label: Chapter, type: string}
   - {name: chapter_start, label: Opens its chapter, type: boolean}
   - {name: summary, label: Chapter summary, type: string}
