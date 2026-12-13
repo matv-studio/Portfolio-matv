@@ -888,23 +888,6 @@
                                     },
                                     {
                                       "node": "element",
-                                      "id": "qkywxf97",
-                                      "tag": "p",
-                                      "attrs": [
-                                        {
-                                          "name": "class",
-                                          "value": "paragraph"
-                                        }
-                                      ],
-                                      "children": [
-                                        {
-                                          "node": "text",
-                                          "text": "M"
-                                        }
-                                      ]
-                                    },
-                                    {
-                                      "node": "element",
                                       "id": "rwurbyta",
                                       "tag": "span",
                                       "attrs": [
@@ -914,6 +897,23 @@
                                         }
                                       ],
                                       "children": [
+                                        {
+                                          "node": "element",
+                                          "id": "ozbe690z",
+                                          "tag": "span",
+                                          "attrs": [
+                                            {
+                                              "name": "class",
+                                              "value": "text-span"
+                                            }
+                                          ],
+                                          "children": [
+                                            {
+                                              "node": "text",
+                                              "text": "M"
+                                            }
+                                          ]
+                                        },
                                         {
                                           "node": "text",
                                           "text": "atthis Verniory"
@@ -25869,6 +25869,17 @@
           {
             "prop": "left",
             "value": "20px"
+          }
+        ]
+      },
+      {
+        "item": "rule",
+        "id": "hez839dk",
+        "selector": ".text-span",
+        "decls": [
+          {
+            "prop": "font-size",
+            "value": "0.5px"
           }
         ]
       },
