@@ -807,7 +807,7 @@
                           "children": [
                             {
                               "node": "image",
-                              "id": "mu55hsd2",
+                              "id": "v6a0u8q5",
                               "src": "\"/media/background.png\"",
                               "alt": "\"Portrait of Matthis Verniory\"",
                               "class": "\"profile-avatar\"",
@@ -817,6 +817,9 @@
                                 {
                                   "name": "data-revel-on",
                                   "value": "click zoom:zoom:one:caption+count:0b0b0c@92 self"
+                                },
+                                {
+                                  "name": "data-revel-native"
                                 }
                               ]
                             },
@@ -1569,6 +1572,9 @@
                                             {
                                               "name": "src",
                                               "value": "{{ app.data.icon_dark }}"
+                                            },
+                                            {
+                                              "name": "data-revel-native"
                                             }
                                           ]
                                         }
@@ -5399,7 +5405,7 @@
                       "then": [
                         {
                           "node": "element",
-                          "id": "d42d403z",
+                          "id": "fty4y4vo",
                           "tag": "video",
                           "attrs": [
                             {
@@ -5407,14 +5413,15 @@
                               "value": "project-video-1"
                             },
                             {
+                              "name": "data-revel-base",
+                              "value": "video"
+                            },
+                            {
                               "name": "src",
                               "value": "{{ video }}"
                             },
                             {
-                              "name": "autoplay"
-                            },
-                            {
-                              "name": "muted"
+                              "name": "controls"
                             },
                             {
                               "name": "playsinline"
@@ -5422,12 +5429,6 @@
                             {
                               "name": "preload",
                               "value": "metadata"
-                            },
-                            {
-                              "name": "loop"
-                            },
-                            {
-                              "name": "controls"
                             }
                           ]
                         }
