@@ -1,4 +1,6 @@
 ---
+layout: "app"
+app: "revel"
 name: "Revel"
 slug: "revel"
 title: "Revel — Concevoir, animer et publier de vrais sites"

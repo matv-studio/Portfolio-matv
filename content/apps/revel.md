@@ -1,4 +1,6 @@
 ---
+layout: "app"
+app: "revel"
 name: "Revel"
 slug: "revel"
 order: 2

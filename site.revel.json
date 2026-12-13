@@ -1476,7 +1476,7 @@
                             {
                               "node": "each",
                               "id": "buanhiz7",
-                              "expr": "collections.apps",
+                              "expr": "collections.apps | selectattr(\"data.layout\", \"equalto\", \"app\")",
                               "item": "app",
                               "children": [
                                 {
@@ -7093,7 +7093,7 @@
       ]
     },
     {
-      "id": "policy",
+      "id": "app--policy",
       "parent": "base",
       "body": [
         {
@@ -8172,7 +8172,7 @@
       ]
     },
     {
-      "id": "manual-revel",
+      "id": "app--manual-revel",
       "parent": "base",
       "body": [
         {
@@ -8702,7 +8702,7 @@
                         },
                         {
                           "name": "data-index",
-                          "value": "/media/manual/{{ app_key }}/search-{{ locale }}.json"
+                          "value": "/media/manual/revel/search-{{ locale }}.json"
                         },
                         {
                           "name": "data-none",
@@ -8797,7 +8797,7 @@
                         {
                           "node": "each",
                           "id": "p9ds158s",
-                          "expr": "collections.revel_manual",
+                          "expr": "collections.apps | selectattr(\"data.layout\", \"equalto\", \"app--manual-revel\")",
                           "item": "item",
                           "children": [
                             {
@@ -8827,7 +8827,7 @@
                             {
                               "node": "if",
                               "id": "a7b3jgum",
-                              "cond": "item.data.slug != \"index\"",
+                              "cond": "item.data.topic != \"index\"",
                               "then": [
                                 {
                                   "node": "element",
@@ -9230,7 +9230,7 @@
                         {
                           "node": "if",
                           "id": "w9meqrr6",
-                          "cond": "slug == \"index\"",
+                          "cond": "topic == \"index\"",
                           "then": [
                             {
                               "node": "element",
@@ -9246,7 +9246,7 @@
                                 {
                                   "node": "each",
                                   "id": "cqeh5j8a",
-                                  "expr": "collections.revel_manual",
+                                  "expr": "collections.apps | selectattr(\"data.layout\", \"equalto\", \"app--manual-revel\")",
                                   "item": "item",
                                   "children": [
                                     {
@@ -9406,7 +9406,7 @@
                                     {
                                       "node": "each",
                                       "id": "eowo4yqm",
-                                      "expr": "collections.revel_manual | by_slugs(related)",
+                                      "expr": "collections.apps | by_slugs(related)",
                                       "item": "r",
                                       "children": [
                                         {
@@ -9456,7 +9456,7 @@
                             {
                               "node": "each",
                               "id": "s2ahwv93",
-                              "expr": "collections.revel_manual | neighbor(page, \"previous\")",
+                              "expr": "collections.apps | selectattr(\"data.layout\", \"equalto\", \"app--manual-revel\") | neighbor(page, \"previous\")",
                               "item": "prev",
                               "children": [
                                 {
@@ -9515,7 +9515,7 @@
                             {
                               "node": "each",
                               "id": "5fkpk7mg",
-                              "expr": "collections.revel_manual | neighbor(page, \"next\")",
+                              "expr": "collections.apps | selectattr(\"data.layout\", \"equalto\", \"app--manual-revel\") | neighbor(page, \"next\")",
                               "item": "next",
                               "children": [
                                 {
@@ -9784,7 +9784,7 @@
       ]
     },
     {
-      "id": "manual-cleis",
+      "id": "app--manual-cleis",
       "parent": "base",
       "body": [
         {
@@ -10314,7 +10314,7 @@
                         },
                         {
                           "name": "data-index",
-                          "value": "/media/manual/{{ app_key }}/search-{{ locale }}.json"
+                          "value": "/media/manual/cleis/search-{{ locale }}.json"
                         },
                         {
                           "name": "data-none",
@@ -10409,7 +10409,7 @@
                         {
                           "node": "each",
                           "id": "dn4elvwd",
-                          "expr": "collections.cleis_manual",
+                          "expr": "collections.apps | selectattr(\"data.layout\", \"equalto\", \"app--manual-cleis\")",
                           "item": "item",
                           "children": [
                             {
@@ -10439,7 +10439,7 @@
                             {
                               "node": "if",
                               "id": "6wzjjy8l",
-                              "cond": "item.data.slug != \"index\"",
+                              "cond": "item.data.topic != \"index\"",
                               "then": [
                                 {
                                   "node": "element",
@@ -10842,7 +10842,7 @@
                         {
                           "node": "if",
                           "id": "0oypgjmz",
-                          "cond": "slug == \"index\"",
+                          "cond": "topic == \"index\"",
                           "then": [
                             {
                               "node": "element",
@@ -10858,7 +10858,7 @@
                                 {
                                   "node": "each",
                                   "id": "8ctihhbg",
-                                  "expr": "collections.cleis_manual",
+                                  "expr": "collections.apps | selectattr(\"data.layout\", \"equalto\", \"app--manual-cleis\")",
                                   "item": "item",
                                   "children": [
                                     {
@@ -11018,7 +11018,7 @@
                                     {
                                       "node": "each",
                                       "id": "jhpl3j3k",
-                                      "expr": "collections.cleis_manual | by_slugs(related)",
+                                      "expr": "collections.apps | by_slugs(related)",
                                       "item": "r",
                                       "children": [
                                         {
@@ -11068,7 +11068,7 @@
                             {
                               "node": "each",
                               "id": "vpac2n8e",
-                              "expr": "collections.cleis_manual | neighbor(page, \"previous\")",
+                              "expr": "collections.apps | selectattr(\"data.layout\", \"equalto\", \"app--manual-cleis\") | neighbor(page, \"previous\")",
                               "item": "prev",
                               "children": [
                                 {
@@ -11127,7 +11127,7 @@
                             {
                               "node": "each",
                               "id": "09gs6twq",
-                              "expr": "collections.cleis_manual | neighbor(page, \"next\")",
+                              "expr": "collections.apps | selectattr(\"data.layout\", \"equalto\", \"app--manual-cleis\") | neighbor(page, \"next\")",
                               "item": "next",
                               "children": [
                                 {
@@ -12691,50 +12691,8 @@
     {
       "id": "apps",
       "folder": "content/apps",
-      "path": "/{{ slug }}/",
+      "path": "/{{ app }}/{{ \"privacy/\" if layout == \"app--policy\" else (\"manual/\" ~ (\"\" if topic == \"index\" else topic ~ \"/\") if topic else \"\") }}",
       "layout": "app",
-      "sort": {
-        "field": "order",
-        "kind": "number"
-      }
-    },
-    {
-      "id": "privacy",
-      "folder": "content/privacy",
-      "path": "/{{ slug }}/privacy/",
-      "layout": "policy",
-      "sort": {
-        "field": "order",
-        "kind": "number"
-      }
-    },
-    {
-      "id": "revel_manual",
-      "folder": "content/revel-manual",
-      "path": "/revel/manual/{{ \"\" if slug == \"index\" else slug ~ \"/\" }}",
-      "layout": "manual-revel",
-      "props": {
-        "app_key": "revel",
-        "app_link": "/revel/",
-        "app_name": "Revel",
-        "home": "/revel/manual/"
-      },
-      "sort": {
-        "field": "order",
-        "kind": "number"
-      }
-    },
-    {
-      "id": "cleis_manual",
-      "folder": "content/cleis-manual",
-      "path": "/cleis/manual/{{ \"\" if slug == \"index\" else slug ~ \"/\" }}",
-      "layout": "manual-cleis",
-      "props": {
-        "app_key": "cleis",
-        "app_link": "/cleis/",
-        "app_name": "Cleis",
-        "home": "/cleis/manual/"
-      },
       "sort": {
         "field": "order",
         "kind": "number"
@@ -25934,24 +25892,18 @@
         "/media/brand/favicon-dark.svg": "Logo/MATV",
         "/media/brand/favicon-light.svg": "Logo/MATV",
         "/media/brand/icon-192.png": "Logo/MATV",
-        "/media/brand/monogram.svg": "Logo/MATV",
-        "/media/brand/portrait.jpg": "Logo/MATV",
         "/media/brand/share.png": "Logo/MATV",
         "/media/brand/touch-icon.png": "Logo/MATV",
         "/media/cartier-panther.webm": "CMS/Cartier Panther",
         "/media/cleis/cleis-banner.png": "APPS",
         "/media/cleis/cleis-calendar.png": "APPS",
         "/media/cleis/cleis-contacts.png": "Open sourced apps/Cleis",
-        "/media/cleis/cleis-health-change.png": "Open sourced apps/Cleis",
         "/media/cleis/cleis-health.png": "APPS",
         "/media/cleis/cleis-library.png": "APPS",
         "/media/cleis/cleis-projects.png": "APPS",
         "/media/cleis/cleis-quick-access.png": "APPS",
         "/media/cleis/cleis-settings.png": "APPS",
-        "/media/cleis/cleis-shortcuts.png": "Open sourced apps/Cleis",
-        "/media/cleis/cleis-space-members.png": "Open sourced apps/Cleis",
         "/media/cleis/cleis-sync.png": "APPS",
-        "/media/cleis/cleis-unlock-pin.png": "Open sourced apps/Cleis",
         "/media/cleis/cleis-vault.png": "Open sourced apps/Cleis",
         "/media/clients/caisse-d-epargne.svg": "Logo",
         "/media/clients/cartier.svg": "Logo",
@@ -25962,7 +25914,6 @@
         "/media/fonts/switzer/switzer-400.woff2": "Fonts",
         "/media/fonts/switzer/switzer-500.woff2": "Fonts",
         "/media/fonts/switzer/switzer-600.woff2": "Fonts",
-        "/media/icons/chevron.svg": "Logo",
         "/media/manual/cleis/en/banner.webp": "APPS",
         "/media/manual/cleis/en/calendar.webp": "APPS",
         "/media/manual/cleis/en/contacts.webp": "APPS",
@@ -25983,12 +25934,9 @@
         "/media/manual/cleis/fr/settings.webp": "APPS",
         "/media/manual/cleis/fr/sync.webp": "APPS",
         "/media/manual/cleis/fr/vault.webp": "APPS",
-        "/media/manual/revel/en/app-accounts.webp": "APPS",
         "/media/manual/revel/en/app-assistants.webp": "APPS",
-        "/media/manual/revel/en/app-editor.webp": "APPS",
         "/media/manual/revel/en/app-icon-libraries.webp": "APPS",
         "/media/manual/revel/en/app-shortcuts.webp": "APPS",
-        "/media/manual/revel/en/app-templates.webp": "APPS",
         "/media/manual/revel/en/app-translate.webp": "APPS",
         "/media/manual/revel/en/app-updates.webp": "APPS",
         "/media/manual/revel/en/cms-fields.webp": "APPS",
@@ -26007,13 +25955,10 @@
         "/media/manual/revel/en/insert.webp": "APPS",
         "/media/manual/revel/en/layers.webp": "APPS",
         "/media/manual/revel/en/media.webp": "APPS",
-        "/media/manual/revel/en/new-site.webp": "APPS",
         "/media/manual/revel/en/publish.webp": "APPS",
         "/media/manual/revel/en/screens.webp": "APPS",
         "/media/manual/revel/en/set-colors.webp": "APPS",
         "/media/manual/revel/en/set-fonts.webp": "APPS",
-        "/media/manual/revel/en/set-forms.webp": "APPS",
-        "/media/manual/revel/en/set-navigation.webp": "APPS",
         "/media/manual/revel/en/set-publish.webp": "APPS",
         "/media/manual/revel/en/set-seo.webp": "APPS",
         "/media/manual/revel/en/set-styles.webp": "APPS",
@@ -26027,12 +25972,9 @@
         "/media/manual/revel/en/view-locales.webp": "APPS",
         "/media/manual/revel/en/view-map.webp": "APPS",
         "/media/manual/revel/en/view-settings.webp": "APPS",
-        "/media/manual/revel/fr/app-accounts.webp": "APPS",
         "/media/manual/revel/fr/app-assistants.webp": "APPS",
-        "/media/manual/revel/fr/app-editor.webp": "APPS",
         "/media/manual/revel/fr/app-icon-libraries.webp": "APPS",
         "/media/manual/revel/fr/app-shortcuts.webp": "APPS",
-        "/media/manual/revel/fr/app-templates.webp": "APPS",
         "/media/manual/revel/fr/app-translate.webp": "APPS",
         "/media/manual/revel/fr/app-updates.webp": "APPS",
         "/media/manual/revel/fr/cms-fields.webp": "APPS",
@@ -26051,13 +25993,10 @@
         "/media/manual/revel/fr/insert.webp": "APPS",
         "/media/manual/revel/fr/layers.webp": "APPS",
         "/media/manual/revel/fr/media.webp": "APPS",
-        "/media/manual/revel/fr/new-site.webp": "APPS",
         "/media/manual/revel/fr/publish.webp": "APPS",
         "/media/manual/revel/fr/screens.webp": "APPS",
         "/media/manual/revel/fr/set-colors.webp": "APPS",
         "/media/manual/revel/fr/set-fonts.webp": "APPS",
-        "/media/manual/revel/fr/set-forms.webp": "APPS",
-        "/media/manual/revel/fr/set-navigation.webp": "APPS",
         "/media/manual/revel/fr/set-publish.webp": "APPS",
         "/media/manual/revel/fr/set-seo.webp": "APPS",
         "/media/manual/revel/fr/set-styles.webp": "APPS",
@@ -26191,7 +26130,9 @@
         "/media/tools/unreal-engine.svg": "Soft & Ranks",
         "/media/tools/webflow.svg": "Soft & Ranks",
         "/media/tools/wordpress.svg": "Soft & Ranks",
-        "/media/tools/zbrush.svg": "Soft & Ranks"
+        "/media/tools/zbrush.svg": "Soft & Ranks",
+        "/media/manual/revel/en/pages.webp": "APPS",
+        "/media/manual/revel/fr/pages.webp": "APPS"
       }
     },
     "components": {
@@ -26209,6 +26150,9 @@
         "tool": "Profile",
         "toolset": "Profile"
       }
-    }
+    },
+    "native": [
+      "/media/background.png"
+    ]
   }
 }

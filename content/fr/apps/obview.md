@@ -1,4 +1,6 @@
 ---
+layout: "app"
+app: "obview"
 name: "Obview 3D"
 slug: "obview"
 title: "Obview 3D — Une visionneuse 3D rapide et un convertisseur de fichiers CAO pour l'animation"

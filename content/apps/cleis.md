@@ -1,4 +1,6 @@
 ---
+layout: "app"
+app: "cleis"
 name: "Cleis"
 slug: "cleis"
 order: 1
@@ -26,19 +28,19 @@ facts:
 features:
   - image: "/media/cleis/cleis-vault.png"
     title: "Vault"
-    text: "Passwords, two-factor codes and subscriptions with their renewal dates, your own columns and formulas, folders, favourites and a history of every change."
+    text: "Passwords, 2FA codes, subscriptions and their renewal dates, with your own columns and formulas. Folders, favourites, a yearly or monthly total of what you pay, and a history of every change."
     wide: false
   - image: "/media/cleis/cleis-quick-access.png"
     title: "Autofill everywhere"
-    text: "A shortcut fills the app or the website in front of you: Cleis finds the matching account, types or pastes it, and can empty the clipboard right after."
+    text: "A shortcut fills the app or the website in front: Cleis finds the matching account (several per app if you have them), types or pastes it, and can empty the clipboard right after the paste."
     wide: false
   - image: "/media/cleis/cleis-calendar.png"
     title: "Calendar and tasks"
-    text: "Day, week, month and team views, tasks with durations, Outlook, Microsoft 365 and Google calendars beside yours, and a private link to publish your own."
+    text: "Day, week, month and team views, tasks with durations, your Outlook, Microsoft 365 and Google calendars beside yours, subscriptions to .ics links, and a private link to publish your own."
     wide: false
   - image: "/media/cleis/cleis-library.png"
     title: "Library"
-    text: "Pages with rich blocks: columns, equations, bookmarks, synced blocks, files and media. Every change is merged between your computers, never overwritten."
+    text: "Pages with rich blocks: tables with views and relations, columns, equations, bookmarks, synced blocks, files and media. Every change is merged between your computers, never overwritten."
     wide: false
   - image: "/media/cleis/cleis-projects.png"
     title: "Tables and views"
@@ -50,7 +52,7 @@ features:
     wide: false
   - image: "/media/cleis/cleis-health.png"
     title: "Health"
-    text: "Weak, reused and old passwords and accounts without two-factor codes, vault by vault, in one place."
+    text: "Leaked, reused, weak and old passwords in one list, a shared password on one line. Leaks are checked with Have I Been Pwned: only the start of a fingerprint leaves your computer."
     wide: false
   - image: "/media/cleis/cleis-sync.png"
     title: "Sync and backups"

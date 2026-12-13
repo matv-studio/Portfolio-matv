@@ -1,4 +1,6 @@
 ---
+layout: "app"
+app: "obview"
 name: "Obview 3D"
 slug: "obview"
 order: 3

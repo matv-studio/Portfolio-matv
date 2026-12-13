@@ -1,4 +1,6 @@
 ---
+layout: "app"
+app: "cleis"
 name: "Cleis"
 slug: "cleis"
 title: "Cleis — Mots de passe, contacts, agenda et pages, chiffrés de bout en bout"
@@ -20,19 +22,19 @@ facts:
 features:
   - image: "/media/cleis/cleis-vault.png"
     title: "Coffre"
-    text: "Mots de passe, codes à deux facteurs et abonnements avec leurs dates de renouvellement, vos propres colonnes et formules, dossiers, favoris et historique de chaque modification."
+    text: "Mots de passe, codes 2FA, abonnements et leurs dates de renouvellement, avec vos propres colonnes et formules. Dossiers, favoris, total annuel ou mensuel de ce que vous payez, et historique de chaque modification."
     wide: false
   - image: "/media/cleis/cleis-quick-access.png"
     title: "Saisie automatique partout"
-    text: "Un raccourci remplit l'application ou le site au premier plan : Cleis trouve le compte correspondant, le tape ou le colle, et peut vider le presse-papiers juste après."
+    text: "Un raccourci remplit l'application ou le site au premier plan : Cleis trouve le compte correspondant (plusieurs par application si vous en avez), le tape ou le colle, et peut vider le presse-papiers juste après le collage."
     wide: false
   - image: "/media/cleis/cleis-calendar.png"
     title: "Agenda et tâches"
-    text: "Vues jour, semaine, mois et équipe, tâches avec durée, agendas Outlook, Microsoft 365 et Google à côté du vôtre, et un lien privé pour publier le vôtre."
+    text: "Vues jour, semaine, mois et équipe, tâches avec durée, vos agendas Outlook, Microsoft 365 et Google à côté du vôtre, abonnements à des liens .ics, et un lien privé pour publier le vôtre."
     wide: false
   - image: "/media/cleis/cleis-library.png"
     title: "Bibliothèque"
-    text: "Des pages en blocs riches : colonnes, équations, signets, blocs synchronisés, fichiers et médias. Chaque modification est fusionnée entre vos ordinateurs, jamais écrasée."
+    text: "Des pages en blocs riches : tables avec vues et relations, colonnes, équations, signets, blocs synchronisés, fichiers et médias. Chaque modification est fusionnée entre vos ordinateurs, jamais écrasée."
     wide: false
   - image: "/media/cleis/cleis-projects.png"
     title: "Tables et vues"
@@ -44,7 +46,7 @@ features:
     wide: false
   - image: "/media/cleis/cleis-health.png"
     title: "Santé"
-    text: "Mots de passe faibles, réutilisés ou anciens et comptes sans double authentification, coffre par coffre, au même endroit."
+    text: "Mots de passe fuités, réutilisés, faibles et anciens dans une seule liste, un mot de passe partagé sur une ligne. Les fuites sont vérifiées avec Have I Been Pwned : seul le début d'une empreinte quitte votre ordinateur."
     wide: false
   - image: "/media/cleis/cleis-sync.png"
     title: "Synchronisation et sauvegardes"
