@@ -51,6 +51,35 @@ features:
     title: "Pick up where you left off"
     text: "Recent files as thumbnails on the home page, with search and pinning; hovering a tab previews its model."
     wide: false
+languages:
+  - name: "Rust"
+    color: "#fb3f32"
+    share: 92.8
+    percent: "92.8%"
+  - name: "GLSL"
+    color: "#5686a5"
+    share: 3
+    percent: "3%"
+  - name: "C++"
+    color: "#f34b7d"
+    share: 2
+    percent: "2%"
+  - name: "Shell"
+    color: "#89e051"
+    share: 1.4
+    percent: "1.4%"
+  - name: "Inno Setup"
+    color: "#264b99"
+    share: 0.5
+    percent: "0.5%"
+  - name: "Python"
+    color: "#3572a5"
+    share: 0.2
+    percent: "0.2%"
+  - name: "PowerShell"
+    color: "#012456"
+    share: 0.1
+    percent: "0.1%"
 ---
 <p>Open STEP, IGES, glTF, FBX, OBJ and STL, look at them properly, export clean meshes for your 3D software. Obview has no account, measures nothing and only reads your files, never modifies them.</p>
 <h3>Fast, really</h3>

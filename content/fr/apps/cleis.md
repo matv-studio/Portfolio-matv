@@ -56,6 +56,35 @@ features:
     title: "Sécurité"
     text: "Chiffrement de bout en bout par défaut, uniquement de la cryptographie Rust auditée, et Cleis ouvert par votre mot de passe, un code PIN, Windows Hello ou Touch ID, avec un code d'authentification facultatif et une clé de secours hors ligne."
     wide: true
+languages:
+  - name: "Rust"
+    color: "#fb3f32"
+    share: 93.2
+    percent: "93,2 %"
+  - name: "JavaScript"
+    color: "#f1e05a"
+    share: 3.5
+    percent: "3,5 %"
+  - name: "Python"
+    color: "#3572a5"
+    share: 2.1
+    percent: "2,1 %"
+  - name: "Shell"
+    color: "#89e051"
+    share: 0.5
+    percent: "0,5 %"
+  - name: "CSS"
+    color: "#663399"
+    share: 0.4
+    percent: "0,4 %"
+  - name: "PowerShell"
+    color: "#012456"
+    share: 0.2
+    percent: "0,2 %"
+  - name: "Autres"
+    color: "#ededed"
+    share: 0.1
+    percent: "0,1 %"
 ---
 <p>Cleis garde vos mots de passe, vos contacts, votre agenda et vos notes dans un coffre chiffré sur votre ordinateur. Tout est scellé sur l'appareil avant d'en sortir : les lieux où le coffre se synchronise et le serveur de votre équipe ne voient que des fichiers chiffrés. Une application native, écrite en Rust et dessinée par la carte graphique.</p>
 <h3>Sur tous vos ordinateurs</h3>

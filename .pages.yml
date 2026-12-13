@@ -121,6 +121,16 @@ content:
     fields:
     - {name: label, label: Label, type: string}
     - {name: value, label: Value, type: string}
+  - name: languages
+    label: Languages
+    type: object
+    list: true
+    description: As on GitHub (repository › Languages). The first one is shown as the main language.
+    fields:
+    - {name: name, label: Language, type: string}
+    - {name: color, label: Color, type: string, pattern: '^#[0-9a-fA-F]{6}$'}
+    - {name: share, label: Share (number), type: number}
+    - {name: percent, label: Share (text), type: string}
   - name: features
     label: Features
     type: object

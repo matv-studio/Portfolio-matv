@@ -6525,6 +6525,240 @@
                                   }
                                 }
                               ]
+                            },
+                            {
+                              "node": "if",
+                              "id": "ai42ebvo",
+                              "cond": "languages",
+                              "then": [
+                                {
+                                  "node": "element",
+                                  "id": "s8wd4wj3",
+                                  "tag": "div",
+                                  "attrs": [
+                                    {
+                                      "name": "class",
+                                      "value": "fact-2 code-row-1"
+                                    },
+                                    {
+                                      "name": "tabindex",
+                                      "value": "0"
+                                    },
+                                    {
+                                      "name": "aria-describedby",
+                                      "value": "code-langs"
+                                    },
+                                    {
+                                      "name": "data-revel-on",
+                                      "value": "hover overlay:next:fade:-:none #code-langs"
+                                    }
+                                  ],
+                                  "children": [
+                                    {
+                                      "node": "each",
+                                      "id": "zv8e9edx",
+                                      "expr": "languages",
+                                      "item": "l",
+                                      "children": [
+                                        {
+                                          "node": "if",
+                                          "id": "ezkeglrd",
+                                          "cond": "loop.first",
+                                          "then": [
+                                            {
+                                              "node": "element",
+                                              "id": "w5htjfhx",
+                                              "tag": "span",
+                                              "attrs": [
+                                                {
+                                                  "name": "class",
+                                                  "value": "code-main-1"
+                                                }
+                                              ],
+                                              "children": [
+                                                {
+                                                  "node": "element",
+                                                  "id": "ucw4awqi",
+                                                  "tag": "span",
+                                                  "attrs": [
+                                                    {
+                                                      "name": "class",
+                                                      "value": "code-dot-1"
+                                                    },
+                                                    {
+                                                      "name": "style",
+                                                      "value": "background-color: {{ l.color }}"
+                                                    },
+                                                    {
+                                                      "name": "aria-hidden",
+                                                      "value": "true"
+                                                    }
+                                                  ],
+                                                  "children": []
+                                                },
+                                                {
+                                                  "node": "element",
+                                                  "id": "4zholyqg",
+                                                  "tag": "span",
+                                                  "attrs": [
+                                                    {
+                                                      "name": "class",
+                                                      "value": "code-name-1"
+                                                    }
+                                                  ],
+                                                  "children": [
+                                                    {
+                                                      "node": "out",
+                                                      "expr": "l.name"
+                                                    }
+                                                  ]
+                                                }
+                                              ]
+                                            }
+                                          ]
+                                        }
+                                      ]
+                                    },
+                                    {
+                                      "node": "element",
+                                      "id": "fdlvv1y7",
+                                      "tag": "span",
+                                      "attrs": [
+                                        {
+                                          "name": "class",
+                                          "value": "code-bar-1"
+                                        },
+                                        {
+                                          "name": "aria-hidden",
+                                          "value": "true"
+                                        }
+                                      ],
+                                      "children": [
+                                        {
+                                          "node": "each",
+                                          "id": "s6p3euix",
+                                          "expr": "languages",
+                                          "item": "l",
+                                          "children": [
+                                            {
+                                              "node": "element",
+                                              "id": "xhtvheon",
+                                              "tag": "span",
+                                              "attrs": [
+                                                {
+                                                  "name": "class",
+                                                  "value": "code-seg-1"
+                                                },
+                                                {
+                                                  "name": "style",
+                                                  "value": "flex-grow: {{ l.share }}; background-color: {{ l.color }}"
+                                                }
+                                              ],
+                                              "children": []
+                                            }
+                                          ]
+                                        }
+                                      ]
+                                    }
+                                  ]
+                                },
+                                {
+                                  "node": "element",
+                                  "id": "1fkjrlpi",
+                                  "tag": "div",
+                                  "attrs": [
+                                    {
+                                      "name": "class",
+                                      "value": "code-pop-1"
+                                    },
+                                    {
+                                      "name": "id",
+                                      "value": "code-langs"
+                                    },
+                                    {
+                                      "name": "role",
+                                      "value": "tooltip"
+                                    }
+                                  ],
+                                  "children": [
+                                    {
+                                      "node": "each",
+                                      "id": "mjhgytm2",
+                                      "expr": "languages",
+                                      "item": "l",
+                                      "children": [
+                                        {
+                                          "node": "element",
+                                          "id": "xybw05y9",
+                                          "tag": "div",
+                                          "attrs": [
+                                            {
+                                              "name": "class",
+                                              "value": "code-item-1"
+                                            }
+                                          ],
+                                          "children": [
+                                            {
+                                              "node": "element",
+                                              "id": "7j29nm9r",
+                                              "tag": "span",
+                                              "attrs": [
+                                                {
+                                                  "name": "class",
+                                                  "value": "code-dot-1"
+                                                },
+                                                {
+                                                  "name": "style",
+                                                  "value": "background-color: {{ l.color }}"
+                                                },
+                                                {
+                                                  "name": "aria-hidden",
+                                                  "value": "true"
+                                                }
+                                              ],
+                                              "children": []
+                                            },
+                                            {
+                                              "node": "element",
+                                              "id": "pcjr9whv",
+                                              "tag": "span",
+                                              "attrs": [
+                                                {
+                                                  "name": "class",
+                                                  "value": "code-item-name-1"
+                                                }
+                                              ],
+                                              "children": [
+                                                {
+                                                  "node": "out",
+                                                  "expr": "l.name"
+                                                }
+                                              ]
+                                            },
+                                            {
+                                              "node": "element",
+                                              "id": "zrz35koq",
+                                              "tag": "span",
+                                              "attrs": [
+                                                {
+                                                  "name": "class",
+                                                  "value": "code-item-share-1"
+                                                }
+                                              ],
+                                              "children": [
+                                                {
+                                                  "node": "out",
+                                                  "expr": "l.percent"
+                                                }
+                                              ]
+                                            }
+                                          ]
+                                        }
+                                      ]
+                                    }
+                                  ]
+                                }
+                              ]
                             }
                           ]
                         }
@@ -20084,6 +20318,229 @@
           {
             "prop": "min-width",
             "value": "0"
+          }
+        ]
+      },
+      {
+        "item": "rule",
+        "id": "f1krcypo",
+        "selector": ".code-row-1",
+        "decls": [
+          {
+            "prop": "cursor",
+            "value": "default"
+          },
+          {
+            "prop": "outline-offset",
+            "value": "4px"
+          },
+          {
+            "prop": "border-radius",
+            "value": "4px"
+          }
+        ]
+      },
+      {
+        "item": "rule",
+        "id": "0adiizhv",
+        "selector": ".code-main-1",
+        "decls": [
+          {
+            "prop": "flex",
+            "value": "none"
+          },
+          {
+            "prop": "display",
+            "value": "flex"
+          },
+          {
+            "prop": "align-items",
+            "value": "center"
+          },
+          {
+            "prop": "gap",
+            "value": "8px"
+          }
+        ]
+      },
+      {
+        "item": "rule",
+        "id": "cgaa963w",
+        "selector": ".code-dot-1",
+        "decls": [
+          {
+            "prop": "flex",
+            "value": "none"
+          },
+          {
+            "prop": "width",
+            "value": "8px"
+          },
+          {
+            "prop": "height",
+            "value": "8px"
+          },
+          {
+            "prop": "border-radius",
+            "value": "50%"
+          },
+          {
+            "prop": "box-shadow",
+            "value": "inset 0 0 0 1px rgba(128, 128, 128, 0.35)"
+          }
+        ]
+      },
+      {
+        "item": "rule",
+        "id": "dzp5rmxz",
+        "selector": ".code-bar-1",
+        "decls": [
+          {
+            "prop": "flex",
+            "value": "1"
+          },
+          {
+            "prop": "min-width",
+            "value": "0"
+          },
+          {
+            "prop": "display",
+            "value": "flex"
+          },
+          {
+            "prop": "gap",
+            "value": "2px"
+          },
+          {
+            "prop": "height",
+            "value": "6px"
+          },
+          {
+            "prop": "margin-left",
+            "value": "8px"
+          },
+          {
+            "prop": "border-radius",
+            "value": "999px"
+          },
+          {
+            "prop": "overflow",
+            "value": "hidden"
+          }
+        ]
+      },
+      {
+        "item": "rule",
+        "id": "xzm60ml6",
+        "selector": ".code-seg-1",
+        "decls": [
+          {
+            "prop": "width",
+            "value": "0"
+          },
+          {
+            "prop": "min-width",
+            "value": "2px"
+          }
+        ]
+      },
+      {
+        "item": "rule",
+        "id": "mo3enxfo",
+        "selector": ".code-pop-1",
+        "decls": [
+          {
+            "prop": "display",
+            "value": "flex"
+          },
+          {
+            "prop": "flex-direction",
+            "value": "column"
+          },
+          {
+            "prop": "gap",
+            "value": "6px"
+          },
+          {
+            "prop": "min-width",
+            "value": "200px"
+          },
+          {
+            "prop": "padding",
+            "value": "12px 14px"
+          },
+          {
+            "prop": "border",
+            "value": "1px solid var(--line)"
+          },
+          {
+            "prop": "border-radius",
+            "value": "12px"
+          },
+          {
+            "prop": "background-color",
+            "value": "var(--background)"
+          },
+          {
+            "prop": "color",
+            "value": "var(--text)"
+          },
+          {
+            "prop": "font-size",
+            "value": "var(--text-14)"
+          },
+          {
+            "prop": "line-height",
+            "value": "1.3"
+          },
+          {
+            "prop": "letter-spacing",
+            "value": "-0.02em"
+          },
+          {
+            "prop": "box-shadow",
+            "value": "0 12px 32px rgba(0, 0, 0, 0.18)"
+          }
+        ]
+      },
+      {
+        "item": "rule",
+        "id": "5xvmgi48",
+        "selector": ".code-item-1",
+        "decls": [
+          {
+            "prop": "display",
+            "value": "flex"
+          },
+          {
+            "prop": "align-items",
+            "value": "center"
+          },
+          {
+            "prop": "gap",
+            "value": "8px"
+          }
+        ]
+      },
+      {
+        "item": "rule",
+        "id": "lrb99asl",
+        "selector": ".code-item-name-1",
+        "decls": [
+          {
+            "prop": "flex",
+            "value": "1"
+          }
+        ]
+      },
+      {
+        "item": "rule",
+        "id": "m16sm1ba",
+        "selector": ".code-item-share-1",
+        "decls": [
+          {
+            "prop": "color",
+            "value": "var(--muted)"
           }
         ]
       },

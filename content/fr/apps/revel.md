@@ -54,6 +54,31 @@ features:
     title: "Clair et sombre"
     text: "Chaque couleur suit le thème, et les visiteurs basculent d'un geste."
     wide: false
+languages:
+  - name: "Rust"
+    color: "#fb3f32"
+    share: 59
+    percent: "59 %"
+  - name: "Fluent"
+    color: "#ffcc33"
+    share: 25.8
+    percent: "25,8 %"
+  - name: "JavaScript"
+    color: "#f1e05a"
+    share: 10.5
+    percent: "10,5 %"
+  - name: "CSS"
+    color: "#663399"
+    share: 3.4
+    percent: "3,4 %"
+  - name: "Nunjucks"
+    color: "#3d8137"
+    share: 1.2
+    percent: "1,2 %"
+  - name: "Python"
+    color: "#3572a5"
+    share: 0.1
+    percent: "0,1 %"
 ---
 <p>Revel modifie un site sur la page elle-même : calques, styles, points de rupture, composants et CMS, comme Webflow, Framer ou Figma. Tout tourne sur votre ordinateur, et le site est fait de fichiers standard qui fonctionnent sans Revel.</p>
 <h3>Animation sans code</h3>

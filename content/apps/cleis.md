@@ -62,6 +62,35 @@ features:
     title: "Security"
     text: "End-to-end encryption by default, audited Rust cryptography only, and Cleis opened with your password, a PIN, Windows Hello or Touch ID, with an optional authenticator code and an offline recovery key."
     wide: true
+languages:
+  - name: "Rust"
+    color: "#fb3f32"
+    share: 93.2
+    percent: "93.2%"
+  - name: "JavaScript"
+    color: "#f1e05a"
+    share: 3.5
+    percent: "3.5%"
+  - name: "Python"
+    color: "#3572a5"
+    share: 2.1
+    percent: "2.1%"
+  - name: "Shell"
+    color: "#89e051"
+    share: 0.5
+    percent: "0.5%"
+  - name: "CSS"
+    color: "#663399"
+    share: 0.4
+    percent: "0.4%"
+  - name: "PowerShell"
+    color: "#012456"
+    share: 0.2
+    percent: "0.2%"
+  - name: "Other"
+    color: "#ededed"
+    share: 0.1
+    percent: "0.1%"
 ---
 <p>Cleis keeps your passwords, contacts, calendar and notes in one encrypted vault on your computer. Everything is sealed on the device before it leaves it: the places where your vault is synced and your team's server only ever see encrypted files. A native app, written in Rust and drawn by the GPU.</p>
 <h3>On all your computers</h3>

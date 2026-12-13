@@ -60,6 +60,31 @@ features:
     title: "Light and dark"
     text: "Every color follows the theme, and visitors switch with one tap."
     wide: false
+languages:
+  - name: "Rust"
+    color: "#fb3f32"
+    share: 59
+    percent: "59%"
+  - name: "Fluent"
+    color: "#ffcc33"
+    share: 25.8
+    percent: "25.8%"
+  - name: "JavaScript"
+    color: "#f1e05a"
+    share: 10.5
+    percent: "10.5%"
+  - name: "CSS"
+    color: "#663399"
+    share: 3.4
+    percent: "3.4%"
+  - name: "Nunjucks"
+    color: "#3d8137"
+    share: 1.2
+    percent: "1.2%"
+  - name: "Python"
+    color: "#3572a5"
+    share: 0.1
+    percent: "0.1%"
 ---
 <p>Revel edits a website on the page itself: layers, styles, breakpoints, components and a CMS, the way Webflow, Framer or Figma work. Everything runs on your computer, and the site is standard files that keep working without Revel.</p>
 <h3>Motion without code</h3>
