@@ -838,7 +838,7 @@ body.lang-ready:not(.lang-seen) .lang-dock { opacity: 1; visibility: visible; po
 .lang-dock.lang-dock--always { opacity: 1; visibility: visible; pointer-events: auto; transform: none; transition: none; }
 .lang-dock-wrap { position: sticky; top: 0; z-index: 6; height: 0; }
 .lang-dock-wrap .lang-dock { position: absolute; top: 20px; left: 20px; }
-.text-span { font-size: 0.5px; }
+.text-span { font-size: 1px; }
 @media (max-width: 809px) {
   .lang-dock-wrap .lang-dock { position: fixed; top: 15px; left: 20px; }
 }
