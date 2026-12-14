@@ -6541,21 +6541,41 @@
                                     {
                                       "name": "class",
                                       "value": "fact-2 code-row-1"
-                                    },
-                                    {
-                                      "name": "tabindex",
-                                      "value": "0"
-                                    },
-                                    {
-                                      "name": "aria-describedby",
-                                      "value": "code-langs"
-                                    },
-                                    {
-                                      "name": "data-revel-on",
-                                      "value": "hover overlay:next:fade:-:none #code-langs"
                                     }
                                   ],
                                   "children": [
+                                    {
+                                      "node": "element",
+                                      "id": "dm7foo2h",
+                                      "tag": "p",
+                                      "attrs": [
+                                        {
+                                          "name": "class",
+                                          "value": "experience-meta-5"
+                                        }
+                                      ],
+                                      "children": [
+                                        {
+                                          "node": "text",
+                                          "text": "Code"
+                                        }
+                                      ]
+                                    },
+                                    {
+                                      "node": "element",
+                                      "id": "njve7ro2",
+                                      "tag": "span",
+                                      "attrs": [
+                                        {
+                                          "name": "class",
+                                          "value": "separator-7"
+                                        },
+                                        {
+                                          "name": "aria-hidden",
+                                          "value": "true"
+                                        }
+                                      ]
+                                    },
                                     {
                                       "node": "each",
                                       "id": "zv8e9edx",
@@ -6630,8 +6650,12 @@
                                           "value": "code-bar-1"
                                         },
                                         {
-                                          "name": "aria-hidden",
-                                          "value": "true"
+                                          "name": "aria-label",
+                                          "value": "{{ languages | map(attribute='name') | join(', ') }}"
+                                        },
+                                        {
+                                          "name": "role",
+                                          "value": "img"
                                         }
                                       ],
                                       "children": [
@@ -6653,101 +6677,93 @@
                                                 {
                                                   "name": "style",
                                                   "value": "flex-grow: {{ l.share }}; background-color: {{ l.color }}"
-                                                }
-                                              ]
-                                            }
-                                          ]
-                                        }
-                                      ]
-                                    }
-                                  ]
-                                },
-                                {
-                                  "node": "element",
-                                  "id": "1fkjrlpi",
-                                  "tag": "div",
-                                  "attrs": [
-                                    {
-                                      "name": "class",
-                                      "value": "code-pop-1"
-                                    },
-                                    {
-                                      "name": "id",
-                                      "value": "code-langs"
-                                    },
-                                    {
-                                      "name": "role",
-                                      "value": "tooltip"
-                                    }
-                                  ],
-                                  "children": [
-                                    {
-                                      "node": "each",
-                                      "id": "mjhgytm2",
-                                      "expr": "languages",
-                                      "item": "l",
-                                      "children": [
-                                        {
-                                          "node": "element",
-                                          "id": "xybw05y9",
-                                          "tag": "div",
-                                          "attrs": [
-                                            {
-                                              "name": "class",
-                                              "value": "code-item-1"
-                                            }
-                                          ],
-                                          "children": [
-                                            {
-                                              "node": "element",
-                                              "id": "7j29nm9r",
-                                              "tag": "span",
-                                              "attrs": [
-                                                {
-                                                  "name": "class",
-                                                  "value": "code-dot-1"
                                                 },
                                                 {
-                                                  "name": "style",
-                                                  "value": "background-color: {{ l.color }}"
-                                                },
-                                                {
-                                                  "name": "aria-hidden",
-                                                  "value": "true"
+                                                  "name": "data-revel-on",
+                                                  "value": "hover overlay:next:fade:-:none next"
                                                 }
                                               ]
                                             },
                                             {
                                               "node": "element",
-                                              "id": "pcjr9whv",
+                                              "id": "r50hd2y9",
                                               "tag": "span",
                                               "attrs": [
                                                 {
                                                   "name": "class",
-                                                  "value": "code-item-name-1"
+                                                  "value": "code-tip-1"
+                                                },
+                                                {
+                                                  "name": "role",
+                                                  "value": "tooltip"
                                                 }
                                               ],
                                               "children": [
                                                 {
-                                                  "node": "out",
-                                                  "expr": "l.name"
-                                                }
-                                              ]
-                                            },
-                                            {
-                                              "node": "element",
-                                              "id": "zrz35koq",
-                                              "tag": "span",
-                                              "attrs": [
-                                                {
-                                                  "name": "class",
-                                                  "value": "code-item-share-1"
-                                                }
-                                              ],
-                                              "children": [
-                                                {
-                                                  "node": "out",
-                                                  "expr": "l.percent"
+                                                  "node": "element",
+                                                  "id": "f8kg0p7c",
+                                                  "tag": "span",
+                                                  "attrs": [
+                                                    {
+                                                      "name": "class",
+                                                      "value": "code-tip-in-1"
+                                                    }
+                                                  ],
+                                                  "children": [
+                                                    {
+                                                      "node": "element",
+                                                      "id": "d5kfi7nx",
+                                                      "tag": "span",
+                                                      "attrs": [
+                                                        {
+                                                          "name": "class",
+                                                          "value": "code-dot-1"
+                                                        },
+                                                        {
+                                                          "name": "style",
+                                                          "value": "background-color: {{ l.color }}"
+                                                        },
+                                                        {
+                                                          "name": "aria-hidden",
+                                                          "value": "true"
+                                                        }
+                                                      ]
+                                                    },
+                                                    {
+                                                      "node": "element",
+                                                      "id": "mvjd4mml",
+                                                      "tag": "span",
+                                                      "attrs": [
+                                                        {
+                                                          "name": "class",
+                                                          "value": "code-item-name-1"
+                                                        }
+                                                      ],
+                                                      "children": [
+                                                        {
+                                                          "node": "out",
+                                                          "expr": "l.name"
+                                                        }
+                                                      ]
+                                                    },
+                                                    {
+                                                      "node": "element",
+                                                      "id": "shwg4ig4",
+                                                      "tag": "span",
+                                                      "attrs": [
+                                                        {
+                                                          "name": "class",
+                                                          "value": "code-item-share-1"
+                                                        }
+                                                      ],
+                                                      "children": [
+                                                        {
+                                                          "node": "out",
+                                                          "expr": "l.percent"
+                                                        }
+                                                      ]
+                                                    }
+                                                  ]
                                                 }
                                               ]
                                             }
@@ -20328,14 +20344,6 @@
           {
             "prop": "cursor",
             "value": "default"
-          },
-          {
-            "prop": "outline-offset",
-            "value": "4px"
-          },
-          {
-            "prop": "border-radius",
-            "value": "4px"
           }
         ]
       },
@@ -26336,6 +26344,79 @@
           {
             "prop": "font-size",
             "value": "1px"
+          }
+        ]
+      },
+      {
+        "item": "rule",
+        "id": "j7vjem11",
+        "selector": ".code-tip-1",
+        "decls": [
+          {
+            "prop": "background-color",
+            "value": "var(--background)"
+          },
+          {
+            "prop": "border",
+            "value": "1px solid var(--line)"
+          },
+          {
+            "prop": "border-radius",
+            "value": "8px"
+          },
+          {
+            "prop": "color",
+            "value": "var(--text)"
+          },
+          {
+            "prop": "font-size",
+            "value": "14px"
+          },
+          {
+            "prop": "line-height",
+            "value": "1.4"
+          },
+          {
+            "prop": "margin",
+            "value": "0"
+          },
+          {
+            "prop": "padding",
+            "value": "6px 10px"
+          },
+          {
+            "prop": "white-space",
+            "value": "nowrap"
+          }
+        ]
+      },
+      {
+        "item": "rule",
+        "id": "qd5zozfb",
+        "selector": ".code-tip-in-1",
+        "decls": [
+          {
+            "prop": "align-items",
+            "value": "center"
+          },
+          {
+            "prop": "display",
+            "value": "flex"
+          },
+          {
+            "prop": "gap",
+            "value": "8px"
+          }
+        ]
+      },
+      {
+        "item": "rule",
+        "id": "nuxm31yd",
+        "selector": ".code-seg-1:hover",
+        "decls": [
+          {
+            "prop": "filter",
+            "value": "brightness(1.3)"
           }
         ]
       },
