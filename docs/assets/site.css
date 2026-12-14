@@ -497,7 +497,7 @@ img { display: block; max-width: 100%; }
 .experience-meta-5 { color: var(--muted); }
 .separator-7 { flex: none; width: 4px; height: 4px; border-radius: 50%; background-color: var(--line); }
 .fact-value-2 { flex: 1; min-width: 0; }
-.code-row-1 { cursor: default; outline-offset: 4px; border-radius: 4px; }
+.code-row-1 { cursor: default; }
 .code-main-1 { flex: none; display: flex; align-items: center; gap: 8px; }
 .code-dot-1 { flex: none; width: 8px; height: 8px; border-radius: 50%; box-shadow: inset 0 0 0 1px rgba(128, 128, 128, 0.35); }
 .code-bar-1 { flex: 1; min-width: 0; display: flex; gap: 2px; height: 6px; margin-left: 8px; border-radius: 999px; overflow: hidden; }
@@ -839,6 +839,9 @@ body.lang-ready:not(.lang-seen) .lang-dock { opacity: 1; visibility: visible; po
 .lang-dock-wrap { position: sticky; top: 0; z-index: 6; height: 0; }
 .lang-dock-wrap .lang-dock { position: absolute; top: 20px; left: 20px; }
 .text-span { font-size: 1px; }
+.code-tip-1 { background-color: var(--background); border: 1px solid var(--line); border-radius: 8px; color: var(--text); font-size: 14px; line-height: 1.4; margin: 0; padding: 6px 10px; white-space: nowrap; }
+.code-tip-in-1 { align-items: center; display: flex; gap: 8px; }
+.code-seg-1:hover { filter: brightness(1.3); }
 @media (max-width: 809px) {
   .lang-dock-wrap .lang-dock { position: fixed; top: 15px; left: 20px; }
 }
