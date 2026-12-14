@@ -170,10 +170,12 @@
         "Light or dark theme": "Thème clair ou sombre",
         "Lighting": "Éclairage",
         "Logo design": "Création de logo",
+        "MATV — Portfolio": "MATV — Portfolio",
         "Made for animation": "Fait pour l'animation",
         "Made to be handled": "Fait pour être manipulé",
         "Magnific Spaces node space creator": "Création d'espaces de travail en nœuds",
         "Manual": "Manuel",
+        "Matthis Verniory, digital artist: creative solutions to your technical problems.": "Matthis Verniory, artiste digital: solutions crétives à vos problèmes techniques.",
         "Measure": "Mesure",
         "Modeling - Texturing - Rigging": "Modélisation - Texturation - Rigging",
         "Modeling — Shading — Fx — Render": "Modélisation — Shading — FX — Rendu",
@@ -6593,8 +6595,7 @@
                                                       "name": "aria-hidden",
                                                       "value": "true"
                                                     }
-                                                  ],
-                                                  "children": []
+                                                  ]
                                                 },
                                                 {
                                                   "node": "element",
@@ -6653,8 +6654,7 @@
                                                   "name": "style",
                                                   "value": "flex-grow: {{ l.share }}; background-color: {{ l.color }}"
                                                 }
-                                              ],
-                                              "children": []
+                                              ]
                                             }
                                           ]
                                         }
@@ -6715,8 +6715,7 @@
                                                   "name": "aria-hidden",
                                                   "value": "true"
                                                 }
-                                              ],
-                                              "children": []
+                                              ]
                                             },
                                             {
                                               "node": "element",
@@ -26336,7 +26335,7 @@
         "decls": [
           {
             "prop": "font-size",
-            "value": "0.5px"
+            "value": "1px"
           }
         ]
       },
