@@ -1,7 +1,6 @@
 # Portfolio MATV
 
-Site portfolio de MATV, recréé dans [Revel](https://github.com/matv-studio/Revel) d'après
-https://matv.framer.website : à ouvrir dans Revel (« Ouvrir un site » sur ce dossier), où tout se modifie
+Site portfolio de MATV, recréé dans [Revel](https://github.com/matv-studio/Revel) : à ouvrir dans Revel (« Ouvrir un site » sur ce dossier), où tout se modifie
 depuis l'interface.
 
 | Fichier ou dossier | Rôle |
